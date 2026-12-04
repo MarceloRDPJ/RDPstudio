@@ -1,40 +1,22 @@
 {
-  "last_updated": "2026-12-03T14:32:30",
-  "display_date": "03/12/2026 14:32",
+  "last_updated": "2026-12-04T20:21:56",
+  "display_date": "04/12/2026 20:21",
   "status": "Active",
   "epic_data": {
     "status": "Online",
-    "latency": "542ms",
+    "latency": "67ms",
     "current_games": [
       {
-        "title": "Firestone – Idle Clicker Online RPG",
-        "description": "Your heroes never stop fighting. Build an unstoppable team in a fantasy idle RPG with AFK progression and offline rewards. Collect heroes and powerful gear, master formations, defeat epic bosses, and return to bigger rewards and endless incremental growth.",
-        "image": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-1inmf.jpg",
-        "url": "https://store.epicgames.com/p/1185abfe7c554a1e8c528aba37bf3d0f",
-        "price": "0",
-        "start_date": "2026-11-26T16:00:00.000Z",
-        "end_date": "2026-12-03T16:00:00.000Z"
-      },
-      {
-        "title": "Bread and Fred",
-        "description": "Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see how far you can make it before you tumble all the way back down the mountain.",
-        "image": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-3jnwn.jpg",
-        "url": "https://store.epicgames.com/p/3435439bd89847608f5299fb297d1466",
-        "price": "$14.99",
-        "start_date": "2026-11-26T16:00:00.000Z",
-        "end_date": "2026-12-03T16:00:00.000Z"
+        "title": "Strange Antiquities",
+        "description": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends exploration to uncover strange secrets.",
+        "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
+        "url": "https://store.epicgames.com/p/e87a7fa33e704dedb97a9927f0750857",
+        "price": "$17.99",
+        "start_date": "2026-12-03T16:00:00.000Z",
+        "end_date": "2026-12-10T16:00:00.000Z"
       }
     ],
     "upcoming_games": [
-      {
-        "title": "Bread and Fred",
-        "description": "Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see how far you can make it before you tumble all the way back down the mountain.",
-        "image": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-3jnwn.jpg",
-        "url": "https://store.epicgames.com/p/3435439bd89847608f5299fb297d1466",
-        "price": "$14.99",
-        "start_date": "2026-12-10T16:00:00.000Z",
-        "end_date": "2027-01-07T16:00:00.000Z"
-      },
       {
         "title": "Eternal Threads",
         "description": "Eternal Threads is a single-player, first-person story-driven puzzle game of time manipulation, choice and consequence.",
@@ -81,62 +63,32 @@
         "end_date": "2027-01-07T16:00:00.000Z"
       },
       {
-        "title": "Strange Antiquities",
-        "description": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends exploration to uncover strange secrets.",
-        "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
-        "url": "https://store.epicgames.com/p/e87a7fa33e704dedb97a9927f0750857",
-        "price": "$17.99",
-        "start_date": "2026-12-03T16:00:00.000Z",
-        "end_date": "2026-12-10T16:00:00.000Z"
+        "title": "Mystery Game 1 - Holiday Sale 2026",
+        "description": "Mystery Game 1 - Holiday Sale 2026",
+        "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+        "url": "https://store.epicgames.com/p/holidaysale-mysterygame1-2026",
+        "price": "0",
+        "start_date": "2026-12-10T16:00:00.000Z",
+        "end_date": "2026-12-17T16:00:00.000Z"
       }
     ],
-    "mystery_detected": false
+    "mystery_detected": true
   },
   "items": [
     {
-      "id": "https://store.epicgames.com/p/1185abfe7c554a1e8c528aba37bf3d0f",
-      "title": "GRÁTIS: Firestone – Idle Clicker Online RPG",
-      "original_title": "Firestone – Idle Clicker Online RPG",
-      "image": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-1inmf.jpg",
+      "id": "https://store.epicgames.com/p/e87a7fa33e704dedb97a9927f0750857",
+      "title": "GRÁTIS: Strange Antiquities",
+      "original_title": "Strange Antiquities",
+      "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
       "source_count": 1,
       "reliability": "High",
       "category": "Free Games",
-      "date": "2026-12-03",
-      "summary": "Your heroes never stop fighting. Build an unstoppable team in a fantasy idle RPG with AFK progression and offline rewards. Collect heroes and powerful gear, master formations, defeat epic bosses, and return to bigger rewards and endless incremental growth.",
+      "date": "2026-12-04",
+      "summary": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends exploration to uncover strange secrets.",
       "sources": [
         "Epic Games Store"
       ],
-      "url": "https://store.epicgames.com/p/1185abfe7c554a1e8c528aba37bf3d0f"
-    },
-    {
-      "id": "https://store.epicgames.com/p/3435439bd89847608f5299fb297d1466",
-      "title": "GRÁTIS: Bread and Fred",
-      "original_title": "Bread and Fred",
-      "image": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-3jnwn.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Free Games",
-      "date": "2026-12-03",
-      "summary": "Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see how far you can make it before you tumble all the way back down the mountain.",
-      "sources": [
-        "Epic Games Store"
-      ],
-      "url": "https://store.epicgames.com/p/3435439bd89847608f5299fb297d1466"
-    },
-    {
-      "id": "https://store.epicgames.com/p/3435439bd89847608f5299fb297d1466",
-      "title": "EM BREVE: Bread and Fred",
-      "original_title": "Bread and Fred",
-      "image": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-3jnwn.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Release Date",
-      "date": "2026-12-03",
-      "summary": "Disponível gratuitamente a partir de 10/12. Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see how far you can make it before you tumble all the way back down the mountain.",
-      "sources": [
-        "Epic Games Store"
-      ],
-      "url": "https://store.epicgames.com/p/3435439bd89847608f5299fb297d1466"
+      "url": "https://store.epicgames.com/p/e87a7fa33e704dedb97a9927f0750857"
     },
     {
       "id": "https://store.epicgames.com/p/a9152a8924cc4e438f0e61106ec02f7d",
@@ -146,7 +98,7 @@
       "source_count": 1,
       "reliability": "High",
       "category": "Release Date",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "summary": "Disponível gratuitamente a partir de 10/12. Eternal Threads is a single-player, first-person story-driven puzzle game of time manipulation, choice and consequence.",
       "sources": [
         "Epic Games Store"
@@ -161,7 +113,7 @@
       "source_count": 1,
       "reliability": "High",
       "category": "Release Date",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "summary": "Disponível gratuitamente a partir de 10/12. Ghostrunner 2 is a hardcore FPP slasher set in a post-apocalyptic, cyberpunk world. Featuring everything fans loved about Ghostrunner plus incredible boss fights, new interactive story, thrilling motorbike levels, improved skills, and more cyber ninja action. ",
       "sources": [
         "Epic Games Store"
@@ -176,7 +128,7 @@
       "source_count": 1,
       "reliability": "High",
       "category": "Release Date",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "summary": "Disponível gratuitamente a partir de 10/12. Explore Olathe and unmask its twisted secrets with LISA: The Definitive Edition, including the original narrative-driven RPG LISA: The Painful and its sequel LISA: The Joyful.",
       "sources": [
         "Epic Games Store"
@@ -191,7 +143,7 @@
       "source_count": 1,
       "reliability": "High",
       "category": "Release Date",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "summary": "Disponível gratuitamente a partir de 10/12. Konami's Castlevania Anniversary Collection traces the origins of the historic vampire franchise. Included is a unique eBook with details provided by developers, artists and others inspired by the Castlevania legacy which sheds a fresh light into the world of Castlevania.",
       "sources": [
         "Epic Games Store"
@@ -206,7 +158,7 @@
       "source_count": 1,
       "reliability": "High",
       "category": "Release Date",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "summary": "Disponível gratuitamente a partir de 10/12. Embark on a journey of forgiveness through impossible environments and illusionary puzzles. Experience this meditative and calming puzzle game by manipulating monuments and creating evolving paths to explore new, surreal, and mysterious worlds.",
       "sources": [
         "Epic Games Store"
@@ -214,199 +166,259 @@
       "url": "https://store.epicgames.com/p/monument-valley-02"
     },
     {
-      "id": "https://store.epicgames.com/p/e87a7fa33e704dedb97a9927f0750857",
-      "title": "EM BREVE: Strange Antiquities",
-      "original_title": "Strange Antiquities",
-      "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
+      "id": "https://store.epicgames.com/p/holidaysale-mysterygame1-2026",
+      "title": "EM BREVE: Mystery Game 1 - Holiday Sale 2026",
+      "original_title": "Mystery Game 1 - Holiday Sale 2026",
+      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
       "source_count": 1,
       "reliability": "High",
       "category": "Release Date",
-      "date": "2026-12-03",
-      "summary": "Disponível gratuitamente a partir de 03/12. Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends exploration to uncover strange secrets.",
+      "date": "2026-12-04",
+      "summary": "Disponível gratuitamente a partir de 10/12. Mystery Game 1 - Holiday Sale 2026",
       "sources": [
         "Epic Games Store"
       ],
-      "url": "https://store.epicgames.com/p/e87a7fa33e704dedb97a9927f0750857"
+      "url": "https://store.epicgames.com/p/holidaysale-mysterygame1-2026"
     },
     {
-      "id": "https://www.eurogamer.net/build-a-rocket-boy-mindseye-blacklisted-mission-cyberboi-lawsuit",
-      "title": "Amid on-going legal troubles, Build a Rocket Boy quietly removes controversial influencer-hunting mission from MindsEye",
-      "original_title": "Amid on-going legal troubles, Build a Rocket Boy quietly removes controversial influencer-hunting mission from MindsEye",
-      "image": "https://assetsio.gnwcdn.com/MindsEye-header-showing-a-male-character-bathed-in-a-red-light.jfif?width=690&quality=85&format=jpg&auto=webp",
+      "id": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
+      "title": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
+      "original_title": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
+      "image": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=690&quality=85&format=jpg&auto=webp",
       "source_count": 1,
       "reliability": "High",
       "category": "News",
-      "date": "2026-12-03",
-      "summary": " A controversial mission in MindsEye called Blacklisted has suddenly been removed from the game. The mission, which tasks you with hunting down an influencer who is supposedly part of a sabotage plot, mimics a narrative the game's developer has repea...",
+      "date": "2026-12-04",
+      "summary": " Crusader Kings 3's Silk and Silver update recently went live with some events that were written using AI, which sparked backlash from the acclaimed strategy game's playerbase. Game director Alexander Oltner has now said the scenes in question were h...",
       "sources": [
         "Eurogamer"
       ],
-      "url": "https://www.eurogamer.net/build-a-rocket-boy-mindseye-blacklisted-mission-cyberboi-lawsuit"
+      "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes"
     },
     {
-      "id": "https://www.eurogamer.net/gta-6-love-and-destruction-captivating-dynamic-at-heart",
-      "title": "Love and destruction in Vice City: the captivating dynamic at the heart of GTA 6",
-      "original_title": "Love and destruction in Vice City: the captivating dynamic at the heart of GTA 6",
-      "image": "https://assetsio.gnwcdn.com/gta-hug-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "id": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
+      "title": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City",
+      "original_title": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City",
+      "image": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=690&quality=85&format=jpg&auto=webp",
       "source_count": 1,
       "reliability": "High",
       "category": "News",
-      "date": "2026-12-03",
-      "summary": " GTA is legendary for enabling players to indulge in spectacular destruction. In Grand Theft Auto 6, however, that famous sense of destruction has a counterpart - an equally mighty form of creation - and it's a match that only makes it better. While ...",
+      "date": "2026-12-04",
+      "summary": " GTA 6 players have managed to break into a map housing the crime fest's playable zombie minigame, and what they've found is an area that seems almost too detailed and too similar to Liberty City for a simple, fleeting side activity. Read more...",
       "sources": [
         "Eurogamer"
       ],
-      "url": "https://www.eurogamer.net/gta-6-love-and-destruction-captivating-dynamic-at-heart"
+      "url": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame"
     },
     {
-      "id": "https://www.eurogamer.net/xbox-achievement-stacking-gamerscore-changes-microsoft",
-      "title": "Xbox cracks down on Achievement stacking, implementing changes to prevent duplicated shovelware games being used to boost Gamerscore",
-      "original_title": "Xbox cracks down on Achievement stacking, implementing changes to prevent duplicated shovelware games being used to boost Gamerscore",
-      "image": "https://assetsio.gnwcdn.com/XBOX-SITE_ChXumiv.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "id": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush",
+      "title": "A Marvel's Wolverine update expands the game's combat, adds permadeath, introduces a beefy boss rush trial, and much more",
+      "original_title": "A Marvel's Wolverine update expands the game's combat, adds permadeath, introduces a beefy boss rush trial, and much more",
+      "image": "https://assetsio.gnwcdn.com/wolverine-classic-cowl-adamantium-claws.jpg?width=690&quality=85&format=jpg&auto=webp",
       "source_count": 1,
       "reliability": "High",
       "category": "News",
-      "date": "2026-12-03",
-      "summary": " \"Achievement stacking\" is a term that means unlocking the same Achievements in the same game, multiple times across different Xbox platforms. It's an easily exploitable way to inflate an Achievement tally or Gamerscore. But Microsoft is doing someth...",
+      "date": "2026-12-04",
+      "summary": " The lukewarm and often divisive reaction to Marvel's Wolverine hasn't deterred developer Insomniac Games. A new update has now taken a few swipes at the game's combat and introduced several fresh ways to play. Read more...",
       "sources": [
         "Eurogamer"
       ],
-      "url": "https://www.eurogamer.net/xbox-achievement-stacking-gamerscore-changes-microsoft"
+      "url": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush"
     },
     {
-      "id": "https://www.eurogamer.net/rockstar-union-vote-gta-6-bonuses-iwgb",
-      "title": "Rockstar employees reportedly \"spooked\" by fears their GTA 6 bonuses could be impacted by voting to recognise union",
-      "original_title": "Rockstar employees reportedly \"spooked\" by fears their GTA 6 bonuses could be impacted by voting to recognise union",
-      "image": "https://assetsio.gnwcdn.com/rockstar-union-gta-6.webp?width=690&quality=85&format=jpg&auto=webp",
+      "id": "https://www.eurogamer.net/play-games-on-lego-playstation-brickstation-kickstarter",
+      "title": "Invention that makes Lego PlayStation sets play actual PlayStation games reaches goal on Kickstarter",
+      "original_title": "Invention that makes Lego PlayStation sets play actual PlayStation games reaches goal on Kickstarter",
+      "image": "https://assetsio.gnwcdn.com/brickstation-lego-playstation-2.jpg?width=690&quality=85&format=jpg&auto=webp",
       "source_count": 1,
       "reliability": "High",
       "category": "News",
-      "date": "2026-12-03",
-      "summary": " A new investigation into the failed vote for union recognition at Rockstar Games has discovered that staff were \"spooked\" from supporting the union by suggestions their Grand Theft Auto 6-related bonuses would be in jeopardy if they did. Read more...",
+      "date": "2026-12-04",
+      "summary": " The biggest drawback of the Lego PlayStation kit released earlier this year is that for all it looks like the real thing, it doesn't play games. But a new invention called BrickStation allows you to change that. Read more...",
       "sources": [
         "Eurogamer"
       ],
-      "url": "https://www.eurogamer.net/rockstar-union-vote-gta-6-bonuses-iwgb"
+      "url": "https://www.eurogamer.net/play-games-on-lego-playstation-brickstation-kickstarter"
     },
     {
-      "id": "https://www.eurogamer.net/ps5-system-update-jailbreak-26-08-14-40-00",
-      "title": "Another PlayStation 5 system update has just gone live as Sony continues its fight against jailbreaks",
-      "original_title": "Another PlayStation 5 system update has just gone live as Sony continues its fight against jailbreaks",
-      "image": "https://assetsio.gnwcdn.com/GTA-frame-rate.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "id": "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date",
+      "title": "Two years after losing its developer and being indefinitely delayed, Prison Architect 2 resurfaces with a new release window - and yet another developer",
+      "original_title": "Two years after losing its developer and being indefinitely delayed, Prison Architect 2 resurfaces with a new release window - and yet another developer",
+      "image": "https://assetsio.gnwcdn.com/header-prison-architect-2.jpg?width=690&quality=85&format=jpg&auto=webp",
       "source_count": 1,
       "reliability": "High",
       "category": "News",
-      "date": "2026-12-03",
-      "summary": " Sony has rolled out yet another system software update for the PS5. This new update, which comes just a few weeks after the last one, is once again dedicated to security and stability, assumedly trying to secure the console against jailbreaks. The n...",
+      "date": "2026-12-04",
+      "summary": " Two years after Paradox Interactive announced an indefinite delay for Prison Architect 2, the publisher has revealed its long-in-the-works management sequel will finally launch in \"spring\" 2027. It's also confirmed the project has shifted developer ...",
       "sources": [
         "Eurogamer"
       ],
-      "url": "https://www.eurogamer.net/ps5-system-update-jailbreak-26-08-14-40-00"
+      "url": "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date"
     },
     {
-      "id": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
-      "title": "Rockstar originally thought GTA 6 should have three protagonists, like GTA 5, before having a game-defining \"a-ha\" moment",
-      "original_title": "Rockstar originally thought GTA 6 should have three protagonists, like GTA 5, before having a game-defining \"a-ha\" moment",
-      "image": "https://assetsio.gnwcdn.com/GTA-6-First-Impressions---Header.png?width=690&quality=85&format=jpg&auto=webp",
+      "id": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy",
+      "title": "PUBG creator Brendan Greene's studio PlayerUnknown Productions has filed for bankruptcy",
+      "original_title": "PUBG creator Brendan Greene's studio PlayerUnknown Productions has filed for bankruptcy",
+      "image": "https://assetsio.gnwcdn.com/brendan-greene-pubg.jpg?width=690&quality=85&format=jpg&auto=webp",
       "source_count": 1,
       "reliability": "High",
       "category": "News",
-      "date": "2026-12-03",
-      "summary": " The love story between  Jason and Lucia that's at the heart of Grand Theft Auto 6 is one of the game's most defining aspects - but it wasn't always there. Rockstar has revealed that when it started working on a sequel to GTA 5 - which featured three...",
+      "date": "2026-12-04",
+      "summary": " The dream of remaking the internet appears to be over: PUBG creator Brendan Greene's studio PlayerUnknown Productions has declared bankruptcy. Read more...",
       "sources": [
         "Eurogamer"
       ],
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists"
+      "url": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy"
     },
     {
-      "id": "https://www.techpowerup.com/355428/schenker-launches-slim-14-compact-and-lightweight-14-inch-laptop-with-an-anti-glare-touchscreen",
-      "title": "(PR) Schenker Launches SLIM 14 Compact and Lightweight 14-inch Laptop with an Anti-Glare Touchscreen",
-      "original_title": "(PR) Schenker Launches SLIM 14 Compact and Lightweight 14-inch Laptop with an Anti-Glare Touchscreen",
-      "image": "https://tpucdn.com/img/CE2XhQwPDvfI0VJB_thm.jpg",
+      "id": "https://www.eurogamer.net/dressmaker-review",
+      "title": "Dressmaker review",
+      "original_title": "Dressmaker review",
+      "image": "https://assetsio.gnwcdn.com/dressmaker-header.png?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-04",
+      "summary": " I've been fussing in the moonlight over my silk flowers. I'd like to trail their prosecco petals down the neck of my newest dress, but I don't know if Marie would find the style too lachrymose for what's meant to be a romantic Spring Fete. I'm alway...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/dressmaker-review"
+    },
+    {
+      "id": "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified",
+      "title": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
+      "original_title": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
+      "image": "https://assetsio.gnwcdn.com/GGS-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-04",
+      "summary": " Arc System Works has announced 'Nexus Controls' for Guilty Gear Strive, the brilliant fighting game that launched in 2021 and has been consistently and thoughtfully updated ever since. These new controls are similar to Street Fighter 6's controversi...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified"
+    },
+    {
+      "id": "https://www.eurogamer.net/no-mans-sky-light-no-fire-hello-games-sean-murray-its-coming",
+      "title": "No Man's Sky boss assures eager fans planet sim Light No Fire is still on the way, but the studio isn't showing \"anything new just yet\"",
+      "original_title": "No Man's Sky boss assures eager fans planet sim Light No Fire is still on the way, but the studio isn't showing \"anything new just yet\"",
+      "image": "https://assetsio.gnwcdn.com/light-no-fire-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-04",
+      "summary": " It's been close to three years since No Man's Sky follow-up Light No Fire made its intriguing Game Awards debut, and we've seen nothing more of the promising planet simulator since then. In a new interview, Hello Games boss Sean Murray has suggested...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/no-mans-sky-light-no-fire-hello-games-sean-murray-its-coming"
+    },
+    {
+      "id": "https://www.eurogamer.net/uk-government-loot-boxes-report",
+      "title": "UK government: games industry \"must strengthen protections around loot boxes\" because it's not been protecting children",
+      "original_title": "UK government: games industry \"must strengthen protections around loot boxes\" because it's not been protecting children",
+      "image": "https://assetsio.gnwcdn.com/overwatch-2-loot-box-uk-government.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-04",
+      "summary": " The campaign against loot boxes is gathering momentum, it seems.  The UK government has just announced the results of independent research into loot boxes - paid-for packs or containers containing randomised items - in games, concluding that the ind...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/uk-government-loot-boxes-report"
+    },
+    {
+      "id": "https://www.techpowerup.com/355497/amd-plans-to-bring-fsr-to-more-radeon-generations-neural-rendering-in-the-works",
+      "title": "AMD Plans to Bring FSR to More Radeon Generations, Neural Rendering in the Works",
+      "original_title": "AMD Plans to Bring FSR to More Radeon Generations, Neural Rendering in the Works",
+      "image": "https://tpucdn.com/img/yHcBydcBbQ2XGH5i_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
-      "date": "2026-12-03",
-      "summary": "With the SCHENKER SLIM 14, Schenker Technologies presents a 1.4 kg office laptop in a compact 14-inch format that stands out from the brand's existing range with its matte touchscreen. The predominant aluminium chassis houses an Intel Core Ultra 5 12...",
+      "date": "2026-12-04",
+      "summary": "AMD executive Jack Huynh sat down with Geoff Keighley ahead of The Game Awards 2026 for a fireside chat, and apparently Radeon owners have something to look forward to. Among other things, Huynh pointed out that AMD backported FSR to RDNA 3 and RDNA ...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355428/schenker-launches-slim-14-compact-and-lightweight-14-inch-laptop-with-an-anti-glare-touchscreen"
+      "url": "https://www.techpowerup.com/355497/amd-plans-to-bring-fsr-to-more-radeon-generations-neural-rendering-in-the-works"
     },
     {
-      "id": "https://www.techpowerup.com/355357/microsoft-office-2024-professional-plus-drops-to-usd-39-97",
-      "title": "Microsoft Office 2024 Professional Plus Drops to $39.97",
-      "original_title": "Microsoft Office 2024 Professional Plus Drops to $39.97",
-      "image": "https://tpucdn.com/img/vNlVnm0TgnrkXlhR_thm.jpg",
+      "id": "https://www.techpowerup.com/355492/playable-lego-playstation-1-fully-funded-on-kickstarter",
+      "title": "Playable LEGO PlayStation 1 Fully Funded on Kickstarter",
+      "original_title": "Playable LEGO PlayStation 1 Fully Funded on Kickstarter",
+      "image": "https://tpucdn.com/img/QAuzRhHnJrgdneQi_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
-      "date": "2026-12-03",
-      "summary": "Need the full Office desktop suite on a Windows machine without signing up for Microsoft 365? Get Microsoft Office 2024 Professional Plus for Windows for $39.97 (reg. $249.99) while the early Black Friday price holds. This is the perpetual-license ve...",
+      "date": "2026-12-04",
+      "summary": "LEGO's official PlayStation kit is ordinarily little more than a fun Sunday afternoon and a retro novelty, but a Kickstarter project called BrickStation, by Substance Labs, hopes to change that with a drop-in kit that makes the LEGO PlayStation fully...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355357/microsoft-office-2024-professional-plus-drops-to-usd-39-97"
+      "url": "https://www.techpowerup.com/355492/playable-lego-playstation-1-fully-funded-on-kickstarter"
     },
     {
-      "id": "https://www.techpowerup.com/355448/owc-announces-owc-thunderbay-dual-two-bay-thunderbolt-5-raid-storage-and-docking-solution",
-      "title": "(PR) OWC Announces OWC ThunderBay Dual, Two-Bay Thunderbolt 5 RAID Storage and Docking Solution",
-      "original_title": "(PR) OWC Announces OWC ThunderBay Dual, Two-Bay Thunderbolt 5 RAID Storage and Docking Solution",
-      "image": "https://tpucdn.com/img/Fs7FE8kkVbXiXpJN_thm.jpg",
+      "id": "https://www.techpowerup.com/355475/godeal24-unveils-cyber-week-tech-sale-get-up-to-90-discount-on-genuine-software",
+      "title": "GoDeal24 Unveils Cyber Week Tech Sale: Get Up to 90% Discount on Genuine Software",
+      "original_title": "GoDeal24 Unveils Cyber Week Tech Sale: Get Up to 90% Discount on Genuine Software",
+      "image": "https://tpucdn.com/img/5WWGEE2xTKb1ALwc_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
-      "date": "2026-12-03",
-      "summary": "Other World Computing (OWC), a trusted leader in high-performance storage, memory, connectivity, software, and accessories that empower creative and business professionals to maximize performance, enhance reliability, and streamline workflows, today ...",
+      "date": "2026-12-04",
+      "summary": "Time is running out! Godeal24's Cyber Week Sale has just 2 days left, bringing some of its lowest software prices of 2026. You can get Office 2024 Pro Plus for just $24.46, Windows 11 Pro for $14.09, and save up to 90% on selected software. Whether y...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355448/owc-announces-owc-thunderbay-dual-two-bay-thunderbolt-5-raid-storage-and-docking-solution"
+      "url": "https://www.techpowerup.com/355475/godeal24-unveils-cyber-week-tech-sale-get-up-to-90-discount-on-genuine-software"
     },
     {
-      "id": "https://www.techpowerup.com/355444/gigabyte-teases-aorus-z990-master-duo-x-motherboard",
-      "title": "GIGABYTE Teases AORUS Z990 Master Duo X Motherboard",
-      "original_title": "GIGABYTE Teases AORUS Z990 Master Duo X Motherboard",
-      "image": "https://tpucdn.com/img/RJdYYOe4Maqu9udx_thm.jpg",
+      "id": "https://www.techpowerup.com/355495/intel-raptor-lake-next-reportedly-set-to-launch-alongside-nova-lake-s",
+      "title": "Intel \"Raptor Lake Next\" Reportedly Set to Launch Alongside Nova Lake-S",
+      "original_title": "Intel \"Raptor Lake Next\" Reportedly Set to Launch Alongside Nova Lake-S",
+      "image": "https://tpucdn.com/img/hwg9u2GW7ahQqGM7_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
-      "date": "2026-12-03",
-      "summary": "It seems like motherboard partners across brands have been greenlit by Intel to tease their upcoming Socket LGA1954 motherboards powered by Intel Z990 chipset. GIGABYTE posted some of the first pictures of its upcoming AORUS Z990 Master Duo X motherb...",
+      "date": "2026-12-04",
+      "summary": "We have heard about Intel's \"Raptor Lake Next\" lineup for a while now, which is reportedly going to coexist with the \"Nova Lake-S\" desktop lineup. Now, reliable Intel leaker Jaykihn claims that Raptor Lake Next is, in fact, going to launch at the sam...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355444/gigabyte-teases-aorus-z990-master-duo-x-motherboard"
+      "url": "https://www.techpowerup.com/355495/intel-raptor-lake-next-reportedly-set-to-launch-alongside-nova-lake-s"
     },
     {
-      "id": "https://www.techpowerup.com/355441/asus-rog-maximus-z990-hero-and-rog-strix-z990-e-gaming-motherboards-teased",
-      "title": "ASUS ROG Maximus Z990 Hero and ROG Strix Z990-E Gaming Motherboards Teased",
-      "original_title": "ASUS ROG Maximus Z990 Hero and ROG Strix Z990-E Gaming Motherboards Teased",
-      "image": "https://tpucdn.com/img/gY8Gcb0IrmBq8iku_thm.jpg",
+      "id": "https://www.techpowerup.com/355496/even-refurbished-ps5s-need-a-pre-order-now",
+      "title": "Even Refurbished PS5s Need a Pre-Order Now",
+      "original_title": "Even Refurbished PS5s Need a Pre-Order Now",
+      "image": "https://tpucdn.com/img/PEd2KeYONZLXz8ao_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
-      "date": "2026-12-03",
-      "summary": "Here are some of the first pictures of two of the top Socket LGA1954 motherboards by ASUS, the ROG Maximus Z990 Hero, and the ROG Strix Z990-E Gaming. The pictures check out, as the CPU socket is shown featuring a two-lever ILM. Socket LGA1954 is les...",
+      "date": "2026-12-04",
+      "summary": "The Holiday season is here, but it looks like getting a PS5 is not about to get any easier. Sony's PlayStation Direct store in the US is now taking pre-orders for two Certified Refurbished PS5 Slim bundles, both listed with a December 18 release date...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355441/asus-rog-maximus-z990-hero-and-rog-strix-z990-e-gaming-motherboards-teased"
+      "url": "https://www.techpowerup.com/355496/even-refurbished-ps5s-need-a-pre-order-now"
     },
     {
-      "id": "https://www.techpowerup.com/355439/frontier-ai-lab-rumored-to-have-cracked-advanced-cryptography",
-      "title": "Frontier AI Lab Rumored to Have Cracked Advanced Cryptography",
-      "original_title": "Frontier AI Lab Rumored to Have Cracked Advanced Cryptography",
-      "image": "https://tpucdn.com/img/VDB4mQCRJhhz06FK_thm.jpg",
+      "id": "https://www.techpowerup.com/355494/intel-reportedly-launching-all-single-tile-nova-lake-s-chips-on-the-same-day",
+      "title": "Intel Reportedly Launching All Single-Tile Nova Lake-S Chips on the Same Day",
+      "original_title": "Intel Reportedly Launching All Single-Tile Nova Lake-S Chips on the Same Day",
+      "image": "https://tpucdn.com/img/fn1c9H9DOpOWEK0k_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
-      "date": "2026-12-03",
-      "summary": "A frontier AI lab is rumored to have cracked advanced cryptography used in critical banking and financial infrastructure, with some sources suggesting that RSA 2048-bit and essentially all elliptical curve cryptography seems to have been cracked by a...",
+      "date": "2026-12-04",
+      "summary": "We have some more information about Intel's upcoming Nova Lake-S desktop CPUs, which are expected to be just around the corner. Reliable Intel leaker Jaykihn has dropped a number of leaks today, and some of them differ from what we expected previousl...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355439/frontier-ai-lab-rumored-to-have-cracked-advanced-cryptography"
+      "url": "https://www.techpowerup.com/355494/intel-reportedly-launching-all-single-tile-nova-lake-s-chips-on-the-same-day"
     },
     {
       "id": "https://www.techpowerup.com/355375/gigabyte-showcases-ai-solutions-for-military-simulation-and-training-at-iitsec-2026",
@@ -416,7 +428,7 @@
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "summary": "GIGABYTE is showcasing its AI Solutions portfolio at I/ITSEC 2026, built around three core pillars: edge AI solutions, AI workstations and enterprise applications. At Booth #593, the company is bringing together local AI computing and high-performanc...",
       "sources": [
         "TechPowerUp"
@@ -424,34 +436,34 @@
       "url": "https://www.techpowerup.com/355375/gigabyte-showcases-ai-solutions-for-military-simulation-and-training-at-iitsec-2026"
     },
     {
-      "id": "https://www.techpowerup.com/355026/terramaster-introduces-d4-321-4-bay-das-with-10gbps-usb-connectivity-and-up-to-128tb-capacity",
-      "title": "(PR) TerraMaster Introduces D4-321 4-Bay DAS with 10Gbps USB Connectivity and Up to 128TB Capacity",
-      "original_title": "(PR) TerraMaster Introduces D4-321 4-Bay DAS with 10Gbps USB Connectivity and Up to 128TB Capacity",
-      "image": "https://tpucdn.com/img/293QsdRkG1iZDQvD_thm.jpg",
+      "id": "https://www.techpowerup.com/355488/pubg-creators-game-studio-files-for-bankruptcy-after-gen-ai-game-flops",
+      "title": "PUBG Creator's Game Studio Files for Bankruptcy After Gen-AI Game Flops",
+      "original_title": "PUBG Creator's Game Studio Files for Bankruptcy After Gen-AI Game Flops",
+      "image": "https://tpucdn.com/img/89OBZVLTuFImDp0N_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
-      "date": "2026-12-03",
-      "summary": "TerraMaster, a provider of network-attached storage (NAS) and direct-attached storage (DAS) solutions, today announced the D4-321, a four-bay DAS enclosure designed for content creators, home users, small businesses and professionals managing large v...",
+      "date": "2026-12-04",
+      "summary": "Brendan Greene, the original creator of PUBG, announced his new game studio, PlayerUnknown Productions, in 2019, launching its first game, Preface: Undiscovered World, in 2024, then moving onto its first generative AI-powered game, Prologue: Go Wayba...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355026/terramaster-introduces-d4-321-4-bay-das-with-10gbps-usb-connectivity-and-up-to-128tb-capacity"
+      "url": "https://www.techpowerup.com/355488/pubg-creators-game-studio-files-for-bankruptcy-after-gen-ai-game-flops"
     },
     {
-      "id": "https://www.techpowerup.com/355346/openmouse-open-source-mouse-and-keyboard-utility-gets-standalone-desktop-app",
-      "title": "OpenMouse Open-Source Mouse and Keyboard Utility Gets Standalone Desktop App",
-      "original_title": "OpenMouse Open-Source Mouse and Keyboard Utility Gets Standalone Desktop App",
-      "image": "https://tpucdn.com/img/6vpF1FMgoDoYk8rd_thm.jpg",
+      "id": "https://www.techpowerup.com/355491/amd-releases-ryzen-chipset-driver-8-11-26-148",
+      "title": "AMD Releases Ryzen Chipset Driver 8.11.26.148",
+      "original_title": "AMD Releases Ryzen Chipset Driver 8.11.26.148",
+      "image": "https://tpucdn.com/img/9ehv6W4UmxJGqU0f_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
-      "date": "2026-12-03",
-      "summary": "OpenMouse, the open-source, browser-based mouse and keyboard configuration utility that came about in August, has officially launched as a standalone desktop app, officially giving users the choice between opening a Chromium browser to configure thei...",
+      "date": "2026-12-04",
+      "summary": "AMD has released its Ryzen Chipset Driver 8.11.26.148 as a maintenance update to the previous 8.09.28.1124 package version from October. The release notes highlight only bug fixes, with no changes to the known issues or the list of supported chipsets...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355346/openmouse-open-source-mouse-and-keyboard-utility-gets-standalone-desktop-app"
+      "url": "https://www.techpowerup.com/355491/amd-releases-ryzen-chipset-driver-8-11-26-148"
     },
     {
       "id": "https://www.techpowerup.com/354822/put-your-gpu-to-work-offline-ai-video-enhancement-with-aiarty-black-friday-deal",
@@ -461,72 +473,12 @@
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "summary": "Modern GPUs are no longer used exclusively for gaming and 3D rendering. They also support an expanding range of local AI workloads, including image and video processing. For PC enthusiasts with large collections of older recordings, compressed clips,...",
       "sources": [
         "TechPowerUp"
       ],
       "url": "https://www.techpowerup.com/354822/put-your-gpu-to-work-offline-ai-video-enhancement-with-aiarty-black-friday-deal"
-    },
-    {
-      "id": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
-      "title": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
-      "original_title": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
-      "image": "https://assetsio.gnwcdn.com/gta-6-jason_9MumaLo.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-02",
-      "summary": " The enormously popular and unfortunately disc-less GTA 6 continues to set records, this time by becoming the best-selling physical game of the year in the US. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda"
-    },
-    {
-      "id": "https://www.eurogamer.net/ea-first-look-marvels-iron-man",
-      "title": "EA is finally giving us a proper look at Marvel's Iron Man tomorrow, \"for real,\" four years after it was first announced",
-      "original_title": "EA is finally giving us a proper look at Marvel's Iron Man tomorrow, \"for real,\" four years after it was first announced",
-      "image": "https://assetsio.gnwcdn.com/EA-Marvel-Motive-Iron-Man-teaser-image.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-02",
-      "summary": " Marvel's Iron Man is finally getting its first gameplay trailer tomorrow, EA has announced, four years after the superhero romp's initial reveal and weeks after unfinished footage from the game seemingly leaked online. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/ea-first-look-marvels-iron-man"
-    },
-    {
-      "id": "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access",
-      "title": "State of Decay 3 finds a new publisher after split from Xbox and enters PC early access next March",
-      "original_title": "State of Decay 3 finds a new publisher after split from Xbox and enters PC early access next March",
-      "image": "https://assetsio.gnwcdn.com/State-of-decay-3-jugg.png?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-02",
-      "summary": " For the first time in series history, State of Decay 3 is entering early access next year. Developer Undead Labs has also found a new publisher after splitting from former owner Xbox, and promised the zombie threequel is aiming to be the least janky...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access"
-    },
-    {
-      "id": "https://www.eurogamer.net/rockstar-founder-dan-houser-new-open-world-game-absurdaverse",
-      "title": "Rockstar co-founder and former GTA lead writer Dan Houser announces another new triple-A open-world game, even though his first one still isn't out yet",
-      "original_title": "Rockstar co-founder and former GTA lead writer Dan Houser announces another new triple-A open-world game, even though his first one still isn't out yet",
-      "image": "https://assetsio.gnwcdn.com/sam-houser-rockstar-absurd-ventures.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-02",
-      "summary": " Absurd Ventures, the company founded by Rockstar Games co-founder Dan Houser - a key creator in the Grand Theft Auto and Red Dead Redemption series - has announced a second triple-A game project that sounds similar to GTA. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/rockstar-founder-dan-houser-new-open-world-game-absurdaverse"
     }
   ]
 }
