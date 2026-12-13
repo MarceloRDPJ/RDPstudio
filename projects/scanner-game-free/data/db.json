@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-12T05:12:09",
-  "display_date": "12/12/2026 05:12",
+  "last_updated": "2026-12-13T03:58:00",
+  "display_date": "13/12/2026 03:58",
   "status": "Active",
   "epic_data": {
     "status": "Online",
-    "latency": "78ms",
+    "latency": "101ms",
     "current_games": [
       {
         "title": "Skull and Bones Deluxe Edition",
@@ -38,7 +38,7 @@
       "source_count": 1,
       "reliability": "High",
       "category": "Free Games",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Skull and Bones Deluxe Edition",
       "sources": [
         "Epic Games Store"
@@ -53,7 +53,7 @@
       "source_count": 1,
       "reliability": "High",
       "category": "Release Date",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Disponível gratuitamente a partir de 17/12. Mystery Game 2 - Holiday Sale 2026",
       "sources": [
         "Epic Games Store"
@@ -61,34 +61,34 @@
       "url": "https://store.epicgames.com/p/holidaysale-mysterygame2-2026"
     },
     {
-      "id": "https://www.techpowerup.com/355743/msis-rtx-5070-doctor-doom-edition-arrives-ahead-of-avengers-doomsday",
-      "title": "MSI's RTX 5070 Doctor Doom Edition Arrives Ahead of Avengers: Doomsday",
-      "original_title": "MSI's RTX 5070 Doctor Doom Edition Arrives Ahead of Avengers: Doomsday",
-      "image": "https://tpucdn.com/img/bJCpwR45e80M41hq_thm.jpg",
+      "id": "https://www.techpowerup.com/355763/nvidia-reflex-2-frame-warp-arrives-in-cyberpunk-2077-via-an-open-source-reshade-mod",
+      "title": "NVIDIA Reflex 2 Frame Warp Arrives in Cyberpunk 2077 via an Open-Source ReShade Mod",
+      "original_title": "NVIDIA Reflex 2 Frame Warp Arrives in Cyberpunk 2077 via an Open-Source ReShade Mod",
+      "image": "https://tpucdn.com/img/b5QDmi4poCwxZ1Qe_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
-      "date": "2026-12-12",
-      "summary": "MSI has prepared a Doctor Doom-themed RTX 5070 graphics card for Avengers: Doomsday. The MSI GeForce RTX 5070 12G Doctor Doom Edition OC is a Marvel-licensed special edition that goes on sale in Taiwan on December 16, two days before the film hits US...",
+      "date": "2026-12-13",
+      "summary": "Roughly a day after NVIDIA launched Reflex 2, a modder going by chasmlol published an open-source ReShade add-on on GitHub that runs Frame Warp in Cyberpunk 2077. That's the same modder who's behind the SkyCraft mod for Skyrim. With this new mod, Cyb...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355743/msis-rtx-5070-doctor-doom-edition-arrives-ahead-of-avengers-doomsday"
+      "url": "https://www.techpowerup.com/355763/nvidia-reflex-2-frame-warp-arrives-in-cyberpunk-2077-via-an-open-source-reshade-mod"
     },
     {
-      "id": "https://www.techpowerup.com/355742/discords-rebuilt-rust-client-enters-nitro-early-access-on-desktop-and-mobile",
-      "title": "Discord's Rebuilt Rust Client Enters Nitro Early Access on Desktop and Mobile",
-      "original_title": "Discord's Rebuilt Rust Client Enters Nitro Early Access on Desktop and Mobile",
-      "image": "https://tpucdn.com/img/TuGyXPa2348a7KTE_thm.jpg",
+      "id": "https://www.techpowerup.com/355762/open-source-browser-extension-claims-your-free-epic-and-steam-games-for-you",
+      "title": "Open-Source Browser Extension Claims Your Free Epic and Steam Games for You",
+      "original_title": "Open-Source Browser Extension Claims Your Free Epic and Steam Games for You",
+      "image": "https://tpucdn.com/img/V2Wgrv3yH4t9TIPy_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
-      "date": "2026-12-12",
-      "summary": "Discord Phoenix, the company's rebuilt Rust client, is now available to Nitro subscribers ahead of everyone else. Early access started rolling out on December 10 and should reach eligible members over the course of the week on Windows, macOS, Linux, ...",
+      "date": "2026-12-13",
+      "summary": "Someone has built a free browser extension that does your weekly free game hunting for you. It's called Free Game Claimer, built by a developer who goes by spin311 on GitHub. It costs absolutely nothing, is open source, and works in Chrome and Firefo...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355742/discords-rebuilt-rust-client-enters-nitro-early-access-on-desktop-and-mobile"
+      "url": "https://www.techpowerup.com/355762/open-source-browser-extension-claims-your-free-epic-and-steam-games-for-you"
     },
     {
       "id": "https://www.techpowerup.com/355728/replace-per-seat-ai-subscriptions-with-a-usd-69-97-lifetime-plan-to-1min-ai",
@@ -98,12 +98,207 @@
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Most AI tools bill per seat, so giving a small team chat, writing, and image tools means paying for several accounts every month. A cheaper way to equip everyone is 1min.AI, a single workspace for AI chat, writing, images, audio, and video. Its Advan...",
       "sources": [
         "TechPowerUp"
       ],
       "url": "https://www.techpowerup.com/355728/replace-per-seat-ai-subscriptions-with-a-usd-69-97-lifetime-plan-to-1min-ai"
+    },
+    {
+      "id": "https://www.techpowerup.com/355761/windows-11-update-freezes-task-manager-cpu-clocks",
+      "title": "Windows 11 Update Freezes Task Manager CPU Clocks",
+      "original_title": "Windows 11 Update Freezes Task Manager CPU Clocks",
+      "image": "https://tpucdn.com/img/wOcMShLGktu4f1Xv_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-13",
+      "summary": "If you recently checked Task Manager and spotted your CPU sitting at its base clock for a long time, don't worry. Microsoft has confirmed a known issue on its Windows release health page where Task Manager displays an incorrect CPU speed. This issue ...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355761/windows-11-update-freezes-task-manager-cpu-clocks"
+    },
+    {
+      "id": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
+      "title": "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits",
+      "original_title": "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits",
+      "image": "https://assetsio.gnwcdn.com/cyberpunk-2077-v.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-12",
+      "summary": " Eighteen members of the Cyberpunk 2077 modding community now have their names in the game's credits after CD Projekt Red recognised the people who built the tools and documentation that modders rely on. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51"
+    },
+    {
+      "id": "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle",
+      "title": "Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests",
+      "original_title": "Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests",
+      "image": "https://assetsio.gnwcdn.com/crimson-desert-dlc-header-lightened.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-12",
+      "summary": " Crimson Desert's latest update raises the number of Honorary Greymanes you can hire from 30 to 100, and finally lets NPCs join you on your wedding day. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle"
+    },
+    {
+      "id": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
+      "title": "Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it \"misleading\"",
+      "original_title": "Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it \"misleading\"",
+      "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-12-at-12.22.53.png?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Rumor",
+      "date": "2026-12-12",
+      "summary": " A video from YouTuber Ali-A that suggested Fortnite players could unlock the rumoured Infinite Token by entering his creator code in the item shop has been taken down, after Epic Games said it was \"misleading\" players. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic"
+    },
+    {
+      "id": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
+      "title": "Xbox employees' confidence in leadership is falling, according to leaked internal survey",
+      "original_title": "Xbox employees' confidence in leadership is falling, according to leaked internal survey",
+      "image": "https://assetsio.gnwcdn.com/xbox-logo_OJRhRlL.png?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Rumor",
+      "date": "2026-12-12",
+      "summary": " Xbox employees feel less like they belong at the company and have less confidence in its leadership than they did earlier this year, according to the results of an internal Microsoft survey. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence"
+    },
+    {
+      "id": "https://www.eurogamer.net/007-first-light-5-million-copies-sold",
+      "title": "007 First Light tops 5 million sales",
+      "original_title": "007 First Light tops 5 million sales",
+      "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-12-at-10.45.28.png?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-12",
+      "summary": " 007 First Light has sold more than 5 million copies. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/007-first-light-5-million-copies-sold"
+    },
+    {
+      "id": "https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch",
+      "title": "What we've been playing - \"If there's not a big update coming to them after launch, that'll be a real bummer\"",
+      "original_title": "What we've been playing - \"If there's not a big update coming to them after launch, that'll be a real bummer\"",
+      "image": "https://assetsio.gnwcdn.com/blood-ravens-lore.png?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-12",
+      "summary": " Welcome back to our regular feature where we say a bit about the games we've been playing! This week, Bertie tries to convince his mum he is who he says he is, Connor gets a-raiding, and Chris gets uppity about his little space men. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch"
+    },
+    {
+      "id": "https://www.techpowerup.com/355760/asrock-makes-triple-8-pin-cpu-power-connectors-standard-across-its-z990-atx-lineup",
+      "title": "ASRock Makes Triple 8-Pin CPU Power Connectors Standard Across Its Z990 ATX Lineup",
+      "original_title": "ASRock Makes Triple 8-Pin CPU Power Connectors Standard Across Its Z990 ATX Lineup",
+      "image": "https://tpucdn.com/img/e9vq5XL3v66VSADF_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-12",
+      "summary": "ASRock has confirmed on X that every ATX motherboard in its Z990 lineup will come standard with three 8-pin CPU power connectors. That's one more than most enthusiast boards carry today. The company says the extra input is there for next-gen builds a...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355760/asrock-makes-triple-8-pin-cpu-power-connectors-standard-across-its-z990-atx-lineup"
+    },
+    {
+      "id": "https://www.techpowerup.com/355758/cd-projekt-red-insists-nothing-in-the-witcher-4s-latest-trailer-is-artificial",
+      "title": "CD Projekt Red Insists Nothing in The Witcher 4's Latest Trailer Is \"Artificial\"",
+      "original_title": "CD Projekt Red Insists Nothing in The Witcher 4's Latest Trailer Is \"Artificial\"",
+      "image": "https://tpucdn.com/img/5RVlVbzBXFFxwolW_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-12",
+      "summary": "Many fans were a bit disappointed that CD Projekt Red went with another cinematic trailer at The Game Awards, instead of showing real gameplay for The Witcher 4. However, CDPR has since defended the trailer in its media run, saying that the footage i...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355758/cd-projekt-red-insists-nothing-in-the-witcher-4s-latest-trailer-is-artificial"
+    },
+    {
+      "id": "https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97",
+      "title": "Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97",
+      "original_title": "Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97",
+      "image": "https://tpucdn.com/img/afRenXMffw6Fc720_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-12",
+      "summary": "Microsoft sells its current Office apps through Microsoft 365, a subscription you renew to keep the apps working. One way to avoid the renewal is Microsoft Office Professional 2021 for Windows. A lifetime license costs a one-time $29.97 (reg. $219.99...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97"
+    },
+    {
+      "id": "https://www.techpowerup.com/355756/next-3dmark-path-traced-benchmark-will-ship-with-a-lighter-1440p-version",
+      "title": "Next 3DMark Path-Traced Benchmark Will Ship With a Lighter 1440p Version",
+      "original_title": "Next 3DMark Path-Traced Benchmark Will Ship With a Lighter 1440p Version",
+      "image": "https://tpucdn.com/img/g2Zytw5RJ9pCIZqa_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-12",
+      "summary": "UL Solutions is now working to make its next 3DMark benchmark accessible to more PCs. The company plans to ship two path-traced GPU benchmarks instead of just one. There's the flagship test and a lighter version that renders at 2560 x 1440. The light...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355756/next-3dmark-path-traced-benchmark-will-ship-with-a-lighter-1440p-version"
+    },
+    {
+      "id": "https://www.techpowerup.com/355755/modder-gets-gta-vice-city-running-on-gta-6s-in-game-phone",
+      "title": "Modder Gets GTA Vice City Running On GTA 6's In-Game Phone",
+      "original_title": "Modder Gets GTA Vice City Running On GTA 6's In-Game Phone",
+      "image": "https://tpucdn.com/img/4LxvGYBG3G5Fj3zu_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-12",
+      "summary": "GTA 6 hasn't even officially launched on PC (or even been announced), and we already have modders pushing the boundaries. You can now run the original GTA Vice City on the in-game phone inside GTA 6; at least that's what BunnyRabbit did over on X. In...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355755/modder-gets-gta-vice-city-running-on-gta-6s-in-game-phone"
+    },
+    {
+      "id": "https://www.techpowerup.com/355754/final-fantasy-vii-revelation-pc-requirements-revealed",
+      "title": "Final Fantasy VII Revelation PC Requirements Revealed",
+      "original_title": "Final Fantasy VII Revelation PC Requirements Revealed",
+      "image": "https://tpucdn.com/img/6jTx8O7h6r0CzIwA_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-12",
+      "summary": "Square Enix has posted the official PC requirements for Final Fantasy VII Revelation on X a few hours after the game's latest trailer at The Game Awards. According to the specs, the 200 GB game size estimate that was floating around earlier looks lik...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355754/final-fantasy-vii-revelation-pc-requirements-revealed"
     },
     {
       "id": "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners",
@@ -164,201 +359,6 @@
         "Eurogamer"
       ],
       "url": "https://www.eurogamer.net/vote-now-eurogamer-readers-top-50-games-of-2026"
-    },
-    {
-      "id": "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype",
-      "title": "Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was \"sad\", but creates a \"void\" for their game Exodus to fill",
-      "original_title": "Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was \"sad\", but creates a \"void\" for their game Exodus to fill",
-      "image": "https://assetsio.gnwcdn.com/exodus-bioware-mass-effect.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-11",
-      "summary": " The closure of BioWare and cancellation of Mass Effect 5 is bittersweet for the makers of Exodus, the developers leading the project have told me. On the one hand, they say they're sad about the outcome because they worked at BioWare for many years ...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype"
-    },
-    {
-      "id": "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision",
-      "title": "After 24 years and cancellation worries, The Simpsons: Hit & Run remaster is real and coming from Activision's Crash Team Racing studio",
-      "original_title": "After 24 years and cancellation worries, The Simpsons: Hit & Run remaster is real and coming from Activision's Crash Team Racing studio",
-      "image": "https://assetsio.gnwcdn.com/Simpsons-hit-and-run-remake.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-11",
-      "summary": " The internet's most-wanted remake/remaster/revival is really, finally, real. Activision announced \"a modern take\" on The Simpsons: Hit & Run at last night's The Game Awards show. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision"
-    },
-    {
-      "id": "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026",
-      "title": "Injustice 3 is real and it's coming April 2027",
-      "original_title": "Injustice 3 is real and it's coming April 2027",
-      "image": "https://assetsio.gnwcdn.com/HZOqoBnbcAAzzvT.jpeg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-11",
-      "summary": " NetherRealm has officially unveiled Injustice 3 to the world at The Game Awards 2026 showcase. The DC superhero fighting game is a direct sequel to 2017's Injustice 2, continuing the story of a Superman gone rogue and establishing a Fascist regime. ...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026"
-    },
-    {
-      "id": "https://www.eurogamer.net/persona-6-game-awards-2026",
-      "title": "Persona 6 appeared at The Game Awards 2026, but it's more a treat for the ears than for the eyes",
-      "original_title": "Persona 6 appeared at The Game Awards 2026, but it's more a treat for the ears than for the eyes",
-      "image": "https://assetsio.gnwcdn.com/Persona-6-split.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-11",
-      "summary": " Today, at The Game Awards 2026, Atlus revealed a tiny bit more information about Persona 6. During the show, we saw the in-house musicians for the event perform some of the first music from the game and - in a brief glimpse on-stream - our first loo...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/persona-6-game-awards-2026"
-    },
-    {
-      "id": "https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026",
-      "title": "Resident Evil Veronica gets autumn 2027 release date at The Game Awards 2026",
-      "original_title": "Resident Evil Veronica gets autumn 2027 release date at The Game Awards 2026",
-      "image": "https://assetsio.gnwcdn.com/HZOn39fbgAAQgzZ.jpeg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-11",
-      "summary": " We've been looking forward to Resident Evil Veronica's appearance on The Game Awards 2026 stage after the game was confirmed to be part of the show's line-up, and our expectations have been met. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026"
-    },
-    {
-      "id": "https://www.eurogamer.net/until-dawn-2-new-trailer-game-awards-2026",
-      "title": "Until Dawn 2's tropical horror makes a fresh splash with new trailer ahead of January's arrival",
-      "original_title": "Until Dawn 2's tropical horror makes a fresh splash with new trailer ahead of January's arrival",
-      "image": "https://assetsio.gnwcdn.com/until-dawn-2-header-(1).jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-11",
-      "summary": " Following its big Summer Game Fest unveiling earlier this year, Sony's sun-kissed horror sequel Until Dawn 2 has shared fresh gameplay ahead of its 28th January arrival on PlayStation 5. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/until-dawn-2-new-trailer-game-awards-2026"
-    },
-    {
-      "id": "https://www.techpowerup.com/355741/thermal-grizzlys-wireview-ii-phanteks-edition-adds-passive-load-balancing-for-16-pin-connectors",
-      "title": "Thermal Grizzly's WireView II Phanteks Edition Adds Passive Load Balancing for 16-Pin Connectors",
-      "original_title": "Thermal Grizzly's WireView II Phanteks Edition Adds Passive Load Balancing for 16-Pin Connectors",
-      "image": "https://tpucdn.com/img/ffgCzBHv1FyJBsMt_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-11",
-      "summary": "Thermal Grizzly has teamed up with Phanteks to launch the new WireView II Phanteks Edition, which is exclusive to the EX6 Ultra bundle. It reads the current on each of the six +12 V lines of the 12V-2x6 connector, along with voltage, temperature, and...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355741/thermal-grizzlys-wireview-ii-phanteks-edition-adds-passive-load-balancing-for-16-pin-connectors"
-    },
-    {
-      "id": "https://www.techpowerup.com/355740/geoff-keighleys-mysterious-soul-tech-was-a-judas-reveal-all-along",
-      "title": "Geoff Keighley's Mysterious SOUL Tech Was a Judas Reveal All Along",
-      "original_title": "Geoff Keighley's Mysterious SOUL Tech Was a Judas Reveal All Along",
-      "image": "https://tpucdn.com/img/oxGsBCOWXNiosLIz_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-11",
-      "summary": "It turns out the mysterious SOUL \"technology\" Geoff Keighley promised would literally change our future was a fake infomercial for Judas all along. When we covered the teaser last week, most people online feared some kind of generative AI product, an...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355740/geoff-keighleys-mysterious-soul-tech-was-a-judas-reveal-all-along"
-    },
-    {
-      "id": "https://www.techpowerup.com/355739/gigabyte-teases-aorus-z990i-pro-a-mini-itx-board-for-intel-nova-lake-s",
-      "title": "GIGABYTE Teases AORUS Z990I PRO, a Mini-ITX Board for Intel Nova Lake-S",
-      "original_title": "GIGABYTE Teases AORUS Z990I PRO, a Mini-ITX Board for Intel Nova Lake-S",
-      "image": "https://tpucdn.com/img/7DjphZFAspAtZkNt_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-11",
-      "summary": "If you were waiting for a Mini-ITX motherboard for Intel's upcoming Nova Lake-S CPUs, you're in luck. GIGABYTE just posted a short teaser video on X of a compact Z990 motherboard, and while the post itself doesn't name it, the PCB clearly reads \"AORU...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355739/gigabyte-teases-aorus-z990i-pro-a-mini-itx-board-for-intel-nova-lake-s"
-    },
-    {
-      "id": "https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97",
-      "title": "Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97",
-      "original_title": "Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97",
-      "image": "https://tpucdn.com/img/afRenXMffw6Fc720_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-11",
-      "summary": "Microsoft sells its current Office apps through Microsoft 365, a subscription you renew to keep the apps working. One way to avoid the renewal is Microsoft Office Professional 2021 for Windows. A lifetime license costs a one-time $29.97 (reg. $219.99...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97"
-    },
-    {
-      "id": "https://www.techpowerup.com/355738/gta-6-dominates-the-game-awards-2026-here-are-all-the-winners",
-      "title": "GTA 6 Dominates The Game Awards 2026, Here Are All the Winners",
-      "original_title": "GTA 6 Dominates The Game Awards 2026, Here Are All the Winners",
-      "image": "https://tpucdn.com/img/tNrbnmrExNjfEtde_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-11",
-      "summary": "Grand Theft Auto 6 had pretty much the night everyone expected at The Game Awards 2026. Rockstar's latest took home Game of the Year, along with seven other awards: Best Game Direction, Best Narrative, Best Score and Music, Best Audio Design, Best Ac...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355738/gta-6-dominates-the-game-awards-2026-here-are-all-the-winners"
-    },
-    {
-      "id": "https://www.techpowerup.com/355735/intel-core-ultra-9-4970k-bfc-shows-up-in-geekbench-7-beats-ryzen-9-9950x3d2-in-single-core",
-      "title": "Intel Core Ultra 9 4970K BFC Shows Up in Geekbench 7, Beats Ryzen 9 9950X3D2 in Single-Core",
-      "original_title": "Intel Core Ultra 9 4970K BFC Shows Up in Geekbench 7, Beats Ryzen 9 9950X3D2 in Single-Core",
-      "image": "https://tpucdn.com/img/1KADbrPWoTiF2GuJ_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-11",
-      "summary": "Intel's big-cache Nova Lake-S flagship has finally shown up in Geekbench. The 28-core Ultra 9 4970K BFC was spotted on Geekbench 7.1 by AnandTech forum user 511, a few days after the Core Ultra 9 4950K also showed up on Geekbench. However, the 4970K ...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355735/intel-core-ultra-9-4970k-bfc-shows-up-in-geekbench-7-beats-ryzen-9-9950x3d2-in-single-core"
-    },
-    {
-      "id": "https://www.techpowerup.com/355733/atk-arc-01-revealed-as-43-g-ergo-gaming-mouse-with-paw-3955-sensor-and-usd-70-price",
-      "title": "ATK Arc 01 Revealed As 43 g Ergo Gaming Mouse With PAW 3955 Sensor and ~$70 Price",
-      "original_title": "ATK Arc 01 Revealed As 43 g Ergo Gaming Mouse With PAW 3955 Sensor and ~$70 Price",
-      "image": "https://tpucdn.com/img/JNQBPWiCZhVQvHef_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-11",
-      "summary": "ATK is no stranger to making affordable alternatives to big-name peripherals, and it appears to be doing that again with the ATK Arc 01 gaming mouse, which has just been announced by the brand's official Bilibili account. An official US launch has no...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355733/atk-arc-01-revealed-as-43-g-ergo-gaming-mouse-with-paw-3955-sensor-and-usd-70-price"
     }
   ]
 }
