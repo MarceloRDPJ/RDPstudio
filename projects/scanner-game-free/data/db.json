@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-15T09:32:59",
-  "display_date": "15/12/2026 09:32",
+  "last_updated": "2026-12-16T05:36:29",
+  "display_date": "16/12/2026 05:36",
   "status": "Active",
   "epic_data": {
     "status": "Online",
-    "latency": "294ms",
+    "latency": "234ms",
     "current_games": [
       {
         "title": "Skull and Bones Deluxe Edition",
@@ -38,7 +38,7 @@
       "source_count": 1,
       "reliability": "High",
       "category": "Free Games",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "summary": "Skull and Bones Deluxe Edition",
       "sources": [
         "Epic Games Store"
@@ -53,12 +53,102 @@
       "source_count": 1,
       "reliability": "High",
       "category": "Release Date",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "summary": "Disponível gratuitamente a partir de 17/12. Mystery Game 2 - Holiday Sale 2026",
       "sources": [
         "Epic Games Store"
       ],
       "url": "https://store.epicgames.com/p/holidaysale-mysterygame2-2026"
+    },
+    {
+      "id": "https://www.techpowerup.com/355861/rtings-suspects-some-tv-makers-are-tricking-its-tests",
+      "title": "RTINGS Suspects Some TV Makers Are Tricking Its Tests",
+      "original_title": "RTINGS Suspects Some TV Makers Are Tricking Its Tests",
+      "image": "https://tpucdn.com/img/yHWBS5hdpGtQMfmG_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-16",
+      "summary": "The RTINGS R&D team over on YouTube has found something interesting regarding how some TVs handle its reviews. The site, which recently found dead pixels creeping in on older WOLED TVs, spotted its own name inside an LG TV's software a few months ago...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355861/rtings-suspects-some-tv-makers-are-tricking-its-tests"
+    },
+    {
+      "id": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
+      "title": "The Rockstar employment tribunal: when might we hear a verdict, what happens next, and what could its outcomes mean?",
+      "original_title": "The Rockstar employment tribunal: when might we hear a verdict, what happens next, and what could its outcomes mean?",
+      "image": "https://assetsio.gnwcdn.com/iwgb-rockstar-tribunal.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-15",
+      "summary": " A year ago, 34 people were suddenly fired from Grand Theft Auto 6 maker Rockstar. They were marched from the office - 31 from Rockstar North in Scotland - without much explanation, and it's their retaliatory legal action against Rockstar that has ma...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes"
+    },
+    {
+      "id": "https://www.eurogamer.net/world-of-warcraft-executive-producer-kills-8-week-patch-cadence",
+      "title": "World of Warcraft just got a new executive producer, and his first major change is to kill the disastrous eight week patch cadence",
+      "original_title": "World of Warcraft just got a new executive producer, and his first major change is to kill the disastrous eight week patch cadence",
+      "image": "https://assetsio.gnwcdn.com/Ion-WoW.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-15",
+      "summary": " World of Warcraft's new executive producer Ion Hazzikostas has announced an end to the 8-week update cadence that has been in place for Blizzard's popular MMO. This comes following consecutive updates plagued with frustrating gameplay and graphical ...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/world-of-warcraft-executive-producer-kills-8-week-patch-cadence"
+    },
+    {
+      "id": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
+      "title": "Epic Games CCO claims Grand Theft Auto 6 features are not \"out of reach of AI\" as the Fortnite community rebels against genAI",
+      "original_title": "Epic Games CCO claims Grand Theft Auto 6 features are not \"out of reach of AI\" as the Fortnite community rebels against genAI",
+      "image": "https://assetsio.gnwcdn.com/Fortnite-GTA-6.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Epic News",
+      "date": "2026-12-15",
+      "summary": " Fortnite creator Epic Game's infatuation with generative AI continues, with the company's chief creative officer sharing his belief that even the features powering recent Game Awards 2026 darling, Grand Theft Auto 6, are not out of the reach for the...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai"
+    },
+    {
+      "id": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai",
+      "title": "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer",
+      "original_title": "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer",
+      "image": "https://assetsio.gnwcdn.com/kotor-remake-hk-47-screen-1.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-15",
+      "summary": " Developers of the upcoming Star Wars: Knights of The Old Republic Remake have said they're not using generative-AI in making the game, which includes art and asset-creation, and even extends to code. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai"
+    },
+    {
+      "id": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+      "title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
+      "original_title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
+      "image": "https://assetsio.gnwcdn.com/cloud-storage.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-15",
+      "summary": " We're closing in on the release date of the final part of the Final Fantasy 7 Remake series, with Final Fantasy 7 Revelation due to launch 8th April, 2027 for Xbox Series X/S, PlayStation 5, PC, and Nintendo Switch 2. And - after director Naoki Hama...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6"
     },
     {
       "id": "https://www.eurogamer.net/geralt-of-rivia-the-witcher-4-not-playable",
@@ -76,34 +166,19 @@
       "url": "https://www.eurogamer.net/geralt-of-rivia-the-witcher-4-not-playable"
     },
     {
-      "id": "https://www.techpowerup.com/355788/ocypus-unveils-sigma-c50-vertical-microatx-chassis",
-      "title": "(PR) Ocypus Unveils Sigma C50 Vertical microATX Chassis",
-      "original_title": "(PR) Ocypus Unveils Sigma C50 Vertical microATX Chassis",
-      "image": "https://tpucdn.com/img/BOPcJvwsLDQsOGKx_thm.jpg",
+      "id": "https://www.techpowerup.com/355859/google-fixes-antigravity-bug-that-hammered-ssds-with-unnecessary-writes",
+      "title": "Google Fixes Antigravity Bug That Hammered SSDs With Unnecessary Writes",
+      "original_title": "Google Fixes Antigravity Bug That Hammered SSDs With Unnecessary Writes",
+      "image": "https://tpucdn.com/img/dJ9GTtc7BEf5PQOX_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
       "date": "2026-12-15",
-      "summary": "Ocypus today officially announces the global launch of the Sigma C50, its first microATX vertical chassis designed for spatial efficiency and clean hardware presentation. Combining a continuous U-shaped panoramic glass panel with a vertical airflow l...",
+      "summary": "Last month, it was NVIDIA and AMD drivers hammering SSDs with unnecessary writes, but this time, it's Google's AI coding tool Antigravity. A user on Google's developer forum says it wrote about 1.01 TB to their Mac's SSD in just ten minutes, and roug...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355788/ocypus-unveils-sigma-c50-vertical-microatx-chassis"
-    },
-    {
-      "id": "https://www.techpowerup.com/355808/geralt-will-return-in-the-witcher-4-as-an-npc",
-      "title": "Geralt Will Return in The Witcher 4 As an NPC",
-      "original_title": "Geralt Will Return in The Witcher 4 As an NPC",
-      "image": "https://tpucdn.com/img/MEg0K8Y5aGQBY9Uk_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-15",
-      "summary": "We've known for a while that The Witcher 4 would switch things up on the protagonist front, with Ciri taking center stage in Geralt's stead. At The Game Awards 2026, and in an interview in November, we got a taste of what that might mean for the tone...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355808/geralt-will-return-in-the-witcher-4-as-an-npc"
+      "url": "https://www.techpowerup.com/355859/google-fixes-antigravity-bug-that-hammered-ssds-with-unnecessary-writes"
     },
     {
       "id": "https://www.techpowerup.com/355728/replace-per-seat-ai-subscriptions-with-a-usd-69-97-lifetime-plan-to-1min-ai",
@@ -121,49 +196,49 @@
       "url": "https://www.techpowerup.com/355728/replace-per-seat-ai-subscriptions-with-a-usd-69-97-lifetime-plan-to-1min-ai"
     },
     {
-      "id": "https://www.techpowerup.com/355819/server-revenue-nearly-doubles-to-a-record-usd-227-6-billion-in-q3-2026",
-      "title": "Server Revenue Nearly Doubles to a Record $227.6 Billion in Q3 2026",
-      "original_title": "Server Revenue Nearly Doubles to a Record $227.6 Billion in Q3 2026",
-      "image": "https://tpucdn.com/img/oXFmc2P9Qs7xRo6r_thm.jpg",
+      "id": "https://www.techpowerup.com/355856/larian-promises-over-an-hour-of-divinity-gameplay-in-2027",
+      "title": "Larian Promises \"Over an Hour\" of Divinity Gameplay in 2027",
+      "original_title": "Larian Promises \"Over an Hour\" of Divinity Gameplay in 2027",
+      "image": "https://tpucdn.com/img/gIlVrhHVCqfrrxde_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
       "date": "2026-12-15",
-      "summary": "It comes as no surprise that servers had another excellent quarter while PC shipments dropped 20%. According to IDC, server vendors brought in a record $227.6 billion in Q3 2026, which is a 97.3% year-over-year jump. That's also well above the $166.3...",
+      "summary": "Larian Studios, the game studio behind Baldur's Gate 3, announced in December 2025 that its next game would be Divinity, declaring that it would be the game studio's most ambitious game yet, however, not much has been heard about the project since. H...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355819/server-revenue-nearly-doubles-to-a-record-usd-227-6-billion-in-q3-2026"
+      "url": "https://www.techpowerup.com/355856/larian-promises-over-an-hour-of-divinity-gameplay-in-2027"
     },
     {
-      "id": "https://www.techpowerup.com/355818/rocket-league-moving-to-unreal-engine-6-in-season-26-per-leak",
-      "title": "Rocket League Moving to Unreal Engine 6 in Season 26, Per Leak",
-      "original_title": "Rocket League Moving to Unreal Engine 6 in Season 26, Per Leak",
-      "image": "https://tpucdn.com/img/FcWPjxGLBKXy7jpP_thm.jpg",
+      "id": "https://www.techpowerup.com/355857/gta-6-achievement-with-profane-name-keeps-getting-xbox-players-suspended",
+      "title": "GTA 6 Achievement With Profane Name Keeps Getting Xbox Players Suspended",
+      "original_title": "GTA 6 Achievement With Profane Name Keeps Getting Xbox Players Suspended",
+      "image": "https://tpucdn.com/img/8ZeyhM5whRNDyfBh_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-15",
+      "summary": "Grand Theft Auto has never been a game that takes itself too seriously, often indulging in slapstick comedy and adult humor to keep things upbeat. However, a GTA 6 achievement, which has a profane name, keeps getting Xbox players suspended. This achi...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355857/gta-6-achievement-with-profane-name-keeps-getting-xbox-players-suspended"
+    },
+    {
+      "id": "https://www.techpowerup.com/355855/intel-h910-chipset-for-nova-lake-s-shows-up-in-leaked-table",
+      "title": "Intel H910 Chipset for Nova Lake-S Shows Up in Leaked Table",
+      "original_title": "Intel H910 Chipset for Nova Lake-S Shows Up in Leaked Table",
+      "image": "https://tpucdn.com/img/8YiasCznP9dIwjZX_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Rumor",
       "date": "2026-12-15",
-      "summary": "Dataminer SamLeakss posted on X that Rocket League Season 25, which went live on December 14, is the last one running on Unreal Engine 3. The post itself is just one line and the Season 25 logo, with no date attached. If the leak pans out, that would...",
+      "summary": "Intel may be bringing back the entry-level \"H-series\" chipset for Nova Lake-S, after earlier leaks claimed otherwise. Leaker momomo_us has posted a table on X that lists H910 among Intel's 900-series desktop chipsets. The other chipsets have been con...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355818/rocket-league-moving-to-unreal-engine-6-in-season-26-per-leak"
-    },
-    {
-      "id": "https://www.techpowerup.com/355817/gigabyte-and-msi-to-ship-revived-rtx-3070-ti-first-followed-by-palit",
-      "title": "Gigabyte and MSI to Ship Revived RTX 3070 Ti First, Followed by Palit",
-      "original_title": "Gigabyte and MSI to Ship Revived RTX 3070 Ti First, Followed by Palit",
-      "image": "https://tpucdn.com/img/NQ0waLWJ2OssiHAo_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-15",
-      "summary": "It looks like the rumored RTX 3070 Ti revival might be running a little late. According to a new update from Chinese supply chain source Board Channels, the board partners involved are still in the production and testing phase, and some cards planned...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355817/gigabyte-and-msi-to-ship-revived-rtx-3070-ti-first-followed-by-palit"
+      "url": "https://www.techpowerup.com/355855/intel-h910-chipset-for-nova-lake-s-shows-up-in-leaked-table"
     },
     {
       "id": "https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97",
@@ -179,6 +254,51 @@
         "TechPowerUp"
       ],
       "url": "https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97"
+    },
+    {
+      "id": "https://www.techpowerup.com/355852/1047-games-makes-splitgate-and-empulse-free-to-play-gives-away-next-game-to-empulse-buyers",
+      "title": "1047 Games Makes Splitgate and Empulse Free-To-Play, Gives Away Next Game to Empulse Buyers",
+      "original_title": "1047 Games Makes Splitgate and Empulse Free-To-Play, Gives Away Next Game to Empulse Buyers",
+      "image": "https://tpucdn.com/img/CzLZGHiZsoJ4TXPw_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-15",
+      "summary": "1047 Games, the studio that previously launched the massively popular Splitgate and subsequent, significantly less popular Splitgate: Arena Reloaded, launched Empulse in June 2026, only to announce the game's closure, along with that of Arena Reloade...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355852/1047-games-makes-splitgate-and-empulse-free-to-play-gives-away-next-game-to-empulse-buyers"
+    },
+    {
+      "id": "https://www.techpowerup.com/355853/epic-games-ceo-thinks-ai-could-build-a-gta-6-sized-game-within-months",
+      "title": "Epic Games CEO Thinks AI Could Build a GTA 6-Sized Game Within Months",
+      "original_title": "Epic Games CEO Thinks AI Could Build a GTA 6-Sized Game Within Months",
+      "image": "https://tpucdn.com/img/eRLjkE6JgJGBGpNR_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-15",
+      "summary": "Epic Games CEO Tim Sweeney has joined his COO in arguing that AI isn't far from making something as big as GTA 6. Tim Sweeney is no stranger to controversial opinions, but this one might be a bit too far. The whole thing started over the weekend on X...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355853/epic-games-ceo-thinks-ai-could-build-a-gta-6-sized-game-within-months"
+    },
+    {
+      "id": "https://www.techpowerup.com/355849/minix-launches-er949-ai-ultra-mini-workstation-with-integrated-hardware-monitoring-display",
+      "title": "MINIX Launches ER949-AI Ultra Mini Workstation with Integrated Hardware Monitoring Display",
+      "original_title": "MINIX Launches ER949-AI Ultra Mini Workstation with Integrated Hardware Monitoring Display",
+      "image": "https://tpucdn.com/img/yIfx2wndzBd0ogjY_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-15",
+      "summary": "MINIX has launched the ER949-AI Ultra, a compact workstation that was showcased as a prototype this summer at Computex 2026. At that time, its unusual design caught our attention with an LCD screen integrated into the top panel. MINIX decided to keep...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355849/minix-launches-er949-ai-ultra-mini-workstation-with-integrated-hardware-monitoring-display"
     },
     {
       "id": "https://www.eurogamer.net/witcher-4-lady-gaga-already-played-the-series",
@@ -239,126 +359,6 @@
         "Eurogamer"
       ],
       "url": "https://www.eurogamer.net/after-the-runaway-success-of-baldurs-gate-3-were-finally-getting-our-first-look-at-larians-divinity-gameplay-in-april-2027"
-    },
-    {
-      "id": "https://www.eurogamer.net/next-remedy-game-unlike-control-resonant",
-      "title": "There's a reason Remedy's games all seem so different, and there's also more of a throughline between Control and Control Resonant than you may think",
-      "original_title": "There's a reason Remedy's games all seem so different, and there's also more of a throughline between Control and Control Resonant than you may think",
-      "image": "https://assetsio.gnwcdn.com/control-resonant-upside-down-new-york-shot-crop-1.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-14",
-      "summary": " Aside from the studio's inimitable sense of weirdery, If there's one thing you can count on Control and Alan Wake developer Remedy Entertainment to do, it's to surprise players with each new game. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/next-remedy-game-unlike-control-resonant"
-    },
-    {
-      "id": "https://www.eurogamer.net/nioh-4-interview-fresh-perspective-team-ninja",
-      "title": "Are we going to get Nioh 4? \"Nothing has been decided yet\", says Team Ninja, but the studio would \"like to create a Nioh with a fresh perspective\"",
-      "original_title": "Are we going to get Nioh 4? \"Nothing has been decided yet\", says Team Ninja, but the studio would \"like to create a Nioh with a fresh perspective\"",
-      "image": "https://assetsio.gnwcdn.com/nioh-series-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-14",
-      "summary": " I am a big fan of the Nioh games. You can probably tell from my review of this year's Nioh 3; I called it a \"historical high\" for developer Team Ninja, noting that I was particularly impressed by how \"the series, after three iterations, has finally ...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/nioh-4-interview-fresh-perspective-team-ninja"
-    },
-    {
-      "id": "https://www.eurogamer.net/marathon-cryo-archive-pve-expedition",
-      "title": "Bungie puts Cryo Archive hostilities on ice this week, as PvE comes to the brutal endgame map amidst community resurgence",
-      "original_title": "Bungie puts Cryo Archive hostilities on ice this week, as PvE comes to the brutal endgame map amidst community resurgence",
-      "image": "https://assetsio.gnwcdn.com/marathon-cryo-archive-gunfight.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-14",
-      "summary": " Marathon's new PvE game mode - Expeditions - seems to be going down well. After leading the game to a new spike in players, Bungie is introducing this slightly-less-intense game mode to the challenging Cryo Archive. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/marathon-cryo-archive-pve-expedition"
-    },
-    {
-      "id": "https://www.eurogamer.net/pragmata-capcom-negative-early-tester-feedback",
-      "title": "Capcom dev reveals early Pragmata player feedback was so brutal it probably caused all those delays, but the end result was clearly worth it",
-      "original_title": "Capcom dev reveals early Pragmata player feedback was so brutal it probably caused all those delays, but the end result was clearly worth it",
-      "image": "https://assetsio.gnwcdn.com/diana-header-pragmata.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-14",
-      "summary": " Given its critical acclaim and commercial success, it's hard to imagine Pragmata as anything but a huge hit for Capcom. Things didn't always look so rosy, however, especially during the game's extended development period, when early player feedback ...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/pragmata-capcom-negative-early-tester-feedback"
-    },
-    {
-      "id": "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam",
-      "title": "Path of Exile 2 breaks player records as full 1.0 launch arrives, reaching nearly 1 million concurrent players across all platforms",
-      "original_title": "Path of Exile 2 breaks player records as full 1.0 launch arrives, reaching nearly 1 million concurrent players across all platforms",
-      "image": "https://assetsio.gnwcdn.com/path-of-exile-2_SYf71x8.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-14",
-      "summary": " Action-RPG heavyweight Path of Exile 2 has launched, in full 1.0 form, breaking its player records in doing so, reaching nearly 1 million people concurrently. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam"
-    },
-    {
-      "id": "https://www.techpowerup.com/355816/leak-intel-nova-lakes-compute-tiles-are-mostly-tsmc-n2p-not-18a-p",
-      "title": "Leak: Intel Nova Lake's Compute Tiles Are Mostly TSMC N2P, Not 18A-P",
-      "original_title": "Leak: Intel Nova Lake's Compute Tiles Are Mostly TSMC N2P, Not 18A-P",
-      "image": "https://tpucdn.com/img/HyNh1ebA8fcoAhGm_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Rumor",
-      "date": "2026-12-14",
-      "summary": "Many in the industry were under the impression that Intel's upcoming Nova Lake heavily relied on Intel's own 18A-P node, but that may just not be true. According to reliable Intel leaker Jaykihn, only one compute tile in the lineup, a small 4P+0E con...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355816/leak-intel-nova-lakes-compute-tiles-are-mostly-tsmc-n2p-not-18a-p"
-    },
-    {
-      "id": "https://www.techpowerup.com/355814/asrock-releases-ws-t3000p-platinum-3000w-modular-psu",
-      "title": "ASRock Releases WS-T3000P Platinum 3000W Modular PSU",
-      "original_title": "ASRock Releases WS-T3000P Platinum 3000W Modular PSU",
-      "image": "https://tpucdn.com/img/ICBGSnhqUDuewNR8_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-14",
-      "summary": "ASRock has listed the WS-T3000P, a massive 3000 W, 80 Plus Platinum certified power supply from the Taichi series designed for workstation systems. It uses a standard ATX form factor and measures 180 x 150 x 86 mm. The PSU has a fully modular cable d...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355814/asrock-releases-ws-t3000p-platinum-3000w-modular-psu"
-    },
-    {
-      "id": "https://www.techpowerup.com/355813/microsoft-rebuilds-the-xbox-pc-app-in-rust-cuts-startup-time-to-1-7-seconds",
-      "title": "Microsoft Rebuilds the Xbox PC App in Rust, Cuts Startup Time to 1.7 Seconds",
-      "original_title": "Microsoft Rebuilds the Xbox PC App in Rust, Cuts Startup Time to 1.7 Seconds",
-      "image": "https://tpucdn.com/img/rR4Ii3UgD2WJ29PQ_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-14",
-      "summary": "It looks like Microsoft is hard at work trying to improve its Xbox app, and it has just posted some promising results. According to CEO Asha Sharma's X post, a small team rewrote the Xbox app in Rust, and it now boots in under two seconds while using...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355813/microsoft-rebuilds-the-xbox-pc-app-in-rust-cuts-startup-time-to-1-7-seconds"
     }
   ]
 }
