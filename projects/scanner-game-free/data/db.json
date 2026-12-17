@@ -1,64 +1,334 @@
 {
-  "last_updated": "2026-12-16T20:49:14",
-  "display_date": "16/12/2026 20:49",
+  "last_updated": "2026-12-17T17:41:16",
+  "display_date": "17/12/2026 17:41",
   "status": "Active",
   "epic_data": {
     "status": "Online",
-    "latency": "253ms",
+    "latency": "139ms",
     "current_games": [
       {
-        "title": "Skull and Bones Deluxe Edition",
-        "description": "Skull and Bones Deluxe Edition",
-        "image": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
-        "url": "https://store.epicgames.com/p/holidaysale-mysterygame1-2026",
-        "price": "0",
-        "start_date": "2026-12-10T16:00:00.000Z",
-        "end_date": "2026-12-17T16:00:00.000Z"
-      }
-    ],
-    "upcoming_games": [
-      {
-        "title": "Mystery Game 2 - Holiday Sale 2026",
-        "description": "Mystery Game 2 - Holiday Sale 2026",
-        "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+        "title": "My Time at Sandrock",
+        "description": "My Time at Sandrock",
+        "image": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
         "url": "https://store.epicgames.com/p/holidaysale-mysterygame2-2026",
         "price": "0",
         "start_date": "2026-12-17T16:00:00.000Z",
         "end_date": "2026-12-18T16:00:00.000Z"
       }
     ],
+    "upcoming_games": [
+      {
+        "title": "Mystery Game 3 - Holiday Sale 2026",
+        "description": "Mystery Game 3 - Holiday Sale 2026",
+        "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+        "url": "https://store.epicgames.com/p/holidaysale-mysterygame3-2026",
+        "price": "0",
+        "start_date": "2026-12-18T16:00:00.000Z",
+        "end_date": "2026-12-19T16:00:00.000Z"
+      }
+    ],
     "mystery_detected": true
   },
   "items": [
     {
-      "id": "https://store.epicgames.com/p/holidaysale-mysterygame1-2026",
-      "title": "GRÁTIS: Skull and Bones Deluxe Edition",
-      "original_title": "Skull and Bones Deluxe Edition",
-      "image": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
+      "id": "https://store.epicgames.com/p/holidaysale-mysterygame2-2026",
+      "title": "GRÁTIS: My Time at Sandrock",
+      "original_title": "My Time at Sandrock",
+      "image": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
       "source_count": 1,
       "reliability": "High",
       "category": "Free Games",
-      "date": "2026-12-16",
-      "summary": "Skull and Bones Deluxe Edition",
-      "sources": [
-        "Epic Games Store"
-      ],
-      "url": "https://store.epicgames.com/p/holidaysale-mysterygame1-2026"
-    },
-    {
-      "id": "https://store.epicgames.com/p/holidaysale-mysterygame2-2026",
-      "title": "EM BREVE: Mystery Game 2 - Holiday Sale 2026",
-      "original_title": "Mystery Game 2 - Holiday Sale 2026",
-      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Release Date",
-      "date": "2026-12-16",
-      "summary": "Disponível gratuitamente a partir de 17/12. Mystery Game 2 - Holiday Sale 2026",
+      "date": "2026-12-17",
+      "summary": "My Time at Sandrock",
       "sources": [
         "Epic Games Store"
       ],
       "url": "https://store.epicgames.com/p/holidaysale-mysterygame2-2026"
+    },
+    {
+      "id": "https://store.epicgames.com/p/holidaysale-mysterygame3-2026",
+      "title": "EM BREVE: Mystery Game 3 - Holiday Sale 2026",
+      "original_title": "Mystery Game 3 - Holiday Sale 2026",
+      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Release Date",
+      "date": "2026-12-17",
+      "summary": "Disponível gratuitamente a partir de 18/12. Mystery Game 3 - Holiday Sale 2026",
+      "sources": [
+        "Epic Games Store"
+      ],
+      "url": "https://store.epicgames.com/p/holidaysale-mysterygame3-2026"
+    },
+    {
+      "id": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series",
+      "title": "Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments",
+      "original_title": "Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments",
+      "image": "https://assetsio.gnwcdn.com/injustice-3-looking-back-custom-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-17",
+      "summary": " One of the biggest reveals during The Game Awards 2026 was, of course, Injustice 3, with NetherRealm chief creative officer Ed Boon walking on stage and giving the world the first official look at the studio's next DC fighter. In the wake of this an...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series"
+    },
+    {
+      "id": "https://www.eurogamer.net/clutch-forza-horizon-devs-preview",
+      "title": "Clutch is a triple-threat: three racing games in one eccentric, story-led, open-world racing game - but is that enough to stand out from the pack?",
+      "original_title": "Clutch is a triple-threat: three racing games in one eccentric, story-led, open-world racing game - but is that enough to stand out from the pack?",
+      "image": "https://assetsio.gnwcdn.com/Clutch-header-preview.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-17",
+      "summary": " Clutch is bringing story to racing games. I'd say it's bringing story back to racing games but I'm scratching my head to remember any racing games with stories in. The Need for Speed series, maybe? They had some bad ones. But Maverick Games - a stud...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/clutch-forza-horizon-devs-preview"
+    },
+    {
+      "id": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
+      "title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
+      "original_title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
+      "image": "https://assetsio.gnwcdn.com/GTA-6-All-Points-Of-No-Return---Header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-17",
+      "summary": " Grand Theft Auto 6 was not only the best-selling video in the US in November 2026 - and the best-selling title released in 2026 altogether - it also broke industry records by claiming the biggest video game launch in US history, based on dollar sale...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report"
+    },
+    {
+      "id": "https://www.eurogamer.net/gta-6-lucia-caminos-no-one-way-to-be-latina",
+      "title": "GTA 6's Lucia Caminos shows us there is no one way to be Latina",
+      "original_title": "GTA 6's Lucia Caminos shows us there is no one way to be Latina",
+      "image": "https://assetsio.gnwcdn.com/gta-6-tips-header.png?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-17",
+      "summary": " Lucia Caminos is the grand star of Grand Theft Auto 6. Even when I'm not playing as her, she can't escape Jason Duval's – and, by proxy, my own – thoughts. In the early hours of the game I play as her partner Jason, for instance, and as him, I fix t...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/gta-6-lucia-caminos-no-one-way-to-be-latina"
+    },
+    {
+      "id": "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran",
+      "title": "Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios sees leadership shake-up",
+      "original_title": "Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios sees leadership shake-up",
+      "image": "https://assetsio.gnwcdn.com/Halo-2-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-17",
+      "summary": " CJ Cowan, a Bungie veteran, and key figure in Halo history, has joined the Methodical Games team as narrative design director on its as-yet-unrevealed Halo game. Cowan is a 13-year veteran of Bungie: he initially joined the Seattle-based developer w...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran"
+    },
+    {
+      "id": "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red",
+      "title": "After being snubbed in The Witcher 3, CD Projekt Red is doing Iorveth justice and making him a key character in The Witcher 4",
+      "original_title": "After being snubbed in The Witcher 3, CD Projekt Red is doing Iorveth justice and making him a key character in The Witcher 4",
+      "image": "https://assetsio.gnwcdn.com/Iorveth-witcher-4.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-17",
+      "summary": " Aside from Lady Gaga's reveal as Orellia, arguably the biggest The Witcher 4 news from The Game Awards 2026 was the return of Iorveth (Iorweth), the Elven rebel who played a major role in The Witcher 2: Assassins of Kings. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red"
+    },
+    {
+      "id": "https://www.eurogamer.net/world-of-warcraft-forever-raids-nerfed",
+      "title": "World of Warcraft: Forever's raids have been made significantly easier after the vast majority of players couldn't handle them",
+      "original_title": "World of Warcraft: Forever's raids have been made significantly easier after the vast majority of players couldn't handle them",
+      "image": "https://assetsio.gnwcdn.com/world-of-warcraft-forever-dwarf-shaman-jpg.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-17",
+      "summary": " World of Warcraft: Forever's developers have introduced widespread nerfs across its new raids: the Barrow Deeps and Hyjal Summit. All bosses have had their health and damage dropped by double-digit percentages, as the vast majority of players strugg...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/world-of-warcraft-forever-raids-nerfed"
+    },
+    {
+      "id": "https://www.eurogamer.net/vampire-survivors-final-update-expansion-details",
+      "title": "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027",
+      "original_title": "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027",
+      "image": "https://assetsio.gnwcdn.com/vampire-survivors-final-update-trailer-grab-2.jpeg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-17",
+      "summary": " Vampire Survivors is embarking on the path to end its years of support, starting with one final expansion called Final Update. This is actually not the last piece of content in development for the roguelite auto-shooter, and in typical fashion, it h...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/vampire-survivors-final-update-expansion-details"
+    },
+    {
+      "id": "https://www.techpowerup.com/355902/veteran-bungie-halo-writer-joins-activisions-methodical-games-to-lead-the-next-halo-narrative",
+      "title": "Veteran Bungie Halo Writer Joins Activision's Methodical Games To Lead the Next Halo Narrative",
+      "original_title": "Veteran Bungie Halo Writer Joins Activision's Methodical Games To Lead the Next Halo Narrative",
+      "image": "https://tpucdn.com/img/HhlikbCdiCA7feZr_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-17",
+      "summary": "We recently reported that Activision had spun up a new game studio, Methodical Games, to develop the next Halo game, while Xbox kept a skeleton crew at Halo Studios to manage existing Halo games. Now, as reported by Variety, Methodical Games has hire...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355902/veteran-bungie-halo-writer-joins-activisions-methodical-games-to-lead-the-next-halo-narrative"
+    },
+    {
+      "id": "https://www.techpowerup.com/355904/fsp-group-unveils-the-enerxcube-450-m-550-m-all-in-one-psu-plus-bbu",
+      "title": "(PR) FSP Group Unveils the EnerXCube 450-M / 550-M All-in-One PSU Plus BBU",
+      "original_title": "(PR) FSP Group Unveils the EnerXCube 450-M / 550-M All-in-One PSU Plus BBU",
+      "image": "https://tpucdn.com/img/TW6rfSf0Zx1LgESb_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-17",
+      "summary": "FSP Group, a leading global power supply manufacturer, has officially launched the all-new EnerXCube series (EnerXCube 450-M / 550-M) All-in-One ATX PSU plus BBU (Power Supply Unit + Battery Backup Unit). With the booming development of AI computing ...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355904/fsp-group-unveils-the-enerxcube-450-m-550-m-all-in-one-psu-plus-bbu"
+    },
+    {
+      "id": "https://www.techpowerup.com/355728/replace-per-seat-ai-subscriptions-with-a-usd-69-97-lifetime-plan-to-1min-ai",
+      "title": "Replace Per-Seat AI Subscriptions With a $69.97 Lifetime Plan to 1min.AI",
+      "original_title": "Replace Per-Seat AI Subscriptions With a $69.97 Lifetime Plan to 1min.AI",
+      "image": "https://tpucdn.com/img/TPR1iBNwQyAckQug_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-17",
+      "summary": "Most AI tools bill per seat, so giving a small team chat, writing, and image tools means paying for several accounts every month. A cheaper way to equip everyone is 1min.AI, a single workspace for AI chat, writing, images, audio, and video. Its Advan...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355728/replace-per-seat-ai-subscriptions-with-a-usd-69-97-lifetime-plan-to-1min-ai"
+    },
+    {
+      "id": "https://www.techpowerup.com/355882/intel-releases-arc-gpu-graphics-drivers-101-9263-beta",
+      "title": "Intel Releases Arc GPU Graphics Drivers 101.9263 Beta",
+      "original_title": "Intel Releases Arc GPU Graphics Drivers 101.9263 Beta",
+      "image": "https://tpucdn.com/img/sBIpC1Q1I9cgHm1q_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-17",
+      "summary": "Intel has released a new Beta driver version 101.9263 for Arc GPUs. This one is from the company's Beta Feature Driver track, which is separate from last week's 101.9261 WHQL release with Game Ready support for Path of Exile 2. You won't find any gam...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355882/intel-releases-arc-gpu-graphics-drivers-101-9263-beta"
+    },
+    {
+      "id": "https://www.techpowerup.com/355879/amd-software-adrenalin-26-12-1-whql-drivers-released",
+      "title": "AMD Software Adrenalin 26.12.1 WHQL Drivers Released",
+      "original_title": "AMD Software Adrenalin 26.12.1 WHQL Drivers Released",
+      "image": "https://tpucdn.com/img/TDBzWWwihAXH0HEJ_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-17",
+      "summary": "AMD today released its latest Adrenalin graphics drivers, version 26.12.11 WHQL, bringing a host of new features and game support. This driver version now supports the Microsoft DirectX Compute Graph Compiler (DXCGC) for RDNA 4 GPUs, including the Ra...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355879/amd-software-adrenalin-26-12-1-whql-drivers-released"
+    },
+    {
+      "id": "https://www.techpowerup.com/355900/lg-to-unveil-brightest-ultragear-5k2k-oled-gaming-monitor-yet-with-an-ai-sidekick-at-ces-2027",
+      "title": "(PR) LG to Unveil Brightest UltraGear 5K2K OLED Gaming Monitor Yet With an AI Sidekick at CES 2027",
+      "original_title": "(PR) LG to Unveil Brightest UltraGear 5K2K OLED Gaming Monitor Yet With an AI Sidekick at CES 2027",
+      "image": "https://tpucdn.com/img/6sHR3pzErXaqheb9_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-17",
+      "summary": "LG Electronics (LG) will unveil its third-generation LG UltraGear evo GX9 gaming monitor (model 45GX950C) at CES 2027. Featuring a 45-inch 5K2K (5,120 x 2,160) OLED display with peak brightness up to 1,700 nits, the new GX9 builds on the legacy of th...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355900/lg-to-unveil-brightest-ultragear-5k2k-oled-gaming-monitor-yet-with-an-ai-sidekick-at-ces-2027"
+    },
+    {
+      "id": "https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97",
+      "title": "Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97",
+      "original_title": "Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97",
+      "image": "https://tpucdn.com/img/afRenXMffw6Fc720_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-17",
+      "summary": "Microsoft sells its current Office apps through Microsoft 365, a subscription you renew to keep the apps working. One way to avoid the renewal is Microsoft Office Professional 2021 for Windows. A lifetime license costs a one-time $29.97 (reg. $219.99...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97"
+    },
+    {
+      "id": "https://www.techpowerup.com/355895/path-of-exile-2-free-to-play-launch-draws-in-nearly-1-million-players",
+      "title": "Path Of Exile 2 Free-To-Play Launch Draws in Nearly 1 Million Players",
+      "original_title": "Path Of Exile 2 Free-To-Play Launch Draws in Nearly 1 Million Players",
+      "image": "https://tpucdn.com/img/m0aIyxPgNZY3GAvi_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-17",
+      "summary": "Path of Exile 2 officially launched out of Early Access on December 11, also receiving an updated free-to-play pricing structure and a slew of QoL and content updates at the same time—with highlights including the conclusion to the campaign, four new...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355895/path-of-exile-2-free-to-play-launch-draws-in-nearly-1-million-players"
+    },
+    {
+      "id": "https://www.techpowerup.com/355896/intel-nova-lake-s-die-shot-gives-an-early-look-at-its-tile-layout-and-bfc-cache",
+      "title": "Intel Nova Lake-S \"Die Shot\" Gives an Early Look at Its Tile Layout and BFC Cache",
+      "original_title": "Intel Nova Lake-S \"Die Shot\" Gives an Early Look at Its Tile Layout and BFC Cache",
+      "image": "https://tpucdn.com/img/ZHvaSkiaVttEDn3u_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-17",
+      "summary": "We may have just gotten an early close look at Intel's big-cache Nova Lake-S chip. This comes from reliable Intel leaker Jaykihn, but not in the usual way. It's actually Jaykihn's new avatar on X, which was spotted by Wccftech. It shows a bare proces...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355896/intel-nova-lake-s-die-shot-gives-an-early-look-at-its-tile-layout-and-bfc-cache"
+    },
+    {
+      "id": "https://www.techpowerup.com/355893/lenovo-legion-7n-leaked-as-new-rtx-spark-gaming-laptop",
+      "title": "Lenovo Legion 7n Leaked as New RTX Spark Gaming Laptop",
+      "original_title": "Lenovo Legion 7n Leaked as New RTX Spark Gaming Laptop",
+      "image": "https://tpucdn.com/img/gI7i0LSrlM9BbYEA_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Rumor",
+      "date": "2026-12-17",
+      "summary": "In the lead-up to CES 2027, we've already seen leaks mention a new Lenovo gaming handheld powered by Intel Arc G3 Extreme CPU, and now, as per a Windows Latest report, it seems as though Lenovo will also be releasing a new gaming laptop with NVIDIA's...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355893/lenovo-legion-7n-leaked-as-new-rtx-spark-gaming-laptop"
     },
     {
       "id": "https://www.eurogamer.net/marathon-free-starter-edition-reveal",
@@ -89,276 +359,6 @@
         "Eurogamer"
       ],
       "url": "https://www.eurogamer.net/pragmata-sold-over-3-million-capcom"
-    },
-    {
-      "id": "https://www.eurogamer.net/game-awards-star-wars-knights-of-the-old-republic-remake-leak",
-      "title": "The Game Awards reportedly asked Star Wars: Knights of the Old Republic's publisher to pay for a trailer slot after the RPG remake leaked early",
-      "original_title": "The Game Awards reportedly asked Star Wars: Knights of the Old Republic's publisher to pay for a trailer slot after the RPG remake leaked early",
-      "image": "https://assetsio.gnwcdn.com/Star-Wars-KOTOR-remake.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Rumor",
-      "date": "2026-12-16",
-      "summary": " Star Wars: Knights of the Old Republic Remake made a dramatic return at this year's The Game Awards show, but the long-awaited game's big re-re-reveal didn't quite go as planned. A leak before the livestream almost derailed Saber Interactive's trail...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/game-awards-star-wars-knights-of-the-old-republic-remake-leak"
-    },
-    {
-      "id": "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors",
-      "title": "11 years later, Star Citizen spin-off Squadron 42 gets a release date, but it's struggling to hide its age",
-      "original_title": "11 years later, Star Citizen spin-off Squadron 42 gets a release date, but it's struggling to hide its age",
-      "image": "https://assetsio.gnwcdn.com/squadron42-star-citizen.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-16",
-      "summary": " Squadron 42 finally has a release date. This is the star-studded single-player Star Citizen spin-off we've been waiting for, in some form, for more than a decade. The one with all the Hollywood actors in. The one that's supposed to sell the dramatic...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors"
-    },
-    {
-      "id": "https://www.eurogamer.net/saudi-arabia-public-investment-fund-savvy-games-group-ea-merger",
-      "title": "Saudi Arabia's Public Investment Fund confirms EA merger with Savvy Games Group",
-      "original_title": "Saudi Arabia's Public Investment Fund confirms EA merger with Savvy Games Group",
-      "image": "https://assetsio.gnwcdn.com/hrw.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-16",
-      "summary": " Saudi Arabia's sovereign wealth fund, Public Investment Fund (PIF), has announced its intention to merge Savvy Games Group with Battlefield, The Sims and Madden publisher EA. The news follows a Financial Times report from earlier in December that sa...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/saudi-arabia-public-investment-fund-savvy-games-group-ea-merger"
-    },
-    {
-      "id": "https://www.eurogamer.net/grand-theft-auto-6-weird-florida-loving-homage",
-      "title": "Grand Theft Auto 6 is no mockery of \"weird Florida\" - it's a loving homage",
-      "original_title": "Grand Theft Auto 6 is no mockery of \"weird Florida\" - it's a loving homage",
-      "image": "https://assetsio.gnwcdn.com/gta-6-leonida-1.jpeg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-16",
-      "summary": " Bud is a star-gazer, a space-dreamer, a UFO-spotter. You find him driving about Lummox and Kelly County, but only after the sun has gone down. I encountered him in a car park near Dawson Dam, perched on top of his pick-up truck, chugging beers and r...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-weird-florida-loving-homage"
-    },
-    {
-      "id": "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact",
-      "title": "Between the record-breaking launch of GTA 6 and a renewed love for single-player, CD Projekt Red feels confident in The Witcher 4",
-      "original_title": "Between the record-breaking launch of GTA 6 and a renewed love for single-player, CD Projekt Red feels confident in The Witcher 4",
-      "image": "https://assetsio.gnwcdn.com/Witcher-4-Ma%C5%82gorzata.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-16",
-      "summary": " The Game Awards 2026 showed that there's still a big appetite for single-player games. With Grand Theft Auto 6 taking home the vast majority of awards it was nominated for - and multiple developers speaking on the continued appeal of single player e...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact"
-    },
-    {
-      "id": "https://www.eurogamer.net/witcher-4-zayin-celebrity-characters",
-      "title": "Witcher 4 devs don't just cast celebrities for the sake of it: CDPR starts with the writing then attaches talent to \"elevate it even more\"",
-      "original_title": "Witcher 4 devs don't just cast celebrities for the sake of it: CDPR starts with the writing then attaches talent to \"elevate it even more\"",
-      "image": "https://assetsio.gnwcdn.com/Witcher-4-Kapuscinski.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-16",
-      "summary": " The Game Awards ended up being a big night for the developers at CD Projekt Red, who showed off a new cinematic trailer ahead of The Witcher 4's tentative 2028 release. Fans of the series were drawn in by celebrities such as musician Lady Gaga and a...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/witcher-4-zayin-celebrity-characters"
-    },
-    {
-      "id": "https://www.eurogamer.net/until-dawn-2-frame-rate-graphics-modes-ps5-pro",
-      "title": "Until Dawn 2 isn't going to run at 60fps even on PS5 Pro, though it should at least look better",
-      "original_title": "Until Dawn 2 isn't going to run at 60fps even on PS5 Pro, though it should at least look better",
-      "image": "https://assetsio.gnwcdn.com/until-dawn-2-screen-chicken-1.jpeg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-16",
-      "summary": " Until Dawn 2, the sequel to 2015's Until Dawn, is only going to run at 30fps, it seems - on both PlayStation 5 and PS5 Pro. The game's PlayStation Store page confirmed it does not offer graphic mode options on either console. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/until-dawn-2-frame-rate-graphics-modes-ps5-pro"
-    },
-    {
-      "id": "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass-gods-restrictions",
-      "title": "Fire Emblem: Fortunes Weave's second Expansion Pass update is live now, and lets you \"enlist the aid of powerful gods\", but there's a catch",
-      "original_title": "Fire Emblem: Fortunes Weave's second Expansion Pass update is live now, and lets you \"enlist the aid of powerful gods\", but there's a catch",
-      "image": "https://assetsio.gnwcdn.com/fire-emblem-dlc-2.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-16",
-      "summary": " As Nintendo teased last week, Wave 2 of the Fire Emblem: Fortune's Weave Expansion Pass is now live. The downloadable content, which arrives as part of the 1.2.0 update, is available to add to your game right now. As promised in previous updates, th...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass-gods-restrictions"
-    },
-    {
-      "id": "https://www.techpowerup.com/355880/8bitdo-introduces-riviera-keyboard-and-mouse-set",
-      "title": "8BitDo Introduces Riviera Keyboard and Mouse Set",
-      "original_title": "8BitDo Introduces Riviera Keyboard and Mouse Set",
-      "image": "https://tpucdn.com/img/PFYhtNmPXr9vkVVo_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-16",
-      "summary": "8BitDo has teamed up with industrial designer Hartmut Esslinger, founder of frog design and a contributor to Apple's design language in the 1980s, for the Riviera Keyboard and Mouse Set. The look is inspired by 1950s Buick cars, using sky blue, cream...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355880/8bitdo-introduces-riviera-keyboard-and-mouse-set"
-    },
-    {
-      "id": "https://www.techpowerup.com/355878/8bitdo-launches-retro-68he-8bitdos-first-hall-effect-gaming-keyboard",
-      "title": "8BitDo Launches Retro 68HE: 8BitDo's First Hall Effect Gaming Keyboard",
-      "original_title": "8BitDo Launches Retro 68HE: 8BitDo's First Hall Effect Gaming Keyboard",
-      "image": "https://tpucdn.com/img/JuLkaNaOo8d9Wdyc_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-16",
-      "summary": "8BitDo just announced its Retro 68HE, a new gaming keyboard that features two firsts for the company: A CNC aluminium case and Hall effect switches. The Retro 68HE is designed for FPS gamers, featuring a compact 68-key layout that allows for more mou...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355878/8bitdo-launches-retro-68he-8bitdos-first-hall-effect-gaming-keyboard"
-    },
-    {
-      "id": "https://www.techpowerup.com/355728/replace-per-seat-ai-subscriptions-with-a-usd-69-97-lifetime-plan-to-1min-ai",
-      "title": "Replace Per-Seat AI Subscriptions With a $69.97 Lifetime Plan to 1min.AI",
-      "original_title": "Replace Per-Seat AI Subscriptions With a $69.97 Lifetime Plan to 1min.AI",
-      "image": "https://tpucdn.com/img/TPR1iBNwQyAckQug_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-16",
-      "summary": "Most AI tools bill per seat, so giving a small team chat, writing, and image tools means paying for several accounts every month. A cheaper way to equip everyone is 1min.AI, a single workspace for AI chat, writing, images, audio, and video. Its Advan...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355728/replace-per-seat-ai-subscriptions-with-a-usd-69-97-lifetime-plan-to-1min-ai"
-    },
-    {
-      "id": "https://www.techpowerup.com/355876/stardew-valley-devs-upcoming-cozy-rpg-haunted-chocolatier-will-lean-into-rpg-mechanics",
-      "title": "Stardew Valley Dev's Upcoming Cozy RPG \"Haunted Chocolatier\" Will Lean Into RPG Mechanics",
-      "original_title": "Stardew Valley Dev's Upcoming Cozy RPG \"Haunted Chocolatier\" Will Lean Into RPG Mechanics",
-      "image": "https://tpucdn.com/img/O1MIHZjznvbAw17t_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-16",
-      "summary": "Eric Barone (aka ConcernedApe), the developer behind the ultra-popular Stardew Valley, announced his upcoming game, Haunted Chocolatier, over five years ago, and while there have been sporadic development updates from the solo dev, not much concrete ...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355876/stardew-valley-devs-upcoming-cozy-rpg-haunted-chocolatier-will-lean-into-rpg-mechanics"
-    },
-    {
-      "id": "https://www.techpowerup.com/355877/squadron-42-sets-course-for-june-30-2027-release",
-      "title": "(PR) Squadron 42 Sets Course for June 30, 2027 Release",
-      "original_title": "(PR) Squadron 42 Sets Course for June 30, 2027 Release",
-      "image": "https://tpucdn.com/img/YvuisiwJIsa2lJtk_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-16",
-      "summary": "Cloud Imperium Games has announced that Squadron 42, the highly anticipated, cinematic single-player sci-fi adventure set in the expansive Star Citizen universe, will launch worldwide on June 30, 2027. Fans can wishlist the game on Steam here. Featur...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355877/squadron-42-sets-course-for-june-30-2027-release"
-    },
-    {
-      "id": "https://www.techpowerup.com/355874/umc-and-silicon-box-collaborate-to-advance-panel-level-packaging-solution",
-      "title": "(PR) UMC and Silicon Box Collaborate to Advance Panel Level Packaging Solution",
-      "original_title": "(PR) UMC and Silicon Box Collaborate to Advance Panel Level Packaging Solution",
-      "image": "https://tpucdn.com/img/yFERG7Z2YoCIFejF_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-16",
-      "summary": "United Microelectronics Corporation (NYSE: UMC, TWSE: 2303) (\"UMC\") and Silicon Box today announced a collaboration to advance the commercialization of panel-level packaging solutions to meet the needs of next-generation AI infrastructure and other h...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355874/umc-and-silicon-box-collaborate-to-advance-panel-level-packaging-solution"
-    },
-    {
-      "id": "https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97",
-      "title": "Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97",
-      "original_title": "Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97",
-      "image": "https://tpucdn.com/img/afRenXMffw6Fc720_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-16",
-      "summary": "Microsoft sells its current Office apps through Microsoft 365, a subscription you renew to keep the apps working. One way to avoid the renewal is Microsoft Office Professional 2021 for Windows. A lifetime license costs a one-time $29.97 (reg. $219.99...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97"
-    },
-    {
-      "id": "https://www.techpowerup.com/355871/nvidia-rtx-3070-ti-re-release-rumors-tip-limited-availability-and-pricing-below-rtx-5060-ti",
-      "title": "NVIDIA RTX 3070 Ti Re-Release Rumors Tip Limited Availability and Pricing Below RTX 5060 Ti",
-      "original_title": "NVIDIA RTX 3070 Ti Re-Release Rumors Tip Limited Availability and Pricing Below RTX 5060 Ti",
-      "image": "https://tpucdn.com/img/XXlqDTZQZ8TJzvaq_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-16",
-      "summary": "We recently reported that NVIDIA was slated to restart production on the GeForce RTX 3070 Ti in order to fill GPU demand, with \"new\" stock expected to be available around late December or early January. However, a new rumor out of DIYAPE (via @Uniko'...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355871/nvidia-rtx-3070-ti-re-release-rumors-tip-limited-availability-and-pricing-below-rtx-5060-ti"
-    },
-    {
-      "id": "https://www.techpowerup.com/355873/micron-and-apple-expand-partnership-with-american-made-memory",
-      "title": "(PR) Micron and Apple Expand Partnership with American-made Memory",
-      "original_title": "(PR) Micron and Apple Expand Partnership with American-made Memory",
-      "image": "https://tpucdn.com/img/9hYssCru0Bp7hG6n_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-16",
-      "summary": "Micron Technology, Inc. (Nasdaq: MU) and Apple (Nasdaq: AAPL) today announced a set of strategic agreements that expand their long-standing partnership. At the center of the collaboration is the development of a memory solution to be integrated into ...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355873/micron-and-apple-expand-partnership-with-american-made-memory"
-    },
-    {
-      "id": "https://www.techpowerup.com/355872/kioxia-develops-eg8-series-pcie-5-0-client-ssds-featuring-bics-flash-generation-8-qlc-flash-memory",
-      "title": "(PR) Kioxia Develops EG8 Series PCIe 5.0 Client SSDs Featuring BiCS FLASH Generation 8 QLC Flash Memory",
-      "original_title": "(PR) Kioxia Develops EG8 Series PCIe 5.0 Client SSDs Featuring BiCS FLASH Generation 8 QLC Flash Memory",
-      "image": "https://tpucdn.com/img/yJ8HEMXbrBKc7wFo_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-16",
-      "summary": "Kioxia Corporation today announced the development of the KIOXIA EG8 Series, a new family of client solid-state drives (SSDs) supporting PCIe 5.0 and featuring KIOXIA's BiCS FLASH generation 8 quadruple-level cell (QLC) flash memory. Compared with th...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355872/kioxia-develops-eg8-series-pcie-5-0-client-ssds-featuring-bics-flash-generation-8-qlc-flash-memory"
     }
   ]
 }
