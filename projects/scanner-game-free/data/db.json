@@ -1,64 +1,289 @@
 {
-  "last_updated": "2026-12-17T17:41:16",
-  "display_date": "17/12/2026 17:41",
+  "last_updated": "2026-12-18T17:26:16",
+  "display_date": "18/12/2026 17:26",
   "status": "Active",
   "epic_data": {
     "status": "Online",
-    "latency": "139ms",
+    "latency": "354ms",
     "current_games": [
       {
-        "title": "My Time at Sandrock",
-        "description": "My Time at Sandrock",
-        "image": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
-        "url": "https://store.epicgames.com/p/holidaysale-mysterygame2-2026",
-        "price": "0",
-        "start_date": "2026-12-17T16:00:00.000Z",
-        "end_date": "2026-12-18T16:00:00.000Z"
-      }
-    ],
-    "upcoming_games": [
-      {
-        "title": "Mystery Game 3 - Holiday Sale 2026",
-        "description": "Mystery Game 3 - Holiday Sale 2026",
-        "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+        "title": "PlateUp!",
+        "description": "PlateUp!",
+        "image": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png",
         "url": "https://store.epicgames.com/p/holidaysale-mysterygame3-2026",
         "price": "0",
         "start_date": "2026-12-18T16:00:00.000Z",
         "end_date": "2026-12-19T16:00:00.000Z"
       }
     ],
+    "upcoming_games": [
+      {
+        "title": "Mystery Game 4 - Holiday Sale 2026",
+        "description": "Mystery Game 4 - Holiday Sale 2026",
+        "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+        "url": "https://store.epicgames.com/p/holidaysale-mysterygame4-2026",
+        "price": "0",
+        "start_date": "2026-12-19T16:00:00.000Z",
+        "end_date": "2026-12-20T16:00:00.000Z"
+      }
+    ],
     "mystery_detected": true
   },
   "items": [
     {
-      "id": "https://store.epicgames.com/p/holidaysale-mysterygame2-2026",
-      "title": "GRÁTIS: My Time at Sandrock",
-      "original_title": "My Time at Sandrock",
-      "image": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
+      "id": "https://store.epicgames.com/p/holidaysale-mysterygame3-2026",
+      "title": "GRÁTIS: PlateUp!",
+      "original_title": "PlateUp!",
+      "image": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png",
       "source_count": 1,
       "reliability": "High",
       "category": "Free Games",
-      "date": "2026-12-17",
-      "summary": "My Time at Sandrock",
-      "sources": [
-        "Epic Games Store"
-      ],
-      "url": "https://store.epicgames.com/p/holidaysale-mysterygame2-2026"
-    },
-    {
-      "id": "https://store.epicgames.com/p/holidaysale-mysterygame3-2026",
-      "title": "EM BREVE: Mystery Game 3 - Holiday Sale 2026",
-      "original_title": "Mystery Game 3 - Holiday Sale 2026",
-      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Release Date",
-      "date": "2026-12-17",
-      "summary": "Disponível gratuitamente a partir de 18/12. Mystery Game 3 - Holiday Sale 2026",
+      "date": "2026-12-18",
+      "summary": "PlateUp!",
       "sources": [
         "Epic Games Store"
       ],
       "url": "https://store.epicgames.com/p/holidaysale-mysterygame3-2026"
+    },
+    {
+      "id": "https://store.epicgames.com/p/holidaysale-mysterygame4-2026",
+      "title": "EM BREVE: Mystery Game 4 - Holiday Sale 2026",
+      "original_title": "Mystery Game 4 - Holiday Sale 2026",
+      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Release Date",
+      "date": "2026-12-18",
+      "summary": "Disponível gratuitamente a partir de 19/12. Mystery Game 4 - Holiday Sale 2026",
+      "sources": [
+        "Epic Games Store"
+      ],
+      "url": "https://store.epicgames.com/p/holidaysale-mysterygame4-2026"
+    },
+    {
+      "id": "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash",
+      "title": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan backlash",
+      "original_title": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan backlash",
+      "image": "https://assetsio.gnwcdn.com/crusader-kings-3-legends-of-the-dead.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-18",
+      "summary": " Paradox Interactive - the studio behind strategy darlings like the Crusader Kings series - has reportedly introduced a generative AI mandate to its developers forcing its use for future work. This comes on the tails of fans discovering its hamfisted...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash"
+    },
+    {
+      "id": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free",
+      "title": "After flying high this year, the first four missions of Ace Combat 8 are free to play in a new demo",
+      "original_title": "After flying high this year, the first four missions of Ace Combat 8 are free to play in a new demo",
+      "image": "https://assetsio.gnwcdn.com/ace-combat-8_mcMTaoQ.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-18",
+      "summary": " If you're looking for something new to try out this holiday season, something that perhaps could lift you out of an end-of-year stupor, then Ace Combat 8's new demo may be worth taking a look at. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free"
+    },
+    {
+      "id": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
+      "title": "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week",
+      "original_title": "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week",
+      "image": "https://assetsio.gnwcdn.com/TolZ-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-18",
+      "summary": " Nintendo has announced a Legend of Zelda Direct - which will show us our first proper looking at the upcoming 2027 film - which will debut on Tuesday, 22nd December 22 at 5pm GMT, 6am PT, and 9am ET. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week"
+    },
+    {
+      "id": "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer",
+      "title": "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\"",
+      "original_title": "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\"",
+      "image": "https://assetsio.gnwcdn.com/007-secuela.webp?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-18",
+      "summary": " \n007 First Light is officially getting a sequel, with Hitman developer IO Interactive kept on board by James Bond license holder Amazon MGM Studios.\n Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer"
+    },
+    {
+      "id": "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti",
+      "title": "Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series",
+      "original_title": "Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series",
+      "image": "https://assetsio.gnwcdn.com/guild-wars-3-vahti.png?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-18",
+      "summary": " The fourth and final playable species coming to Guild Wars 3 at launch has been revealed, as the build up to the upcoming MMO has started to pick up steam. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti"
+    },
+    {
+      "id": "https://www.techpowerup.com/355939/powercolor-unveils-red-devil-the-devil-relics-radeon-rx-9070-xt-edition",
+      "title": "(PR) PowerColor Unveils Red Devil: The Devil Relics Radeon RX 9070 XT Edition",
+      "original_title": "(PR) PowerColor Unveils Red Devil: The Devil Relics Radeon RX 9070 XT Edition",
+      "image": "https://tpucdn.com/img/DAV4Ztd7XYgbxVKN_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-18",
+      "summary": "PowerColor, a leading name in high-performance gaming graphics cards, introduces The Devil Relics Edition, a special edition of its acclaimed Red Devil graphics card. Combining the signature performance, advanced cooling, and premium engineering of t...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355939/powercolor-unveils-red-devil-the-devil-relics-radeon-rx-9070-xt-edition"
+    },
+    {
+      "id": "https://www.techpowerup.com/355280/linux-mint-27-goes-wayland-overhauls-system-apps-and-officially-fixes-hibernation",
+      "title": "Linux Mint 27 Goes Wayland, Overhauls System Apps, and Officially Fixes Hibernation",
+      "original_title": "Linux Mint 27 Goes Wayland, Overhauls System Apps, and Officially Fixes Hibernation",
+      "image": "https://tpucdn.com/img/iHQgvIh8kw2QOkDt_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-18",
+      "summary": "Linux Mint, the beginner-friendly Linux distribution based on Ubuntu, has officially been updated to version 27 in its beta branch. Linux Mint 27 is stacking up to be a rather substantial update, bringing with it a handful of new default system apps,...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355280/linux-mint-27-goes-wayland-overhauls-system-apps-and-officially-fixes-hibernation"
+    },
+    {
+      "id": "https://www.techpowerup.com/355728/replace-per-seat-ai-subscriptions-with-a-usd-69-97-lifetime-plan-to-1min-ai",
+      "title": "Replace Per-Seat AI Subscriptions With a $69.97 Lifetime Plan to 1min.AI",
+      "original_title": "Replace Per-Seat AI Subscriptions With a $69.97 Lifetime Plan to 1min.AI",
+      "image": "https://tpucdn.com/img/TPR1iBNwQyAckQug_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-18",
+      "summary": "Most AI tools bill per seat, so giving a small team chat, writing, and image tools means paying for several accounts every month. A cheaper way to equip everyone is 1min.AI, a single workspace for AI chat, writing, images, audio, and video. Its Advan...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355728/replace-per-seat-ai-subscriptions-with-a-usd-69-97-lifetime-plan-to-1min-ai"
+    },
+    {
+      "id": "https://www.techpowerup.com/355932/paradox-interactive-leans-into-generative-ai-and-refusing-has-consequences",
+      "title": "Paradox Interactive Leans Into Generative AI and \"Refusing Has Consequences\"",
+      "original_title": "Paradox Interactive Leans Into Generative AI and \"Refusing Has Consequences\"",
+      "image": "https://tpucdn.com/img/b4ZrBNpoIkqqUEBa_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-18",
+      "summary": "While it's been obvious for a long time that AI is a divisive topic in the video games industry, even among video game workers, some game studios, like Epic Games are still leaning heavily on the tech in hopes of efficiency and profitability gains. P...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355932/paradox-interactive-leans-into-generative-ai-and-refusing-has-consequences"
+    },
+    {
+      "id": "https://www.techpowerup.com/355935/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now",
+      "title": "(PR) Samsung and NVIDIA Collaborate to Bring HDR10+ GAMING to NVIDIA GeForce NOW",
+      "original_title": "(PR) Samsung and NVIDIA Collaborate to Bring HDR10+ GAMING to NVIDIA GeForce NOW",
+      "image": "https://tpucdn.com/img/fHqWSlrKaEHF2JTz_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-18",
+      "summary": "Samsung Electronics Co., Ltd. today announced a collaboration with NVIDIA to bring HDR10+ GAMING and HDR10+ ADAPTIVE to NVIDIA GeForce NOW, with plans to launch in the first half of 2027.\n\nGeForce NOW is NVIDIA's cloud gaming service and runs games o...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355935/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now"
+    },
+    {
+      "id": "https://www.techpowerup.com/355934/asus-advances-post-quantum-security-for-commercial-pcs-ahead-of-2030-transition-milestones",
+      "title": "(PR) ASUS Advances Post-Quantum Security for Commercial PCs Ahead of 2030 Transition Milestones",
+      "original_title": "(PR) ASUS Advances Post-Quantum Security for Commercial PCs Ahead of 2030 Transition Milestones",
+      "image": "https://tpucdn.com/img/hGr2smAeqEur2Wjj_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-18",
+      "summary": "ASUS is advancing commercial PC security through ASUS ExpertGuardian by integrating post-quantum cryptography (PQC) into the hardware root of trust. Building on select 2026 models and expanding across most of the 2027 ExpertBook and ExpertCenter line...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355934/asus-advances-post-quantum-security-for-commercial-pcs-ahead-of-2030-transition-milestones"
+    },
+    {
+      "id": "https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97",
+      "title": "Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97",
+      "original_title": "Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97",
+      "image": "https://tpucdn.com/img/afRenXMffw6Fc720_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-18",
+      "summary": "Microsoft sells its current Office apps through Microsoft 365, a subscription you renew to keep the apps working. One way to avoid the renewal is Microsoft Office Professional 2021 for Windows. A lifetime license costs a one-time $29.97 (reg. $219.99...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97"
+    },
+    {
+      "id": "https://www.techpowerup.com/355933/msi-debuts-worlds-first-triple-mode-rgb-stripe-oled-gaming-monitors-in-27-and-32-inches-alongside-a-49-inch-dual-mode-ultrawide",
+      "title": "(PR) MSI Debuts World's First Triple Mode RGB Stripe OLED Gaming Monitors in 27 and 32 Inches, Alongside a 49-Inch Dual Mode Ultrawide",
+      "original_title": "(PR) MSI Debuts World's First Triple Mode RGB Stripe OLED Gaming Monitors in 27 and 32 Inches, Alongside a 49-Inch Dual Mode Ultrawide",
+      "image": "https://tpucdn.com/img/lQkUxSTYzt72m9xr_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-18",
+      "summary": "MSI today unveiled the world's first Triple Mode and Dual Mode RGB Stripe QD-OLED gaming monitors. The MPG OLED 322URDX36, MAG OLED 271QPDX40 and MAG OLED 271QEDX40 feature Triple Mode, while the MPG OLED 491CQPDX36 supports Dual Mode. All four model...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355933/msi-debuts-worlds-first-triple-mode-rgb-stripe-oled-gaming-monitors-in-27-and-32-inches-alongside-a-49-inch-dual-mode-ultrawide"
+    },
+    {
+      "id": "https://www.techpowerup.com/355930/supermicro-pioneers-ultra-capacity-20pb-petascale-all-flash-storage-server-for-ai-data-centers",
+      "title": "(PR) Supermicro Pioneers Ultra Capacity 20PB Petascale All-Flash Storage Server for AI Data Centers",
+      "original_title": "(PR) Supermicro Pioneers Ultra Capacity 20PB Petascale All-Flash Storage Server for AI Data Centers",
+      "image": "https://tpucdn.com/img/4BxOBbEXQ3JB9FMZ_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-18",
+      "summary": "Supermicro, Inc., an AI, Enterprise, Storage, and 5G/Edge Total IT Solution Provider featuring Data Center Building Block Solutions (DCBBS), today announced its latest Petascale all-flash storage server, delivering industry-leading storage density an...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355930/supermicro-pioneers-ultra-capacity-20pb-petascale-all-flash-storage-server-for-ai-data-centers"
+    },
+    {
+      "id": "https://www.techpowerup.com/355929/tp-link-systems-changes-its-name-to-arqorem",
+      "title": "(PR) TP-Link Systems Changes Its Name to Arqorem",
+      "original_title": "(PR) TP-Link Systems Changes Its Name to Arqorem",
+      "image": "https://tpucdn.com/img/eSWMFKNJ4n1b5xP0_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-18",
+      "summary": "TP-Link Systems Inc. today announced that it has changed its corporate name to Arqorem Inc. The new name reflects the company's long-term commitment to the United States and its growth beyond consumer networking. TP-Link will remain the brand custome...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355929/tp-link-systems-changes-its-name-to-arqorem"
     },
     {
       "id": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series",
@@ -134,231 +359,6 @@
         "Eurogamer"
       ],
       "url": "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran"
-    },
-    {
-      "id": "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red",
-      "title": "After being snubbed in The Witcher 3, CD Projekt Red is doing Iorveth justice and making him a key character in The Witcher 4",
-      "original_title": "After being snubbed in The Witcher 3, CD Projekt Red is doing Iorveth justice and making him a key character in The Witcher 4",
-      "image": "https://assetsio.gnwcdn.com/Iorveth-witcher-4.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-17",
-      "summary": " Aside from Lady Gaga's reveal as Orellia, arguably the biggest The Witcher 4 news from The Game Awards 2026 was the return of Iorveth (Iorweth), the Elven rebel who played a major role in The Witcher 2: Assassins of Kings. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red"
-    },
-    {
-      "id": "https://www.eurogamer.net/world-of-warcraft-forever-raids-nerfed",
-      "title": "World of Warcraft: Forever's raids have been made significantly easier after the vast majority of players couldn't handle them",
-      "original_title": "World of Warcraft: Forever's raids have been made significantly easier after the vast majority of players couldn't handle them",
-      "image": "https://assetsio.gnwcdn.com/world-of-warcraft-forever-dwarf-shaman-jpg.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-17",
-      "summary": " World of Warcraft: Forever's developers have introduced widespread nerfs across its new raids: the Barrow Deeps and Hyjal Summit. All bosses have had their health and damage dropped by double-digit percentages, as the vast majority of players strugg...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/world-of-warcraft-forever-raids-nerfed"
-    },
-    {
-      "id": "https://www.eurogamer.net/vampire-survivors-final-update-expansion-details",
-      "title": "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027",
-      "original_title": "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027",
-      "image": "https://assetsio.gnwcdn.com/vampire-survivors-final-update-trailer-grab-2.jpeg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-17",
-      "summary": " Vampire Survivors is embarking on the path to end its years of support, starting with one final expansion called Final Update. This is actually not the last piece of content in development for the roguelite auto-shooter, and in typical fashion, it h...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/vampire-survivors-final-update-expansion-details"
-    },
-    {
-      "id": "https://www.techpowerup.com/355902/veteran-bungie-halo-writer-joins-activisions-methodical-games-to-lead-the-next-halo-narrative",
-      "title": "Veteran Bungie Halo Writer Joins Activision's Methodical Games To Lead the Next Halo Narrative",
-      "original_title": "Veteran Bungie Halo Writer Joins Activision's Methodical Games To Lead the Next Halo Narrative",
-      "image": "https://tpucdn.com/img/HhlikbCdiCA7feZr_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-17",
-      "summary": "We recently reported that Activision had spun up a new game studio, Methodical Games, to develop the next Halo game, while Xbox kept a skeleton crew at Halo Studios to manage existing Halo games. Now, as reported by Variety, Methodical Games has hire...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355902/veteran-bungie-halo-writer-joins-activisions-methodical-games-to-lead-the-next-halo-narrative"
-    },
-    {
-      "id": "https://www.techpowerup.com/355904/fsp-group-unveils-the-enerxcube-450-m-550-m-all-in-one-psu-plus-bbu",
-      "title": "(PR) FSP Group Unveils the EnerXCube 450-M / 550-M All-in-One PSU Plus BBU",
-      "original_title": "(PR) FSP Group Unveils the EnerXCube 450-M / 550-M All-in-One PSU Plus BBU",
-      "image": "https://tpucdn.com/img/TW6rfSf0Zx1LgESb_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-17",
-      "summary": "FSP Group, a leading global power supply manufacturer, has officially launched the all-new EnerXCube series (EnerXCube 450-M / 550-M) All-in-One ATX PSU plus BBU (Power Supply Unit + Battery Backup Unit). With the booming development of AI computing ...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355904/fsp-group-unveils-the-enerxcube-450-m-550-m-all-in-one-psu-plus-bbu"
-    },
-    {
-      "id": "https://www.techpowerup.com/355728/replace-per-seat-ai-subscriptions-with-a-usd-69-97-lifetime-plan-to-1min-ai",
-      "title": "Replace Per-Seat AI Subscriptions With a $69.97 Lifetime Plan to 1min.AI",
-      "original_title": "Replace Per-Seat AI Subscriptions With a $69.97 Lifetime Plan to 1min.AI",
-      "image": "https://tpucdn.com/img/TPR1iBNwQyAckQug_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-17",
-      "summary": "Most AI tools bill per seat, so giving a small team chat, writing, and image tools means paying for several accounts every month. A cheaper way to equip everyone is 1min.AI, a single workspace for AI chat, writing, images, audio, and video. Its Advan...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355728/replace-per-seat-ai-subscriptions-with-a-usd-69-97-lifetime-plan-to-1min-ai"
-    },
-    {
-      "id": "https://www.techpowerup.com/355882/intel-releases-arc-gpu-graphics-drivers-101-9263-beta",
-      "title": "Intel Releases Arc GPU Graphics Drivers 101.9263 Beta",
-      "original_title": "Intel Releases Arc GPU Graphics Drivers 101.9263 Beta",
-      "image": "https://tpucdn.com/img/sBIpC1Q1I9cgHm1q_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-17",
-      "summary": "Intel has released a new Beta driver version 101.9263 for Arc GPUs. This one is from the company's Beta Feature Driver track, which is separate from last week's 101.9261 WHQL release with Game Ready support for Path of Exile 2. You won't find any gam...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355882/intel-releases-arc-gpu-graphics-drivers-101-9263-beta"
-    },
-    {
-      "id": "https://www.techpowerup.com/355879/amd-software-adrenalin-26-12-1-whql-drivers-released",
-      "title": "AMD Software Adrenalin 26.12.1 WHQL Drivers Released",
-      "original_title": "AMD Software Adrenalin 26.12.1 WHQL Drivers Released",
-      "image": "https://tpucdn.com/img/TDBzWWwihAXH0HEJ_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-17",
-      "summary": "AMD today released its latest Adrenalin graphics drivers, version 26.12.11 WHQL, bringing a host of new features and game support. This driver version now supports the Microsoft DirectX Compute Graph Compiler (DXCGC) for RDNA 4 GPUs, including the Ra...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355879/amd-software-adrenalin-26-12-1-whql-drivers-released"
-    },
-    {
-      "id": "https://www.techpowerup.com/355900/lg-to-unveil-brightest-ultragear-5k2k-oled-gaming-monitor-yet-with-an-ai-sidekick-at-ces-2027",
-      "title": "(PR) LG to Unveil Brightest UltraGear 5K2K OLED Gaming Monitor Yet With an AI Sidekick at CES 2027",
-      "original_title": "(PR) LG to Unveil Brightest UltraGear 5K2K OLED Gaming Monitor Yet With an AI Sidekick at CES 2027",
-      "image": "https://tpucdn.com/img/6sHR3pzErXaqheb9_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-17",
-      "summary": "LG Electronics (LG) will unveil its third-generation LG UltraGear evo GX9 gaming monitor (model 45GX950C) at CES 2027. Featuring a 45-inch 5K2K (5,120 x 2,160) OLED display with peak brightness up to 1,700 nits, the new GX9 builds on the legacy of th...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355900/lg-to-unveil-brightest-ultragear-5k2k-oled-gaming-monitor-yet-with-an-ai-sidekick-at-ces-2027"
-    },
-    {
-      "id": "https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97",
-      "title": "Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97",
-      "original_title": "Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97",
-      "image": "https://tpucdn.com/img/afRenXMffw6Fc720_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-17",
-      "summary": "Microsoft sells its current Office apps through Microsoft 365, a subscription you renew to keep the apps working. One way to avoid the renewal is Microsoft Office Professional 2021 for Windows. A lifetime license costs a one-time $29.97 (reg. $219.99...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97"
-    },
-    {
-      "id": "https://www.techpowerup.com/355895/path-of-exile-2-free-to-play-launch-draws-in-nearly-1-million-players",
-      "title": "Path Of Exile 2 Free-To-Play Launch Draws in Nearly 1 Million Players",
-      "original_title": "Path Of Exile 2 Free-To-Play Launch Draws in Nearly 1 Million Players",
-      "image": "https://tpucdn.com/img/m0aIyxPgNZY3GAvi_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-17",
-      "summary": "Path of Exile 2 officially launched out of Early Access on December 11, also receiving an updated free-to-play pricing structure and a slew of QoL and content updates at the same time—with highlights including the conclusion to the campaign, four new...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355895/path-of-exile-2-free-to-play-launch-draws-in-nearly-1-million-players"
-    },
-    {
-      "id": "https://www.techpowerup.com/355896/intel-nova-lake-s-die-shot-gives-an-early-look-at-its-tile-layout-and-bfc-cache",
-      "title": "Intel Nova Lake-S \"Die Shot\" Gives an Early Look at Its Tile Layout and BFC Cache",
-      "original_title": "Intel Nova Lake-S \"Die Shot\" Gives an Early Look at Its Tile Layout and BFC Cache",
-      "image": "https://tpucdn.com/img/ZHvaSkiaVttEDn3u_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-17",
-      "summary": "We may have just gotten an early close look at Intel's big-cache Nova Lake-S chip. This comes from reliable Intel leaker Jaykihn, but not in the usual way. It's actually Jaykihn's new avatar on X, which was spotted by Wccftech. It shows a bare proces...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355896/intel-nova-lake-s-die-shot-gives-an-early-look-at-its-tile-layout-and-bfc-cache"
-    },
-    {
-      "id": "https://www.techpowerup.com/355893/lenovo-legion-7n-leaked-as-new-rtx-spark-gaming-laptop",
-      "title": "Lenovo Legion 7n Leaked as New RTX Spark Gaming Laptop",
-      "original_title": "Lenovo Legion 7n Leaked as New RTX Spark Gaming Laptop",
-      "image": "https://tpucdn.com/img/gI7i0LSrlM9BbYEA_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Rumor",
-      "date": "2026-12-17",
-      "summary": "In the lead-up to CES 2027, we've already seen leaks mention a new Lenovo gaming handheld powered by Intel Arc G3 Extreme CPU, and now, as per a Windows Latest report, it seems as though Lenovo will also be releasing a new gaming laptop with NVIDIA's...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355893/lenovo-legion-7n-leaked-as-new-rtx-spark-gaming-laptop"
-    },
-    {
-      "id": "https://www.eurogamer.net/marathon-free-starter-edition-reveal",
-      "title": "Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals",
-      "original_title": "Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals",
-      "image": "https://assetsio.gnwcdn.com/Marathon_N0UraGO.png?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-16",
-      "summary": " Bungie has just announced Marathon's Free Starter Edition, which is an easy way for newcomers to dip their toes into the game. As Bungie tries to give its struggling extraction shooter a second wind, letting people through the gates for free seems l...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/marathon-free-starter-edition-reveal"
-    },
-    {
-      "id": "https://www.eurogamer.net/pragmata-sold-over-3-million-capcom",
-      "title": "Pragmata has sold over 3 million copies so far, continuing Capcom's generational hot streak",
-      "original_title": "Pragmata has sold over 3 million copies so far, continuing Capcom's generational hot streak",
-      "image": "https://assetsio.gnwcdn.com/20260528120351-01KSQ41K7ZKNVSKWSAHS6ZYS3X.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-16",
-      "summary": " Capcom's generational hot streak reached a boiling point this year. Case in point, the publisher today announced that its action-adventure game Pragmata has sold over 3m copies since its release in April 2026. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/pragmata-sold-over-3-million-capcom"
     }
   ]
 }
