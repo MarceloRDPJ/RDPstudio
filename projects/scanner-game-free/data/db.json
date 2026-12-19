@@ -1,64 +1,244 @@
 {
-  "last_updated": "2026-12-18T17:26:16",
-  "display_date": "18/12/2026 17:26",
+  "last_updated": "2026-12-19T16:34:42",
+  "display_date": "19/12/2026 16:34",
   "status": "Active",
   "epic_data": {
     "status": "Online",
-    "latency": "354ms",
+    "latency": "243ms",
     "current_games": [
       {
-        "title": "PlateUp!",
-        "description": "PlateUp!",
-        "image": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png",
-        "url": "https://store.epicgames.com/p/holidaysale-mysterygame3-2026",
-        "price": "0",
-        "start_date": "2026-12-18T16:00:00.000Z",
-        "end_date": "2026-12-19T16:00:00.000Z"
-      }
-    ],
-    "upcoming_games": [
-      {
-        "title": "Mystery Game 4 - Holiday Sale 2026",
-        "description": "Mystery Game 4 - Holiday Sale 2026",
-        "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+        "title": "1000xRESIST",
+        "description": "1000xRESIST",
+        "image": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
         "url": "https://store.epicgames.com/p/holidaysale-mysterygame4-2026",
         "price": "0",
         "start_date": "2026-12-19T16:00:00.000Z",
         "end_date": "2026-12-20T16:00:00.000Z"
       }
     ],
+    "upcoming_games": [
+      {
+        "title": "Mystery Game 5 - Holiday Sale 2026",
+        "description": "Mystery Game 5 - Holiday Sale 2026",
+        "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+        "url": "https://store.epicgames.com/p/holidaysale-mysterygame5-2026",
+        "price": "0",
+        "start_date": "2026-12-20T16:00:00.000Z",
+        "end_date": "2026-12-21T16:00:00.000Z"
+      }
+    ],
     "mystery_detected": true
   },
   "items": [
     {
-      "id": "https://store.epicgames.com/p/holidaysale-mysterygame3-2026",
-      "title": "GRÁTIS: PlateUp!",
-      "original_title": "PlateUp!",
-      "image": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png",
+      "id": "https://store.epicgames.com/p/holidaysale-mysterygame4-2026",
+      "title": "GRÁTIS: 1000xRESIST",
+      "original_title": "1000xRESIST",
+      "image": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Free Games",
-      "date": "2026-12-18",
-      "summary": "PlateUp!",
-      "sources": [
-        "Epic Games Store"
-      ],
-      "url": "https://store.epicgames.com/p/holidaysale-mysterygame3-2026"
-    },
-    {
-      "id": "https://store.epicgames.com/p/holidaysale-mysterygame4-2026",
-      "title": "EM BREVE: Mystery Game 4 - Holiday Sale 2026",
-      "original_title": "Mystery Game 4 - Holiday Sale 2026",
-      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Release Date",
-      "date": "2026-12-18",
-      "summary": "Disponível gratuitamente a partir de 19/12. Mystery Game 4 - Holiday Sale 2026",
+      "date": "2026-12-19",
+      "summary": "1000xRESIST",
       "sources": [
         "Epic Games Store"
       ],
       "url": "https://store.epicgames.com/p/holidaysale-mysterygame4-2026"
+    },
+    {
+      "id": "https://store.epicgames.com/p/holidaysale-mysterygame5-2026",
+      "title": "EM BREVE: Mystery Game 5 - Holiday Sale 2026",
+      "original_title": "Mystery Game 5 - Holiday Sale 2026",
+      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Release Date",
+      "date": "2026-12-19",
+      "summary": "Disponível gratuitamente a partir de 20/12. Mystery Game 5 - Holiday Sale 2026",
+      "sources": [
+        "Epic Games Store"
+      ],
+      "url": "https://store.epicgames.com/p/holidaysale-mysterygame5-2026"
+    },
+    {
+      "id": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
+      "title": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
+      "original_title": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
+      "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-19-at-16.14.18.png?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-19",
+      "summary": " The ground-up remake of BioShock has passed 1 million wishlists, less than a week after it was revealed at The Game Awards. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists"
+    },
+    {
+      "id": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
+      "title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
+      "original_title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
+      "image": "https://assetsio.gnwcdn.com/MW4_MP_003_BRANDED.png?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-19",
+      "summary": " Call of Duty: Modern Warfare 4 is free to play from now until 21st December. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz"
+    },
+    {
+      "id": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
+      "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
+      "original_title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
+      "image": "https://assetsio.gnwcdn.com/Halo-Firefight-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-19",
+      "summary": " Halo is getting its first feature film and Warcraft is being turned into a TV series as part of an expanded partnership between Xbox and Skydance. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox"
+    },
+    {
+      "id": "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
+      "title": "An Outlast movie is once again in the works",
+      "original_title": "An Outlast movie is once again in the works",
+      "image": "https://assetsio.gnwcdn.com/digitalfoundry-2014-outlast-face-off-1403876048959.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-19",
+      "summary": " An Outlast movie is in the works with JT Petty, who wrote the games, writing the script. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/outlast-movie-neon-jt-petty"
+    },
+    {
+      "id": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
+      "title": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
+      "original_title": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
+      "image": "https://assetsio.gnwcdn.com/LIKE-A-DRAGON_-INFINITE-WEALTH-_-LAUNCH-101-TRAILER-2-40-screenshot.png?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-19",
+      "summary": " RGG Studio head Masayoshi Yokoyama has said he won't change the Like a Dragon series to cater to its growing number of female fans, and that it would be \"fine\" if they all left. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans"
+    },
+    {
+      "id": "https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs",
+      "title": "What we've been playing - \"I liked the talking frogs\"",
+      "original_title": "What we've been playing - \"I liked the talking frogs\"",
+      "image": "https://assetsio.gnwcdn.com/exodus-the-kay.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-19",
+      "summary": " Hello and welcome back to our regular feature where we get together for a natter about the games we've been playing this week. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs"
+    },
+    {
+      "id": "https://www.techpowerup.com/355951/bioshock-legend-ken-levine-says-ai-could-be-useful-in-game-dev-but-it-has-no-f-cking-idea-what-fun-is",
+      "title": "BioShock Legend Ken Levine Says AI Could Be Useful in Game Dev, But \"It Has No F*cking Idea What Fun Is\"",
+      "original_title": "BioShock Legend Ken Levine Says AI Could Be Useful in Game Dev, But \"It Has No F*cking Idea What Fun Is\"",
+      "image": "https://tpucdn.com/img/evSUEjCGca25vnJc_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-19",
+      "summary": "Ken Levine, co-creator of the original BioShock series and current creative director of Ghost Story, has been working on his studio's next game, Judas, which reappeared at this year's The Game Awards after an extended period of radio silence. Followi...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355951/bioshock-legend-ken-levine-says-ai-could-be-useful-in-game-dev-but-it-has-no-f-cking-idea-what-fun-is"
+    },
+    {
+      "id": "https://www.techpowerup.com/355958/gigabyte-teases-z990-aero-wood-for-intel-nova-lake-s",
+      "title": "GIGABYTE Teases Z990 AERO Wood for Intel Nova Lake-S",
+      "original_title": "GIGABYTE Teases Z990 AERO Wood for Intel Nova Lake-S",
+      "image": "https://tpucdn.com/img/drDCy68sFuTSab9m_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-19",
+      "summary": "If you're looking to make a certain kind of statement with your Nova Lake-S build, this upcoming GIGABYTE motherboard just might be for you. The company's Japanese AORUS account on X has posted a short teaser of the Z990 AERO Wood motherboard. It's e...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355958/gigabyte-teases-z990-aero-wood-for-intel-nova-lake-s"
+    },
+    {
+      "id": "https://www.techpowerup.com/355957/call-of-duty-modern-warfare-4-is-free-to-play-until-december-21-dmz-included",
+      "title": "Call of Duty: Modern Warfare 4 Is Free to Play Until December 21, DMZ Included",
+      "original_title": "Call of Duty: Modern Warfare 4 Is Free to Play Until December 21, DMZ Included",
+      "image": "https://tpucdn.com/img/NJiDDuNMVs6F9SSI_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-19",
+      "summary": "Many gamers are certainly curious about Call of Duty: Modern Warfare 4, but not curious enough to pay the full price. For them, Activision has launched a free trial so players can try a decent chunk of it for free. The Mid-Season Free Trial runs from...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355957/call-of-duty-modern-warfare-4-is-free-to-play-until-december-21-dmz-included"
+    },
+    {
+      "id": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
+      "title": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
+      "original_title": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
+      "image": "https://assetsio.gnwcdn.com/JUDAS---Geoff-Plays-Ken-Levine's-New-Game-in-Boston-0-6-screenshot.png?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-18",
+      "summary": " Original BioShock co-creator and Judas director Ken Levine has chimed in on the AI debate, explaining that the tech can be useful for bypassing the \"incredibly tedious\" parts of game development, though he seems less enthusiastic about using AI for ...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps"
+    },
+    {
+      "id": "https://www.eurogamer.net/vampire-survivors-party-game-free",
+      "title": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
+      "original_title": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
+      "image": "https://assetsio.gnwcdn.com/vampire-crawlers-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-18",
+      "summary": " Vampire Survivors and Vampire Crawlers developer poncle has rounded out its trilogy of vampire-less vampire games with a seemingly delightful Christmas treat: Vampire Party. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/vampire-survivors-party-game-free"
+    },
+    {
+      "id": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
+      "title": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
+      "original_title": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
+      "image": "https://assetsio.gnwcdn.com/ps5-pro_TxPAqxO.png?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-18",
+      "summary": " Memory prices are so uncertain and the PS5 is doing so well, Sony doesn't really feel the need to rush into the next generation of PlayStation consoles. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong"
     },
     {
       "id": "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash",
@@ -76,289 +256,109 @@
       "url": "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash"
     },
     {
-      "id": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free",
-      "title": "After flying high this year, the first four missions of Ace Combat 8 are free to play in a new demo",
-      "original_title": "After flying high this year, the first four missions of Ace Combat 8 are free to play in a new demo",
-      "image": "https://assetsio.gnwcdn.com/ace-combat-8_mcMTaoQ.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-18",
-      "summary": " If you're looking for something new to try out this holiday season, something that perhaps could lift you out of an end-of-year stupor, then Ace Combat 8's new demo may be worth taking a look at. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free"
-    },
-    {
-      "id": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
-      "title": "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week",
-      "original_title": "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week",
-      "image": "https://assetsio.gnwcdn.com/TolZ-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-18",
-      "summary": " Nintendo has announced a Legend of Zelda Direct - which will show us our first proper looking at the upcoming 2027 film - which will debut on Tuesday, 22nd December 22 at 5pm GMT, 6am PT, and 9am ET. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week"
-    },
-    {
-      "id": "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer",
-      "title": "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\"",
-      "original_title": "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\"",
-      "image": "https://assetsio.gnwcdn.com/007-secuela.webp?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-18",
-      "summary": " \n007 First Light is officially getting a sequel, with Hitman developer IO Interactive kept on board by James Bond license holder Amazon MGM Studios.\n Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer"
-    },
-    {
-      "id": "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti",
-      "title": "Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series",
-      "original_title": "Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series",
-      "image": "https://assetsio.gnwcdn.com/guild-wars-3-vahti.png?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-18",
-      "summary": " The fourth and final playable species coming to Guild Wars 3 at launch has been revealed, as the build up to the upcoming MMO has started to pick up steam. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti"
-    },
-    {
-      "id": "https://www.techpowerup.com/355939/powercolor-unveils-red-devil-the-devil-relics-radeon-rx-9070-xt-edition",
-      "title": "(PR) PowerColor Unveils Red Devil: The Devil Relics Radeon RX 9070 XT Edition",
-      "original_title": "(PR) PowerColor Unveils Red Devil: The Devil Relics Radeon RX 9070 XT Edition",
-      "image": "https://tpucdn.com/img/DAV4Ztd7XYgbxVKN_thm.jpg",
+      "id": "https://www.techpowerup.com/355956/graphics-card-shipments-in-china-drop-56-year-over-year-as-prices-stay-high",
+      "title": "Graphics Card Shipments in China Drop 56% Year-Over-Year as Prices Stay High",
+      "original_title": "Graphics Card Shipments in China Drop 56% Year-Over-Year as Prices Stay High",
+      "image": "https://tpucdn.com/img/7zwO3ZrD0mChOvzB_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
       "date": "2026-12-18",
-      "summary": "PowerColor, a leading name in high-performance gaming graphics cards, introduces The Devil Relics Edition, a special edition of its acclaimed Red Devil graphics card. Combining the signature performance, advanced cooling, and premium engineering of t...",
+      "summary": "Graphics card shipments have been dropping gradually over the past several months due to high prices, and new data from China backs up that trend. According to supply chain source Board Channels, sell-in shipments of graphics cards across all brands ...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355939/powercolor-unveils-red-devil-the-devil-relics-radeon-rx-9070-xt-edition"
+      "url": "https://www.techpowerup.com/355956/graphics-card-shipments-in-china-drop-56-year-over-year-as-prices-stay-high"
     },
     {
-      "id": "https://www.techpowerup.com/355280/linux-mint-27-goes-wayland-overhauls-system-apps-and-officially-fixes-hibernation",
-      "title": "Linux Mint 27 Goes Wayland, Overhauls System Apps, and Officially Fixes Hibernation",
-      "original_title": "Linux Mint 27 Goes Wayland, Overhauls System Apps, and Officially Fixes Hibernation",
-      "image": "https://tpucdn.com/img/iHQgvIh8kw2QOkDt_thm.jpg",
+      "id": "https://www.techpowerup.com/355955/ace-combat-8-wings-of-theve-gets-a-free-demo-on-pc-and-consoles",
+      "title": "Ace Combat 8: Wings of Theve Gets a Free Demo on PC and Consoles",
+      "original_title": "Ace Combat 8: Wings of Theve Gets a Free Demo on PC and Consoles",
+      "image": "https://tpucdn.com/img/cIWdrzRT2JjQCDbB_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
       "date": "2026-12-18",
-      "summary": "Linux Mint, the beginner-friendly Linux distribution based on Ubuntu, has officially been updated to version 27 in its beta branch. Linux Mint 27 is stacking up to be a rather substantial update, bringing with it a handful of new default system apps,...",
+      "summary": "If you're still on the fence about picking up Ace Combat 8, you can now play the first four missions to see if you really like it. Bandai Namco has released a demo on the PS5, Xbox Series X|S, and PC via Steam. This demo covers the opening of the cam...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355280/linux-mint-27-goes-wayland-overhauls-system-apps-and-officially-fixes-hibernation"
+      "url": "https://www.techpowerup.com/355955/ace-combat-8-wings-of-theve-gets-a-free-demo-on-pc-and-consoles"
     },
     {
-      "id": "https://www.techpowerup.com/355728/replace-per-seat-ai-subscriptions-with-a-usd-69-97-lifetime-plan-to-1min-ai",
-      "title": "Replace Per-Seat AI Subscriptions With a $69.97 Lifetime Plan to 1min.AI",
-      "original_title": "Replace Per-Seat AI Subscriptions With a $69.97 Lifetime Plan to 1min.AI",
-      "image": "https://tpucdn.com/img/TPR1iBNwQyAckQug_thm.jpg",
+      "id": "https://www.techpowerup.com/355954/crowxis-brings-low-profile-radeon-rx-9050-to-japan-for-around-usd-300",
+      "title": "Crowxis Brings Low-Profile Radeon RX 9050 to Japan for Around $300",
+      "original_title": "Crowxis Brings Low-Profile Radeon RX 9050 to Japan for Around $300",
+      "image": "https://tpucdn.com/img/RmCF1Zz6WEikHpGH_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
       "date": "2026-12-18",
-      "summary": "Most AI tools bill per seat, so giving a small team chat, writing, and image tools means paying for several accounts every month. A cheaper way to equip everyone is 1min.AI, a single workspace for AI chat, writing, images, audio, and video. Its Advan...",
+      "summary": "We have seen the low-profile Radeon RX 9050 floating around under the PowerColor brand, but it looks like that card will be available in Japan first under a different name. CFD Sales has announced the CXA-RX9050-8G/TF/LP/BK under Crowxis, the brand i...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355728/replace-per-seat-ai-subscriptions-with-a-usd-69-97-lifetime-plan-to-1min-ai"
+      "url": "https://www.techpowerup.com/355954/crowxis-brings-low-profile-radeon-rx-9050-to-japan-for-around-usd-300"
     },
     {
-      "id": "https://www.techpowerup.com/355932/paradox-interactive-leans-into-generative-ai-and-refusing-has-consequences",
-      "title": "Paradox Interactive Leans Into Generative AI and \"Refusing Has Consequences\"",
-      "original_title": "Paradox Interactive Leans Into Generative AI and \"Refusing Has Consequences\"",
-      "image": "https://tpucdn.com/img/b4ZrBNpoIkqqUEBa_thm.jpg",
+      "id": "https://www.techpowerup.com/355953/microsoft-backs-off-new-outlook-push-classic-app-supported-until-at-least-2035",
+      "title": "Microsoft Backs Off New Outlook Push, Classic App Supported Until at Least 2035",
+      "original_title": "Microsoft Backs Off New Outlook Push, Classic App Supported Until at Least 2035",
+      "image": "https://tpucdn.com/img/MU3NRWOqKApHWlld_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
       "date": "2026-12-18",
-      "summary": "While it's been obvious for a long time that AI is a divisive topic in the video games industry, even among video game workers, some game studios, like Epic Games are still leaning heavily on the tech in hopes of efficiency and profitability gains. P...",
+      "summary": "Users who are still holding on to classic Outlook on Windows now have a lot more breathing room. In a Message Center notice (MC1594989) sent to Microsoft 365 admins on December 16, Microsoft says support for classic Outlook for Windows is \"extended f...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355932/paradox-interactive-leans-into-generative-ai-and-refusing-has-consequences"
+      "url": "https://www.techpowerup.com/355953/microsoft-backs-off-new-outlook-push-classic-app-supported-until-at-least-2035"
     },
     {
-      "id": "https://www.techpowerup.com/355935/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now",
-      "title": "(PR) Samsung and NVIDIA Collaborate to Bring HDR10+ GAMING to NVIDIA GeForce NOW",
-      "original_title": "(PR) Samsung and NVIDIA Collaborate to Bring HDR10+ GAMING to NVIDIA GeForce NOW",
-      "image": "https://tpucdn.com/img/fHqWSlrKaEHF2JTz_thm.jpg",
+      "id": "https://www.techpowerup.com/355949/kioxia-to-acquire-toshibas-philippine-ssd-assembly-plant",
+      "title": "Kioxia to Acquire Toshiba's Philippine SSD Assembly Plant",
+      "original_title": "Kioxia to Acquire Toshiba's Philippine SSD Assembly Plant",
+      "image": "https://tpucdn.com/img/sulybn5LiD15MXs8_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
       "date": "2026-12-18",
-      "summary": "Samsung Electronics Co., Ltd. today announced a collaboration with NVIDIA to bring HDR10+ GAMING and HDR10+ ADAPTIVE to NVIDIA GeForce NOW, with plans to launch in the first half of 2027.\n\nGeForce NOW is NVIDIA's cloud gaming service and runs games o...",
+      "summary": "Kioxia announced that it has agreed to acquire the SSD manufacturing business of Toshiba Information Equipment (Philippines). The transaction involves transferring the business to a new company, whose shares will then be acquired by Kioxia. Toshiba I...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355935/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now"
+      "url": "https://www.techpowerup.com/355949/kioxia-to-acquire-toshibas-philippine-ssd-assembly-plant"
     },
     {
-      "id": "https://www.techpowerup.com/355934/asus-advances-post-quantum-security-for-commercial-pcs-ahead-of-2030-transition-milestones",
-      "title": "(PR) ASUS Advances Post-Quantum Security for Commercial PCs Ahead of 2030 Transition Milestones",
-      "original_title": "(PR) ASUS Advances Post-Quantum Security for Commercial PCs Ahead of 2030 Transition Milestones",
-      "image": "https://tpucdn.com/img/hGr2smAeqEur2Wjj_thm.jpg",
+      "id": "https://www.techpowerup.com/355940/007-first-light-dev-promises-a-sequel-to-smash-hit-bond-game-with-a-creative-approach",
+      "title": "007 First Light Dev Promises a Sequel to Smash Hit Bond Game with a \"Creative Approach\"",
+      "original_title": "007 First Light Dev Promises a Sequel to Smash Hit Bond Game with a \"Creative Approach\"",
+      "image": "https://tpucdn.com/img/k5oilrguyyQ5P7hE_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
       "date": "2026-12-18",
-      "summary": "ASUS is advancing commercial PC security through ASUS ExpertGuardian by integrating post-quantum cryptography (PQC) into the hardware root of trust. Building on select 2026 models and expanding across most of the 2027 ExpertBook and ExpertCenter line...",
+      "summary": "007 First Light has been commercial hit, surpassing 1.5 million sales in its first 24 hours and soaring past 4 million sales in its first three months on the market. Despite this success, IO Interactive still conducted layoffs and subsequently closed...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355934/asus-advances-post-quantum-security-for-commercial-pcs-ahead-of-2030-transition-milestones"
+      "url": "https://www.techpowerup.com/355940/007-first-light-dev-promises-a-sequel-to-smash-hit-bond-game-with-a-creative-approach"
     },
     {
-      "id": "https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97",
-      "title": "Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97",
-      "original_title": "Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97",
-      "image": "https://tpucdn.com/img/afRenXMffw6Fc720_thm.jpg",
+      "id": "https://www.techpowerup.com/355948/adata-japan-announces-chainsaw-man-reze-arc-ssd-usb-drive-collaboration",
+      "title": "(PR) ADATA Japan Announces Chainsaw Man: Reze Arc SSD & USB Drive Collaboration",
+      "original_title": "(PR) ADATA Japan Announces Chainsaw Man: Reze Arc SSD & USB Drive Collaboration",
+      "image": "https://tpucdn.com/img/MLEUAFO3QvLUmbHQ_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
       "date": "2026-12-18",
-      "summary": "Microsoft sells its current Office apps through Microsoft 365, a subscription you renew to keep the apps working. One way to avoid the renewal is Microsoft Office Professional 2021 for Windows. A lifetime license costs a one-time $29.97 (reg. $219.99...",
+      "summary": "ADATA Technology announces that its Japanese subsidiary, ADATA Japan, will launch the first wave of its collaboration with Chainsaw Man - The Movie: Reze Arc in Japan on December 18, 2026. The lineup includes the \"LEGEND 900 PRO CHAINSAW MAN EDITION ...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97"
-    },
-    {
-      "id": "https://www.techpowerup.com/355933/msi-debuts-worlds-first-triple-mode-rgb-stripe-oled-gaming-monitors-in-27-and-32-inches-alongside-a-49-inch-dual-mode-ultrawide",
-      "title": "(PR) MSI Debuts World's First Triple Mode RGB Stripe OLED Gaming Monitors in 27 and 32 Inches, Alongside a 49-Inch Dual Mode Ultrawide",
-      "original_title": "(PR) MSI Debuts World's First Triple Mode RGB Stripe OLED Gaming Monitors in 27 and 32 Inches, Alongside a 49-Inch Dual Mode Ultrawide",
-      "image": "https://tpucdn.com/img/lQkUxSTYzt72m9xr_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-18",
-      "summary": "MSI today unveiled the world's first Triple Mode and Dual Mode RGB Stripe QD-OLED gaming monitors. The MPG OLED 322URDX36, MAG OLED 271QPDX40 and MAG OLED 271QEDX40 feature Triple Mode, while the MPG OLED 491CQPDX36 supports Dual Mode. All four model...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355933/msi-debuts-worlds-first-triple-mode-rgb-stripe-oled-gaming-monitors-in-27-and-32-inches-alongside-a-49-inch-dual-mode-ultrawide"
-    },
-    {
-      "id": "https://www.techpowerup.com/355930/supermicro-pioneers-ultra-capacity-20pb-petascale-all-flash-storage-server-for-ai-data-centers",
-      "title": "(PR) Supermicro Pioneers Ultra Capacity 20PB Petascale All-Flash Storage Server for AI Data Centers",
-      "original_title": "(PR) Supermicro Pioneers Ultra Capacity 20PB Petascale All-Flash Storage Server for AI Data Centers",
-      "image": "https://tpucdn.com/img/4BxOBbEXQ3JB9FMZ_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-18",
-      "summary": "Supermicro, Inc., an AI, Enterprise, Storage, and 5G/Edge Total IT Solution Provider featuring Data Center Building Block Solutions (DCBBS), today announced its latest Petascale all-flash storage server, delivering industry-leading storage density an...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355930/supermicro-pioneers-ultra-capacity-20pb-petascale-all-flash-storage-server-for-ai-data-centers"
-    },
-    {
-      "id": "https://www.techpowerup.com/355929/tp-link-systems-changes-its-name-to-arqorem",
-      "title": "(PR) TP-Link Systems Changes Its Name to Arqorem",
-      "original_title": "(PR) TP-Link Systems Changes Its Name to Arqorem",
-      "image": "https://tpucdn.com/img/eSWMFKNJ4n1b5xP0_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-18",
-      "summary": "TP-Link Systems Inc. today announced that it has changed its corporate name to Arqorem Inc. The new name reflects the company's long-term commitment to the United States and its growth beyond consumer networking. TP-Link will remain the brand custome...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355929/tp-link-systems-changes-its-name-to-arqorem"
-    },
-    {
-      "id": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series",
-      "title": "Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments",
-      "original_title": "Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments",
-      "image": "https://assetsio.gnwcdn.com/injustice-3-looking-back-custom-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-17",
-      "summary": " One of the biggest reveals during The Game Awards 2026 was, of course, Injustice 3, with NetherRealm chief creative officer Ed Boon walking on stage and giving the world the first official look at the studio's next DC fighter. In the wake of this an...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series"
-    },
-    {
-      "id": "https://www.eurogamer.net/clutch-forza-horizon-devs-preview",
-      "title": "Clutch is a triple-threat: three racing games in one eccentric, story-led, open-world racing game - but is that enough to stand out from the pack?",
-      "original_title": "Clutch is a triple-threat: three racing games in one eccentric, story-led, open-world racing game - but is that enough to stand out from the pack?",
-      "image": "https://assetsio.gnwcdn.com/Clutch-header-preview.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-17",
-      "summary": " Clutch is bringing story to racing games. I'd say it's bringing story back to racing games but I'm scratching my head to remember any racing games with stories in. The Need for Speed series, maybe? They had some bad ones. But Maverick Games - a stud...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/clutch-forza-horizon-devs-preview"
-    },
-    {
-      "id": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
-      "title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
-      "original_title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
-      "image": "https://assetsio.gnwcdn.com/GTA-6-All-Points-Of-No-Return---Header.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-17",
-      "summary": " Grand Theft Auto 6 was not only the best-selling video in the US in November 2026 - and the best-selling title released in 2026 altogether - it also broke industry records by claiming the biggest video game launch in US history, based on dollar sale...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report"
-    },
-    {
-      "id": "https://www.eurogamer.net/gta-6-lucia-caminos-no-one-way-to-be-latina",
-      "title": "GTA 6's Lucia Caminos shows us there is no one way to be Latina",
-      "original_title": "GTA 6's Lucia Caminos shows us there is no one way to be Latina",
-      "image": "https://assetsio.gnwcdn.com/gta-6-tips-header.png?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-17",
-      "summary": " Lucia Caminos is the grand star of Grand Theft Auto 6. Even when I'm not playing as her, she can't escape Jason Duval's – and, by proxy, my own – thoughts. In the early hours of the game I play as her partner Jason, for instance, and as him, I fix t...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/gta-6-lucia-caminos-no-one-way-to-be-latina"
-    },
-    {
-      "id": "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran",
-      "title": "Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios sees leadership shake-up",
-      "original_title": "Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios sees leadership shake-up",
-      "image": "https://assetsio.gnwcdn.com/Halo-2-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-17",
-      "summary": " CJ Cowan, a Bungie veteran, and key figure in Halo history, has joined the Methodical Games team as narrative design director on its as-yet-unrevealed Halo game. Cowan is a 13-year veteran of Bungie: he initially joined the Seattle-based developer w...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran"
+      "url": "https://www.techpowerup.com/355948/adata-japan-announces-chainsaw-man-reze-arc-ssd-usb-drive-collaboration"
     }
   ]
 }
