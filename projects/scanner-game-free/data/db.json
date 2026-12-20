@@ -1,64 +1,169 @@
 {
-  "last_updated": "2026-12-19T16:34:42",
-  "display_date": "19/12/2026 16:34",
+  "last_updated": "2026-12-20T16:53:09",
+  "display_date": "20/12/2026 16:53",
   "status": "Active",
   "epic_data": {
     "status": "Online",
-    "latency": "243ms",
+    "latency": "271ms",
     "current_games": [
       {
-        "title": "1000xRESIST",
-        "description": "1000xRESIST",
-        "image": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
-        "url": "https://store.epicgames.com/p/holidaysale-mysterygame4-2026",
-        "price": "0",
-        "start_date": "2026-12-19T16:00:00.000Z",
-        "end_date": "2026-12-20T16:00:00.000Z"
-      }
-    ],
-    "upcoming_games": [
-      {
-        "title": "Mystery Game 5 - Holiday Sale 2026",
-        "description": "Mystery Game 5 - Holiday Sale 2026",
-        "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+        "title": "Graveyard Keeper",
+        "description": "Graveyard Keeper",
+        "image": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png",
         "url": "https://store.epicgames.com/p/holidaysale-mysterygame5-2026",
         "price": "0",
         "start_date": "2026-12-20T16:00:00.000Z",
         "end_date": "2026-12-21T16:00:00.000Z"
       }
     ],
+    "upcoming_games": [
+      {
+        "title": "Mystery Game 6 - Holiday Sale 2026",
+        "description": "Mystery Game 6 - Holiday Sale 2026",
+        "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+        "url": "https://store.epicgames.com/p/holidaysale-mysterygame6-2026",
+        "price": "0",
+        "start_date": "2026-12-21T16:00:00.000Z",
+        "end_date": "2026-12-22T16:00:00.000Z"
+      }
+    ],
     "mystery_detected": true
   },
   "items": [
     {
-      "id": "https://store.epicgames.com/p/holidaysale-mysterygame4-2026",
-      "title": "GRÁTIS: 1000xRESIST",
-      "original_title": "1000xRESIST",
-      "image": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
+      "id": "https://store.epicgames.com/p/holidaysale-mysterygame5-2026",
+      "title": "GRÁTIS: Graveyard Keeper",
+      "original_title": "Graveyard Keeper",
+      "image": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png",
       "source_count": 1,
       "reliability": "High",
       "category": "Free Games",
-      "date": "2026-12-19",
-      "summary": "1000xRESIST",
-      "sources": [
-        "Epic Games Store"
-      ],
-      "url": "https://store.epicgames.com/p/holidaysale-mysterygame4-2026"
-    },
-    {
-      "id": "https://store.epicgames.com/p/holidaysale-mysterygame5-2026",
-      "title": "EM BREVE: Mystery Game 5 - Holiday Sale 2026",
-      "original_title": "Mystery Game 5 - Holiday Sale 2026",
-      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Release Date",
-      "date": "2026-12-19",
-      "summary": "Disponível gratuitamente a partir de 20/12. Mystery Game 5 - Holiday Sale 2026",
+      "date": "2026-12-20",
+      "summary": "Graveyard Keeper",
       "sources": [
         "Epic Games Store"
       ],
       "url": "https://store.epicgames.com/p/holidaysale-mysterygame5-2026"
+    },
+    {
+      "id": "https://store.epicgames.com/p/holidaysale-mysterygame6-2026",
+      "title": "EM BREVE: Mystery Game 6 - Holiday Sale 2026",
+      "original_title": "Mystery Game 6 - Holiday Sale 2026",
+      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Release Date",
+      "date": "2026-12-20",
+      "summary": "Disponível gratuitamente a partir de 21/12. Mystery Game 6 - Holiday Sale 2026",
+      "sources": [
+        "Epic Games Store"
+      ],
+      "url": "https://store.epicgames.com/p/holidaysale-mysterygame6-2026"
+    },
+    {
+      "id": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
+      "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
+      "original_title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
+      "image": "https://assetsio.gnwcdn.com/megabonk-mystery-danidev-vedinad.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-20",
+      "summary": " Megabonk developer Vedinad is YouTuber and indie developer Dani, he has confirmed, after fans spent months speculating that the two were the same person. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal"
+    },
+    {
+      "id": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
+      "title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
+      "original_title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
+      "image": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Epic News",
+      "date": "2026-12-20",
+      "summary": " Epic Games CEO Tim Sweeney has said Kotaku is giving game developers advice on AI that will \"lead to their ruin\", after a former Epic executive dismissed critics of the company's chief creative officer as \"the low IQ crowd\". Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq"
+    },
+    {
+      "id": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
+      "title": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
+      "original_title": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
+      "image": "https://assetsio.gnwcdn.com/queens-domain-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-20",
+      "summary": " Queen's Domain, the retro-fantasy action RPG from two-person indie studio Freshly Baked Games, has sold 500,000 copies less than two months after launch. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/queens-domain-500000-copies-sold"
+    },
+    {
+      "id": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
+      "title": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\"",
+      "original_title": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\"",
+      "image": "https://assetsio.gnwcdn.com/like-a-dragon-infinite-wealth-ichiban-celebrating-passing-exam.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-20",
+      "summary": " RGG Studio head Masayoshi Yokoyama has apologised to fans who were upset by his recent comments about Like a Dragon's female players, while reaffirming that the series will keep targeting \"grown men\". Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans"
+    },
+    {
+      "id": "https://www.techpowerup.com/355984/this-week-in-gaming-week-52",
+      "title": "This Week in Gaming (Week 52)",
+      "original_title": "This Week in Gaming (Week 52)",
+      "image": "https://tpucdn.com/img/0sD6b6bTPfJGUHnA_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-20",
+      "summary": "As we enter Christmas week, things are slowing down, but we still got a week of somewhat decent releases, compared to what it has looked like in the past. We kick off Christmas week with a hike with some dude called Mike as this week's major release....",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355984/this-week-in-gaming-week-52"
+    },
+    {
+      "id": "https://www.techpowerup.com/355976/sk-hynix-claims-its-contract-prices-unaffected-by-falling-spot-prices",
+      "title": "SK hynix Claims Its Contract Prices Unaffected by Falling Spot Prices",
+      "original_title": "SK hynix Claims Its Contract Prices Unaffected by Falling Spot Prices",
+      "image": "https://tpucdn.com/img/BGQD3pGpy2wOo2je_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-20",
+      "summary": "We have reported recently that memory spot prices are starting to fall, although SK hynix insists the drop hasn't reached its contract prices. We also pointed out that server DDR5 prices have been falling too, yet consumer DDR5 prices have stayed the...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355976/sk-hynix-claims-its-contract-prices-unaffected-by-falling-spot-prices"
+    },
+    {
+      "id": "https://www.techpowerup.com/355975/nintendo-developing-lossless-compression-for-game-data-using-neural-networks",
+      "title": "Nintendo Developing Lossless Compression for Game Data Using Neural Networks",
+      "original_title": "Nintendo Developing Lossless Compression for Game Data Using Neural Networks",
+      "image": "https://tpucdn.com/img/OewUYrehl9OsSM4E_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-20",
+      "summary": "It looks like Nintendo is working on a way to squeeze more game data into pricey cartridges without throwing away a single byte. A patent application published by the USPTO on December 17 describes a \"lossless neural compression\" method where each fi...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355975/nintendo-developing-lossless-compression-for-game-data-using-neural-networks"
     },
     {
       "id": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
@@ -151,6 +256,81 @@
       "url": "https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs"
     },
     {
+      "id": "https://www.techpowerup.com/355974/msi-rtx-5080-limited-edition-sells-out-at-japanese-retailer-for-usd-2-480",
+      "title": "MSI RTX 5080 Limited Edition Sells Out at Japanese Retailer for $2,480",
+      "original_title": "MSI RTX 5080 Limited Edition Sells Out at Japanese Retailer for $2,480",
+      "image": "https://tpucdn.com/img/hwPCYpgPLOuBY2co_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-19",
+      "summary": "Japanese retailer Sofmap started taking preorders for the MSI GeForce RTX 5080 16G SUPRIM DRACO EPIC EDITION on December 18 for ¥400,000 (about $2,480). However, now its listing shows the limited allocation has been sold out, which gives you an idea ...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355974/msi-rtx-5080-limited-edition-sells-out-at-japanese-retailer-for-usd-2-480"
+    },
+    {
+      "id": "https://www.techpowerup.com/355973/xbox-lines-up-a-halo-film-and-warcraft-series-with-skydance",
+      "title": "Xbox Lines Up a Halo Film and Warcraft Series With Skydance",
+      "original_title": "Xbox Lines Up a Halo Film and Warcraft Series With Skydance",
+      "image": "https://tpucdn.com/img/bNQNgOoJd6HAqs8D_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-19",
+      "summary": "It looks like Halo is finally getting a feature film two decades after its first big-screen attempt fell apart. Xbox officially announced today that it has expanded its partnership with Skydance to develop what it calls the first-ever Halo movie, alo...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355973/xbox-lines-up-a-halo-film-and-warcraft-series-with-skydance"
+    },
+    {
+      "id": "https://www.techpowerup.com/355972/maxsun-registers-seven-z990-motherboards-including-an-mcio-mini-itx-model",
+      "title": "MAXSUN Registers Seven Z990 Motherboards, Including an MCIO Mini-ITX Model",
+      "original_title": "MAXSUN Registers Seven Z990 Motherboards, Including an MCIO Mini-ITX Model",
+      "image": "https://tpucdn.com/img/lPCpuNjpJyzkLDnx_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-19",
+      "summary": "Motherboard manufacturers are preparing their Z990 models for Intel Nova Lake-S, as the official announcement is expected to be right around the corner. Seven of MAXSUN's Z990 motherboards have just surfaced in a Eurasian Economic Commission (EEC) fi...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355972/maxsun-registers-seven-z990-motherboards-including-an-mcio-mini-itx-model"
+    },
+    {
+      "id": "https://www.techpowerup.com/355971/amd-adrenalin-26-12-1-bug-makes-videos-stutter-and-loop-on-radeon-rx-7000-cards",
+      "title": "AMD Adrenalin 26.12.1 Bug Makes Videos Stutter and Loop on Radeon RX 7000 Cards",
+      "original_title": "AMD Adrenalin 26.12.1 Bug Makes Videos Stutter and Loop on Radeon RX 7000 Cards",
+      "image": "https://tpucdn.com/img/1jteq360UFJGK8KC_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-19",
+      "summary": "Since AMD released Adrenalin 26.12.1 on December 16, several users have reported that their YouTube videos have suddenly started stuttering. Apparently, this is due to broken hardware-accelerated video playback caused by a bug in the new AMD drivers....",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355971/amd-adrenalin-26-12-1-bug-makes-videos-stutter-and-loop-on-radeon-rx-7000-cards"
+    },
+    {
+      "id": "https://www.techpowerup.com/355970/gigabytes-revived-rtx-3070-ti-shows-up-in-europe-at-eur-707",
+      "title": "GIGABYTE's Revived RTX 3070 Ti Shows Up in Europe at €707",
+      "original_title": "GIGABYTE's Revived RTX 3070 Ti Shows Up in Europe at €707",
+      "image": "https://tpucdn.com/img/DljUYVzjb1T9SYiM_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-19",
+      "summary": "We have covered previously that NVIDIA is bringing back the RTX 3070 Ti based on the 6-year-old \"Ampere\" architecture. Recently, the China-only Gainward model was spotted selling for 3,648 RMB ($544), which is quite a bit of money for a card that fir...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355970/gigabytes-revived-rtx-3070-ti-shows-up-in-europe-at-eur-707"
+    },
+    {
       "id": "https://www.techpowerup.com/355951/bioshock-legend-ken-levine-says-ai-could-be-useful-in-game-dev-but-it-has-no-f-cking-idea-what-fun-is",
       "title": "BioShock Legend Ken Levine Says AI Could Be Useful in Game Dev, But \"It Has No F*cking Idea What Fun Is\"",
       "original_title": "BioShock Legend Ken Levine Says AI Could Be Useful in Game Dev, But \"It Has No F*cking Idea What Fun Is\"",
@@ -179,186 +359,6 @@
         "TechPowerUp"
       ],
       "url": "https://www.techpowerup.com/355958/gigabyte-teases-z990-aero-wood-for-intel-nova-lake-s"
-    },
-    {
-      "id": "https://www.techpowerup.com/355957/call-of-duty-modern-warfare-4-is-free-to-play-until-december-21-dmz-included",
-      "title": "Call of Duty: Modern Warfare 4 Is Free to Play Until December 21, DMZ Included",
-      "original_title": "Call of Duty: Modern Warfare 4 Is Free to Play Until December 21, DMZ Included",
-      "image": "https://tpucdn.com/img/NJiDDuNMVs6F9SSI_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-19",
-      "summary": "Many gamers are certainly curious about Call of Duty: Modern Warfare 4, but not curious enough to pay the full price. For them, Activision has launched a free trial so players can try a decent chunk of it for free. The Mid-Season Free Trial runs from...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355957/call-of-duty-modern-warfare-4-is-free-to-play-until-december-21-dmz-included"
-    },
-    {
-      "id": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
-      "title": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
-      "original_title": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
-      "image": "https://assetsio.gnwcdn.com/JUDAS---Geoff-Plays-Ken-Levine's-New-Game-in-Boston-0-6-screenshot.png?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-18",
-      "summary": " Original BioShock co-creator and Judas director Ken Levine has chimed in on the AI debate, explaining that the tech can be useful for bypassing the \"incredibly tedious\" parts of game development, though he seems less enthusiastic about using AI for ...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps"
-    },
-    {
-      "id": "https://www.eurogamer.net/vampire-survivors-party-game-free",
-      "title": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
-      "original_title": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
-      "image": "https://assetsio.gnwcdn.com/vampire-crawlers-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-18",
-      "summary": " Vampire Survivors and Vampire Crawlers developer poncle has rounded out its trilogy of vampire-less vampire games with a seemingly delightful Christmas treat: Vampire Party. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/vampire-survivors-party-game-free"
-    },
-    {
-      "id": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
-      "title": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
-      "original_title": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
-      "image": "https://assetsio.gnwcdn.com/ps5-pro_TxPAqxO.png?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-18",
-      "summary": " Memory prices are so uncertain and the PS5 is doing so well, Sony doesn't really feel the need to rush into the next generation of PlayStation consoles. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong"
-    },
-    {
-      "id": "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash",
-      "title": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan backlash",
-      "original_title": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan backlash",
-      "image": "https://assetsio.gnwcdn.com/crusader-kings-3-legends-of-the-dead.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-18",
-      "summary": " Paradox Interactive - the studio behind strategy darlings like the Crusader Kings series - has reportedly introduced a generative AI mandate to its developers forcing its use for future work. This comes on the tails of fans discovering its hamfisted...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash"
-    },
-    {
-      "id": "https://www.techpowerup.com/355956/graphics-card-shipments-in-china-drop-56-year-over-year-as-prices-stay-high",
-      "title": "Graphics Card Shipments in China Drop 56% Year-Over-Year as Prices Stay High",
-      "original_title": "Graphics Card Shipments in China Drop 56% Year-Over-Year as Prices Stay High",
-      "image": "https://tpucdn.com/img/7zwO3ZrD0mChOvzB_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-18",
-      "summary": "Graphics card shipments have been dropping gradually over the past several months due to high prices, and new data from China backs up that trend. According to supply chain source Board Channels, sell-in shipments of graphics cards across all brands ...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355956/graphics-card-shipments-in-china-drop-56-year-over-year-as-prices-stay-high"
-    },
-    {
-      "id": "https://www.techpowerup.com/355955/ace-combat-8-wings-of-theve-gets-a-free-demo-on-pc-and-consoles",
-      "title": "Ace Combat 8: Wings of Theve Gets a Free Demo on PC and Consoles",
-      "original_title": "Ace Combat 8: Wings of Theve Gets a Free Demo on PC and Consoles",
-      "image": "https://tpucdn.com/img/cIWdrzRT2JjQCDbB_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-18",
-      "summary": "If you're still on the fence about picking up Ace Combat 8, you can now play the first four missions to see if you really like it. Bandai Namco has released a demo on the PS5, Xbox Series X|S, and PC via Steam. This demo covers the opening of the cam...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355955/ace-combat-8-wings-of-theve-gets-a-free-demo-on-pc-and-consoles"
-    },
-    {
-      "id": "https://www.techpowerup.com/355954/crowxis-brings-low-profile-radeon-rx-9050-to-japan-for-around-usd-300",
-      "title": "Crowxis Brings Low-Profile Radeon RX 9050 to Japan for Around $300",
-      "original_title": "Crowxis Brings Low-Profile Radeon RX 9050 to Japan for Around $300",
-      "image": "https://tpucdn.com/img/RmCF1Zz6WEikHpGH_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-18",
-      "summary": "We have seen the low-profile Radeon RX 9050 floating around under the PowerColor brand, but it looks like that card will be available in Japan first under a different name. CFD Sales has announced the CXA-RX9050-8G/TF/LP/BK under Crowxis, the brand i...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355954/crowxis-brings-low-profile-radeon-rx-9050-to-japan-for-around-usd-300"
-    },
-    {
-      "id": "https://www.techpowerup.com/355953/microsoft-backs-off-new-outlook-push-classic-app-supported-until-at-least-2035",
-      "title": "Microsoft Backs Off New Outlook Push, Classic App Supported Until at Least 2035",
-      "original_title": "Microsoft Backs Off New Outlook Push, Classic App Supported Until at Least 2035",
-      "image": "https://tpucdn.com/img/MU3NRWOqKApHWlld_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-18",
-      "summary": "Users who are still holding on to classic Outlook on Windows now have a lot more breathing room. In a Message Center notice (MC1594989) sent to Microsoft 365 admins on December 16, Microsoft says support for classic Outlook for Windows is \"extended f...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355953/microsoft-backs-off-new-outlook-push-classic-app-supported-until-at-least-2035"
-    },
-    {
-      "id": "https://www.techpowerup.com/355949/kioxia-to-acquire-toshibas-philippine-ssd-assembly-plant",
-      "title": "Kioxia to Acquire Toshiba's Philippine SSD Assembly Plant",
-      "original_title": "Kioxia to Acquire Toshiba's Philippine SSD Assembly Plant",
-      "image": "https://tpucdn.com/img/sulybn5LiD15MXs8_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-18",
-      "summary": "Kioxia announced that it has agreed to acquire the SSD manufacturing business of Toshiba Information Equipment (Philippines). The transaction involves transferring the business to a new company, whose shares will then be acquired by Kioxia. Toshiba I...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355949/kioxia-to-acquire-toshibas-philippine-ssd-assembly-plant"
-    },
-    {
-      "id": "https://www.techpowerup.com/355940/007-first-light-dev-promises-a-sequel-to-smash-hit-bond-game-with-a-creative-approach",
-      "title": "007 First Light Dev Promises a Sequel to Smash Hit Bond Game with a \"Creative Approach\"",
-      "original_title": "007 First Light Dev Promises a Sequel to Smash Hit Bond Game with a \"Creative Approach\"",
-      "image": "https://tpucdn.com/img/k5oilrguyyQ5P7hE_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-18",
-      "summary": "007 First Light has been commercial hit, surpassing 1.5 million sales in its first 24 hours and soaring past 4 million sales in its first three months on the market. Despite this success, IO Interactive still conducted layoffs and subsequently closed...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355940/007-first-light-dev-promises-a-sequel-to-smash-hit-bond-game-with-a-creative-approach"
-    },
-    {
-      "id": "https://www.techpowerup.com/355948/adata-japan-announces-chainsaw-man-reze-arc-ssd-usb-drive-collaboration",
-      "title": "(PR) ADATA Japan Announces Chainsaw Man: Reze Arc SSD & USB Drive Collaboration",
-      "original_title": "(PR) ADATA Japan Announces Chainsaw Man: Reze Arc SSD & USB Drive Collaboration",
-      "image": "https://tpucdn.com/img/MLEUAFO3QvLUmbHQ_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-18",
-      "summary": "ADATA Technology announces that its Japanese subsidiary, ADATA Japan, will launch the first wave of its collaboration with Chainsaw Man - The Movie: Reze Arc in Japan on December 18, 2026. The lineup includes the \"LEGEND 900 PRO CHAINSAW MAN EDITION ...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355948/adata-japan-announces-chainsaw-man-reze-arc-ssd-usb-drive-collaboration"
     }
   ]
 }
