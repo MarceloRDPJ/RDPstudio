@@ -1,364 +1,364 @@
 {
-  "last_updated": "2026-12-20T16:53:09",
-  "display_date": "20/12/2026 16:53",
+  "last_updated": "2026-12-21T20:50:44",
+  "display_date": "21/12/2026 20:50",
   "status": "Active",
   "epic_data": {
     "status": "Online",
-    "latency": "271ms",
+    "latency": "366ms",
     "current_games": [
       {
-        "title": "Graveyard Keeper",
-        "description": "Graveyard Keeper",
-        "image": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png",
-        "url": "https://store.epicgames.com/p/holidaysale-mysterygame5-2026",
-        "price": "0",
-        "start_date": "2026-12-20T16:00:00.000Z",
-        "end_date": "2026-12-21T16:00:00.000Z"
-      }
-    ],
-    "upcoming_games": [
-      {
-        "title": "Mystery Game 6 - Holiday Sale 2026",
-        "description": "Mystery Game 6 - Holiday Sale 2026",
-        "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+        "title": "Demonic Mahjong",
+        "description": "Demonic Mahjong",
+        "image": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png",
         "url": "https://store.epicgames.com/p/holidaysale-mysterygame6-2026",
         "price": "0",
         "start_date": "2026-12-21T16:00:00.000Z",
         "end_date": "2026-12-22T16:00:00.000Z"
       }
     ],
+    "upcoming_games": [
+      {
+        "title": "Mystery Game 7 - Holiday Sale 2026",
+        "description": "Mystery Game 7 - Holiday Sale 2026",
+        "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+        "url": "https://store.epicgames.com/p/holidaysale-mysterygame7-2026",
+        "price": "0",
+        "start_date": "2026-12-22T16:00:00.000Z",
+        "end_date": "2026-12-23T16:00:00.000Z"
+      }
+    ],
     "mystery_detected": true
   },
   "items": [
     {
-      "id": "https://store.epicgames.com/p/holidaysale-mysterygame5-2026",
-      "title": "GRÁTIS: Graveyard Keeper",
-      "original_title": "Graveyard Keeper",
-      "image": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png",
+      "id": "https://store.epicgames.com/p/holidaysale-mysterygame6-2026",
+      "title": "GRÁTIS: Demonic Mahjong",
+      "original_title": "Demonic Mahjong",
+      "image": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png",
       "source_count": 1,
       "reliability": "High",
       "category": "Free Games",
-      "date": "2026-12-20",
-      "summary": "Graveyard Keeper",
-      "sources": [
-        "Epic Games Store"
-      ],
-      "url": "https://store.epicgames.com/p/holidaysale-mysterygame5-2026"
-    },
-    {
-      "id": "https://store.epicgames.com/p/holidaysale-mysterygame6-2026",
-      "title": "EM BREVE: Mystery Game 6 - Holiday Sale 2026",
-      "original_title": "Mystery Game 6 - Holiday Sale 2026",
-      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Release Date",
-      "date": "2026-12-20",
-      "summary": "Disponível gratuitamente a partir de 21/12. Mystery Game 6 - Holiday Sale 2026",
+      "date": "2026-12-21",
+      "summary": "Demonic Mahjong",
       "sources": [
         "Epic Games Store"
       ],
       "url": "https://store.epicgames.com/p/holidaysale-mysterygame6-2026"
     },
     {
-      "id": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
-      "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
-      "original_title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
-      "image": "https://assetsio.gnwcdn.com/megabonk-mystery-danidev-vedinad.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "id": "https://store.epicgames.com/p/holidaysale-mysterygame7-2026",
+      "title": "EM BREVE: Mystery Game 7 - Holiday Sale 2026",
+      "original_title": "Mystery Game 7 - Holiday Sale 2026",
+      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Release Date",
+      "date": "2026-12-21",
+      "summary": "Disponível gratuitamente a partir de 22/12. Mystery Game 7 - Holiday Sale 2026",
+      "sources": [
+        "Epic Games Store"
+      ],
+      "url": "https://store.epicgames.com/p/holidaysale-mysterygame7-2026"
+    },
+    {
+      "id": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
+      "title": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
+      "original_title": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
+      "image": "https://assetsio.gnwcdn.com/close-up-of-Joanna-Dark-from-Perfect-Dark.jfif?width=690&quality=85&format=jpg&auto=webp",
       "source_count": 1,
       "reliability": "High",
       "category": "News",
-      "date": "2026-12-20",
-      "summary": " Megabonk developer Vedinad is YouTuber and indie developer Dani, he has confirmed, after fans spent months speculating that the two were the same person. Read more...",
+      "date": "2026-12-21",
+      "summary": " Beloved Doom and Quake developer id Software was heavily impacted by recent mass layoffs aimed at several Xbox-owned studios. There's been a lot of speculation about where the Doomslayer's makers go from here, but studio head Marty Stratton has now ...",
       "sources": [
         "Eurogamer"
       ],
-      "url": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal"
+      "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark"
     },
     {
-      "id": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
-      "title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
-      "original_title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
-      "image": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Epic News",
-      "date": "2026-12-20",
-      "summary": " Epic Games CEO Tim Sweeney has said Kotaku is giving game developers advice on AI that will \"lead to their ruin\", after a former Epic executive dismissed critics of the company's chief creative officer as \"the low IQ crowd\". Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq"
-    },
-    {
-      "id": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
-      "title": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
-      "original_title": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
-      "image": "https://assetsio.gnwcdn.com/queens-domain-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "id": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
+      "title": "Following Destiny 2's final update, the MMO FPS' mobile spin-off is shutting down next year",
+      "original_title": "Following Destiny 2's final update, the MMO FPS' mobile spin-off is shutting down next year",
+      "image": "https://assetsio.gnwcdn.com/destiny-2-cayde-6-dead.jpg?width=690&quality=85&format=jpg&auto=webp",
       "source_count": 1,
       "reliability": "High",
       "category": "News",
-      "date": "2026-12-20",
-      "summary": " Queen's Domain, the retro-fantasy action RPG from two-person indie studio Freshly Baked Games, has sold 500,000 copies less than two months after launch. Read more...",
+      "date": "2026-12-21",
+      "summary": " Destiny: Rising is shutting down in the new year, publisher NetEase has announced. Together with Destiny 2's final update, the mobile game's closure probably marks the end of any brand new Destiny content for the foreseeable future. Read more...",
       "sources": [
         "Eurogamer"
       ],
-      "url": "https://www.eurogamer.net/queens-domain-500000-copies-sold"
+      "url": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down"
     },
     {
-      "id": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
-      "title": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\"",
-      "original_title": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\"",
-      "image": "https://assetsio.gnwcdn.com/like-a-dragon-infinite-wealth-ichiban-celebrating-passing-exam.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "id": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
+      "title": "Mass Effect Universe gameplay continues to trickle out, two months after developer BioWare's demise",
+      "original_title": "Mass Effect Universe gameplay continues to trickle out, two months after developer BioWare's demise",
+      "image": "https://assetsio.gnwcdn.com/Untitled-2_81p0NEm.jpg?width=690&quality=85&format=jpg&auto=webp",
       "source_count": 1,
       "reliability": "High",
       "category": "News",
-      "date": "2026-12-20",
-      "summary": " RGG Studio head Masayoshi Yokoyama has apologised to fans who were upset by his recent comments about Like a Dragon's female players, while reaffirming that the series will keep targeting \"grown men\". Read more...",
+      "date": "2026-12-21",
+      "summary": " Mass Effect Universe may have been cancelled alongside the sudden shutdown of developer BioWare, but we're still being treated to brief, unfinished looks at what could've been. Read more...",
       "sources": [
         "Eurogamer"
       ],
-      "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans"
+      "url": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak"
     },
     {
-      "id": "https://www.techpowerup.com/355984/this-week-in-gaming-week-52",
-      "title": "This Week in Gaming (Week 52)",
-      "original_title": "This Week in Gaming (Week 52)",
-      "image": "https://tpucdn.com/img/0sD6b6bTPfJGUHnA_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-20",
-      "summary": "As we enter Christmas week, things are slowing down, but we still got a week of somewhat decent releases, compared to what it has looked like in the past. We kick off Christmas week with a hike with some dude called Mike as this week's major release....",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355984/this-week-in-gaming-week-52"
-    },
-    {
-      "id": "https://www.techpowerup.com/355976/sk-hynix-claims-its-contract-prices-unaffected-by-falling-spot-prices",
-      "title": "SK hynix Claims Its Contract Prices Unaffected by Falling Spot Prices",
-      "original_title": "SK hynix Claims Its Contract Prices Unaffected by Falling Spot Prices",
-      "image": "https://tpucdn.com/img/BGQD3pGpy2wOo2je_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-20",
-      "summary": "We have reported recently that memory spot prices are starting to fall, although SK hynix insists the drop hasn't reached its contract prices. We also pointed out that server DDR5 prices have been falling too, yet consumer DDR5 prices have stayed the...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355976/sk-hynix-claims-its-contract-prices-unaffected-by-falling-spot-prices"
-    },
-    {
-      "id": "https://www.techpowerup.com/355975/nintendo-developing-lossless-compression-for-game-data-using-neural-networks",
-      "title": "Nintendo Developing Lossless Compression for Game Data Using Neural Networks",
-      "original_title": "Nintendo Developing Lossless Compression for Game Data Using Neural Networks",
-      "image": "https://tpucdn.com/img/OewUYrehl9OsSM4E_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-20",
-      "summary": "It looks like Nintendo is working on a way to squeeze more game data into pricey cartridges without throwing away a single byte. A patent application published by the USPTO on December 17 describes a \"lossless neural compression\" method where each fi...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355975/nintendo-developing-lossless-compression-for-game-data-using-neural-networks"
-    },
-    {
-      "id": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
-      "title": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
-      "original_title": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
-      "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-19-at-16.14.18.png?width=690&quality=85&format=jpg&auto=webp",
+      "id": "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk",
+      "title": "Capcom wants more Onimusha, and if it does do a sequel to Way of the Sword, hopes it won't take another six years to make",
+      "original_title": "Capcom wants more Onimusha, and if it does do a sequel to Way of the Sword, hopes it won't take another six years to make",
+      "image": "https://assetsio.gnwcdn.com/onimusha-preview-1.jpg?width=690&quality=85&format=jpg&auto=webp",
       "source_count": 1,
       "reliability": "High",
       "category": "News",
-      "date": "2026-12-19",
-      "summary": " The ground-up remake of BioShock has passed 1 million wishlists, less than a week after it was revealed at The Game Awards. Read more...",
+      "date": "2026-12-21",
+      "summary": " There were 20 years between the release of Onimusha: Way of the Sword and its most recent mainline predecessor, Onimusha: Dawn of Dreams. It's a gap so large the series was  considered dormant, until Capcom surprised everyone with Way of the Sword's...",
       "sources": [
         "Eurogamer"
       ],
-      "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists"
+      "url": "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk"
     },
     {
-      "id": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
-      "title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
-      "original_title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
-      "image": "https://assetsio.gnwcdn.com/MW4_MP_003_BRANDED.png?width=690&quality=85&format=jpg&auto=webp",
+      "id": "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien",
+      "title": "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died",
+      "original_title": "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died",
+      "image": "https://assetsio.gnwcdn.com/bishop-in-aliens.jpg?width=690&quality=85&format=jpg&auto=webp",
       "source_count": 1,
       "reliability": "High",
       "category": "News",
-      "date": "2026-12-19",
-      "summary": " Call of Duty: Modern Warfare 4 is free to play from now until 21st December. Read more...",
+      "date": "2026-12-21",
+      "summary": " Lance Henriksen, the actor famed for playing Bishop in the Aliens film and Frank Black in Millennium, and who appeared in numerous video games, has died. He was 86 years old. Read more...",
       "sources": [
         "Eurogamer"
       ],
-      "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz"
+      "url": "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien"
     },
     {
-      "id": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
-      "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
-      "original_title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
-      "image": "https://assetsio.gnwcdn.com/Halo-Firefight-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "id": "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies",
+      "title": "New 007 First Light game won't be linked to the new Robert Pattinson Bond films, IOI says",
+      "original_title": "New 007 First Light game won't be linked to the new Robert Pattinson Bond films, IOI says",
+      "image": "https://assetsio.gnwcdn.com/007-first-light-bond-mountains.jpg?width=690&quality=85&format=jpg&auto=webp",
       "source_count": 1,
       "reliability": "High",
       "category": "News",
-      "date": "2026-12-19",
-      "summary": " Halo is getting its first feature film and Warcraft is being turned into a TV series as part of an expanded partnership between Xbox and Skydance. Read more...",
+      "date": "2026-12-21",
+      "summary": " IO Interactive boss Hakan Abrak has emphasised that the James Bond films and games remain \"completely different things\", as Hollywood actor Robert Pattinson becomes the next cinematic Bond and slides the famous vodka Martini-drenched tuxedo on. Read...",
       "sources": [
         "Eurogamer"
       ],
-      "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox"
+      "url": "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies"
     },
     {
-      "id": "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
-      "title": "An Outlast movie is once again in the works",
-      "original_title": "An Outlast movie is once again in the works",
-      "image": "https://assetsio.gnwcdn.com/digitalfoundry-2014-outlast-face-off-1403876048959.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "id": "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox",
+      "title": "Two of PlayStation's most pre-ordered 2027 games come from Xbox",
+      "original_title": "Two of PlayStation's most pre-ordered 2027 games come from Xbox",
+      "image": "https://assetsio.gnwcdn.com/forza-horizon-6-steam-headline-4.jpg?width=690&quality=85&format=jpg&auto=webp",
       "source_count": 1,
       "reliability": "High",
       "category": "News",
-      "date": "2026-12-19",
-      "summary": " An Outlast movie is in the works with JT Petty, who wrote the games, writing the script. Read more...",
+      "date": "2026-12-21",
+      "summary": " Xbox is bringing two of its biggest releases to PlayStation 5 in 2027, and many owners of Sony's console are clearly eager to buy them. Xbox's Fable, and Forza Horizon 6, both ranked highly on a list of the most pre-ordered games for 2027 on PS5. Re...",
       "sources": [
         "Eurogamer"
       ],
-      "url": "https://www.eurogamer.net/outlast-movie-neon-jt-petty"
+      "url": "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox"
     },
     {
-      "id": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
-      "title": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
-      "original_title": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
-      "image": "https://assetsio.gnwcdn.com/LIKE-A-DRAGON_-INFINITE-WEALTH-_-LAUNCH-101-TRAILER-2-40-screenshot.png?width=690&quality=85&format=jpg&auto=webp",
+      "id": "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game",
+      "title": "\"The Legend Will Never Die\" - Soul Calibur 30th anniversary message sends fans in a spin as hopes erupt for a series revival",
+      "original_title": "\"The Legend Will Never Die\" - Soul Calibur 30th anniversary message sends fans in a spin as hopes erupt for a series revival",
+      "image": "https://assetsio.gnwcdn.com/soul-calibur-6-mitsurigi.jpg?width=690&quality=85&format=jpg&auto=webp",
       "source_count": 1,
       "reliability": "High",
       "category": "News",
-      "date": "2026-12-19",
-      "summary": " RGG Studio head Masayoshi Yokoyama has said he won't change the Like a Dragon series to cater to its growing number of female fans, and that it would be \"fine\" if they all left. Read more...",
+      "date": "2026-12-21",
+      "summary": " A celebratory social media post from the official Soul Calibur has reignited the beloved fighting game series' fanbase, leading to renewed calls for a new entry in the series. Read more...",
       "sources": [
         "Eurogamer"
       ],
-      "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans"
+      "url": "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game"
     },
     {
-      "id": "https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs",
-      "title": "What we've been playing - \"I liked the talking frogs\"",
-      "original_title": "What we've been playing - \"I liked the talking frogs\"",
-      "image": "https://assetsio.gnwcdn.com/exodus-the-kay.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "id": "https://www.eurogamer.net/big-walk-best-of-2026",
+      "title": "Teamwork and joyful determination conquered a seemingly impossible challenge in Big Walk, and it's the most fun I've had all year",
+      "original_title": "Teamwork and joyful determination conquered a seemingly impossible challenge in Big Walk, and it's the most fun I've had all year",
+      "image": "https://assetsio.gnwcdn.com/best-of-2026-header-big-walk.jpg?width=690&quality=85&format=jpg&auto=webp",
       "source_count": 1,
       "reliability": "High",
       "category": "News",
-      "date": "2026-12-19",
-      "summary": " Hello and welcome back to our regular feature where we get together for a natter about the games we've been playing this week. Read more...",
+      "date": "2026-12-21",
+      "summary": " As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Bertie recollects the joys of a Big Walk and a tough climb shared with friend...",
       "sources": [
         "Eurogamer"
       ],
-      "url": "https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs"
+      "url": "https://www.eurogamer.net/big-walk-best-of-2026"
     },
     {
-      "id": "https://www.techpowerup.com/355974/msi-rtx-5080-limited-edition-sells-out-at-japanese-retailer-for-usd-2-480",
-      "title": "MSI RTX 5080 Limited Edition Sells Out at Japanese Retailer for $2,480",
-      "original_title": "MSI RTX 5080 Limited Edition Sells Out at Japanese Retailer for $2,480",
-      "image": "https://tpucdn.com/img/hwPCYpgPLOuBY2co_thm.jpg",
+      "id": "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling",
+      "title": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
+      "original_title": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
+      "image": "https://assetsio.gnwcdn.com/ps5-pro_TxPAqxO.png?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-21",
+      "summary": " Sony has won in the lawsuit brought against it by consumers requesting it pass on tariff refunds it received from the US government. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling"
+    },
+    {
+      "id": "https://www.techpowerup.com/356012/intel-secures-usd-2-2-billion-order-for-crescent-island-gpus",
+      "title": "Intel Secures $2.2 Billion Order for \"Crescent Island\" GPUs",
+      "original_title": "Intel Secures $2.2 Billion Order for \"Crescent Island\" GPUs",
+      "image": "https://tpucdn.com/img/KRvHGoU1R0DVlKWb_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
-      "date": "2026-12-19",
-      "summary": "Japanese retailer Sofmap started taking preorders for the MSI GeForce RTX 5080 16G SUPRIM DRACO EPIC EDITION on December 18 for ¥400,000 (about $2,480). However, now its listing shows the limited allocation has been sold out, which gives you an idea ...",
+      "date": "2026-12-21",
+      "summary": "Intel's GPU rollout strategy might finally be showing some upside, as CEO Lip-Bu Tan disclosed that the company has a single customer committing to nearly $2.2 billion worth of \"Crescent Island\" GPUs. While these types of commitments are old news for...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355974/msi-rtx-5080-limited-edition-sells-out-at-japanese-retailer-for-usd-2-480"
+      "url": "https://www.techpowerup.com/356012/intel-secures-usd-2-2-billion-order-for-crescent-island-gpus"
     },
     {
-      "id": "https://www.techpowerup.com/355973/xbox-lines-up-a-halo-film-and-warcraft-series-with-skydance",
-      "title": "Xbox Lines Up a Halo Film and Warcraft Series With Skydance",
-      "original_title": "Xbox Lines Up a Halo Film and Warcraft Series With Skydance",
-      "image": "https://tpucdn.com/img/bNQNgOoJd6HAqs8D_thm.jpg",
+      "id": "https://www.techpowerup.com/356011/longsys-launches-its-first-lpdimm-bringing-low-power-high-bandwidth-memory-to-edge-ai-devices",
+      "title": "(PR) Longsys Launches Its First LPDIMM, Bringing Low-Power, High-Bandwidth Memory to Edge AI Devices",
+      "original_title": "(PR) Longsys Launches Its First LPDIMM, Bringing Low-Power, High-Bandwidth Memory to Edge AI Devices",
+      "image": "https://tpucdn.com/img/Gdd2ADFU3v4rnXf1_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
-      "date": "2026-12-19",
-      "summary": "It looks like Halo is finally getting a feature film two decades after its first big-screen attempt fell apart. Xbox officially announced today that it has expanded its partnership with Skydance to develop what it calls the first-ever Halo movie, alo...",
+      "date": "2026-12-21",
+      "summary": "Longsys today launched its first LPDIMM, a pluggable LPDDR5/5X memory module in a SODIMM-compatible form factor. Designed for next-generation laptops, high-performance Mini PCs and Edge AI inference devices, it combines LPDDR's low power consumption ...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355973/xbox-lines-up-a-halo-film-and-warcraft-series-with-skydance"
+      "url": "https://www.techpowerup.com/356011/longsys-launches-its-first-lpdimm-bringing-low-power-high-bandwidth-memory-to-edge-ai-devices"
     },
     {
-      "id": "https://www.techpowerup.com/355972/maxsun-registers-seven-z990-motherboards-including-an-mcio-mini-itx-model",
-      "title": "MAXSUN Registers Seven Z990 Motherboards, Including an MCIO Mini-ITX Model",
-      "original_title": "MAXSUN Registers Seven Z990 Motherboards, Including an MCIO Mini-ITX Model",
-      "image": "https://tpucdn.com/img/lPCpuNjpJyzkLDnx_thm.jpg",
+      "id": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97",
+      "title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
+      "original_title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
+      "image": "https://tpucdn.com/img/KMGT3dU7395tPhAW_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
-      "date": "2026-12-19",
-      "summary": "Motherboard manufacturers are preparing their Z990 models for Intel Nova Lake-S, as the official announcement is expected to be right around the corner. Seven of MAXSUN's Z990 motherboards have just surfaced in a Eurasian Economic Commission (EEC) fi...",
+      "date": "2026-12-21",
+      "summary": "A gaming PC isn't ready to play until it has an operating system, and that license comes after the budget has already gone to the GPU, CPU, and case. To get the build running for less, consider a Microsoft Windows 11 Pro lifetime license. One payment...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355972/maxsun-registers-seven-z990-motherboards-including-an-mcio-mini-itx-model"
+      "url": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97"
     },
     {
-      "id": "https://www.techpowerup.com/355971/amd-adrenalin-26-12-1-bug-makes-videos-stutter-and-loop-on-radeon-rx-7000-cards",
-      "title": "AMD Adrenalin 26.12.1 Bug Makes Videos Stutter and Loop on Radeon RX 7000 Cards",
-      "original_title": "AMD Adrenalin 26.12.1 Bug Makes Videos Stutter and Loop on Radeon RX 7000 Cards",
-      "image": "https://tpucdn.com/img/1jteq360UFJGK8KC_thm.jpg",
+      "id": "https://www.techpowerup.com/356010/amds-open-source-hdmi-2-1-support-lands-in-linux-7-4",
+      "title": "AMD's Open-Source HDMI 2.1 Support Lands in Linux 7.4",
+      "original_title": "AMD's Open-Source HDMI 2.1 Support Lands in Linux 7.4",
+      "image": "https://tpucdn.com/img/f5gMt9DyicsIWC4v_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
-      "date": "2026-12-19",
-      "summary": "Since AMD released Adrenalin 26.12.1 on December 16, several users have reported that their YouTube videos have suddenly started stuttering. Apparently, this is due to broken hardware-accelerated video playback caused by a bug in the new AMD drivers....",
+      "date": "2026-12-21",
+      "summary": "After several years of waiting, Linux kernel version 7.4 is bringing AMD's open-source HDMI 2.1 support to AMDGPU drivers. Besides the standard video output previously supported by HDMI 2.0 in the GPU driver, HDMI 2.1 introduced the Fixed Rate Link (...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355971/amd-adrenalin-26-12-1-bug-makes-videos-stutter-and-loop-on-radeon-rx-7000-cards"
+      "url": "https://www.techpowerup.com/356010/amds-open-source-hdmi-2-1-support-lands-in-linux-7-4"
     },
     {
-      "id": "https://www.techpowerup.com/355970/gigabytes-revived-rtx-3070-ti-shows-up-in-europe-at-eur-707",
-      "title": "GIGABYTE's Revived RTX 3070 Ti Shows Up in Europe at €707",
-      "original_title": "GIGABYTE's Revived RTX 3070 Ti Shows Up in Europe at €707",
-      "image": "https://tpucdn.com/img/DljUYVzjb1T9SYiM_thm.jpg",
+      "id": "https://www.techpowerup.com/356009/esgaming-introduces-torrent-pro-series-aio-liquid-coolers-with-vortex-lighting",
+      "title": "(PR) ESGAMING Introduces TORRENT PRO Series AIO Liquid Coolers with Vortex Lighting",
+      "original_title": "(PR) ESGAMING Introduces TORRENT PRO Series AIO Liquid Coolers with Vortex Lighting",
+      "image": "https://tpucdn.com/img/BT9pvKzqmqmFD0yr_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
-      "date": "2026-12-19",
-      "summary": "We have covered previously that NVIDIA is bringing back the RTX 3070 Ti based on the 6-year-old \"Ampere\" architecture. Recently, the China-only Gainward model was spotted selling for 3,648 RMB ($544), which is quite a bit of money for a card that fir...",
+      "date": "2026-12-21",
+      "summary": "ESGAMING, a PC gaming hardware brand, introduces the TORRENT PRO Series, a lineup of 360 mm and 240 mm all-in-one (AIO) liquid coolers featuring a distinctive vortex-inspired pump head with dynamic lighting effects.\n\nThe series combines visual design...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355970/gigabytes-revived-rtx-3070-ti-shows-up-in-europe-at-eur-707"
+      "url": "https://www.techpowerup.com/356009/esgaming-introduces-torrent-pro-series-aio-liquid-coolers-with-vortex-lighting"
     },
     {
-      "id": "https://www.techpowerup.com/355951/bioshock-legend-ken-levine-says-ai-could-be-useful-in-game-dev-but-it-has-no-f-cking-idea-what-fun-is",
-      "title": "BioShock Legend Ken Levine Says AI Could Be Useful in Game Dev, But \"It Has No F*cking Idea What Fun Is\"",
-      "original_title": "BioShock Legend Ken Levine Says AI Could Be Useful in Game Dev, But \"It Has No F*cking Idea What Fun Is\"",
-      "image": "https://tpucdn.com/img/evSUEjCGca25vnJc_thm.jpg",
+      "id": "https://www.techpowerup.com/356007/iqunix-unveils-ev63-pink-samurai-gaming-keyboard",
+      "title": "(PR) IQUNIX Unveils EV63 Pink Samurai Gaming Keyboard",
+      "original_title": "(PR) IQUNIX Unveils EV63 Pink Samurai Gaming Keyboard",
+      "image": "https://tpucdn.com/img/1nWn4EIXB2ZJIbN4_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
-      "date": "2026-12-19",
-      "summary": "Ken Levine, co-creator of the original BioShock series and current creative director of Ghost Story, has been working on his studio's next game, Judas, which reappeared at this year's The Game Awards after an extended period of radio silence. Followi...",
+      "date": "2026-12-21",
+      "summary": "IQUNIX officially introduces the EV63 Pink Samurai, a new pink edition of its EV63 Hall Effect gaming keyboard, designed for gamers who want to stand out without compromising competitive performance.\n\nGoing beyond a simple color refresh, the EV63 Pin...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355951/bioshock-legend-ken-levine-says-ai-could-be-useful-in-game-dev-but-it-has-no-f-cking-idea-what-fun-is"
+      "url": "https://www.techpowerup.com/356007/iqunix-unveils-ev63-pink-samurai-gaming-keyboard"
     },
     {
-      "id": "https://www.techpowerup.com/355958/gigabyte-teases-z990-aero-wood-for-intel-nova-lake-s",
-      "title": "GIGABYTE Teases Z990 AERO Wood for Intel Nova Lake-S",
-      "original_title": "GIGABYTE Teases Z990 AERO Wood for Intel Nova Lake-S",
-      "image": "https://tpucdn.com/img/drDCy68sFuTSab9m_thm.jpg",
+      "id": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99",
+      "title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
+      "original_title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
+      "image": "https://tpucdn.com/img/dIcWH1cyn0ua8Rf6_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
-      "date": "2026-12-19",
-      "summary": "If you're looking to make a certain kind of statement with your Nova Lake-S build, this upcoming GIGABYTE motherboard just might be for you. The company's Japanese AORUS account on X has posted a short teaser of the Z990 AERO Wood motherboard. It's e...",
+      "date": "2026-12-21",
+      "summary": "AI models differ in what they do well, so committing to one monthly plan means giving up what the others are good at. An alternative is AskAnyModel AI Pro, a browser workspace with more than 50 AI models, including GPT, Claude, Gemini, and Grok. You ...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355958/gigabyte-teases-z990-aero-wood-for-intel-nova-lake-s"
+      "url": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99"
+    },
+    {
+      "id": "https://www.techpowerup.com/356006/palit-expands-its-mini-pc-lineup-with-amd-ryzen",
+      "title": "(PR) PALIT Expands Its Mini PC Lineup with AMD Ryzen",
+      "original_title": "(PR) PALIT Expands Its Mini PC Lineup with AMD Ryzen",
+      "image": "https://tpucdn.com/img/mPjhdQo0fTksoMFS_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-21",
+      "summary": "PALIT unveils three new AMD-powered mini PCs designed to address a wide range of computing needs, from demanding local AI workloads to everyday productivity. Powered by the AMD Ryzen AI Max+ 395 processor, the PALIT XTR Station 395 ELITE and XTR Stat...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356006/palit-expands-its-mini-pc-lineup-with-amd-ryzen"
+    },
+    {
+      "id": "https://www.techpowerup.com/356005/samsung-displays-qd-oled-earns-quantumchroma-verification",
+      "title": "(PR) Samsung Display's QD-OLED Earns QuantumChroma Verification",
+      "original_title": "(PR) Samsung Display's QD-OLED Earns QuantumChroma Verification",
+      "image": "https://tpucdn.com/img/8LwHNwgJjVK1nQID_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-21",
+      "summary": "Samsung Display's proprietary self-emissive display technology, QD-OLED, has passed QuantumChroma verification conducted by UL Solutions, a global safety science company, demonstrating its distinctive color performance.\n\nQuantumChroma is a verificati...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356005/samsung-displays-qd-oled-earns-quantumchroma-verification"
+    },
+    {
+      "id": "https://www.techpowerup.com/356004/qnap-introduces-60-8-bay-4u-high-density-nas-with-dual-intel-xeon-scalable-processors",
+      "title": "(PR) QNAP Introduces 60+8-Bay 4U High-Density NAS with Dual Intel Xeon Scalable Processors",
+      "original_title": "(PR) QNAP Introduces 60+8-Bay 4U High-Density NAS with Dual Intel Xeon Scalable Processors",
+      "image": "https://tpucdn.com/img/5WQWkf2G4S4rWLCR_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-21",
+      "summary": "QNAP Systems, Inc., a leading innovator in storage, networking, and data protection solutions, today launched the 4U high-density NAS TDS-h6889AXU-RP. Featuring 60 x 3.5-inch SAS/SATA drive bays and 8 x 2.5-inch rear drive bays (6x U.2 NVMe PCIe Gen ...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356004/qnap-introduces-60-8-bay-4u-high-density-nas-with-dual-intel-xeon-scalable-processors"
     }
   ]
 }
