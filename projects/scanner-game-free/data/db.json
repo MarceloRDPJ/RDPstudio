@@ -1,64 +1,334 @@
 {
-  "last_updated": "2026-12-21T20:50:44",
-  "display_date": "21/12/2026 20:50",
+  "last_updated": "2026-12-22T18:48:07",
+  "display_date": "22/12/2026 18:48",
   "status": "Active",
   "epic_data": {
     "status": "Online",
-    "latency": "366ms",
+    "latency": "121ms",
     "current_games": [
       {
-        "title": "Demonic Mahjong",
-        "description": "Demonic Mahjong",
-        "image": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png",
-        "url": "https://store.epicgames.com/p/holidaysale-mysterygame6-2026",
-        "price": "0",
-        "start_date": "2026-12-21T16:00:00.000Z",
-        "end_date": "2026-12-22T16:00:00.000Z"
-      }
-    ],
-    "upcoming_games": [
-      {
-        "title": "Mystery Game 7 - Holiday Sale 2026",
-        "description": "Mystery Game 7 - Holiday Sale 2026",
-        "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+        "title": "Dungeon Clawler",
+        "description": "Dungeon Clawler",
+        "image": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png",
         "url": "https://store.epicgames.com/p/holidaysale-mysterygame7-2026",
         "price": "0",
         "start_date": "2026-12-22T16:00:00.000Z",
         "end_date": "2026-12-23T16:00:00.000Z"
       }
     ],
+    "upcoming_games": [
+      {
+        "title": "Mystery Game 8 - Holiday Sale 2026",
+        "description": "Mystery Game 8 - Holiday Sale 2026",
+        "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+        "url": "https://store.epicgames.com/p/holidaysale-mysterygame8-2026",
+        "price": "0",
+        "start_date": "2026-12-23T16:00:00.000Z",
+        "end_date": "2026-12-24T16:00:00.000Z"
+      }
+    ],
     "mystery_detected": true
   },
   "items": [
     {
-      "id": "https://store.epicgames.com/p/holidaysale-mysterygame6-2026",
-      "title": "GRÁTIS: Demonic Mahjong",
-      "original_title": "Demonic Mahjong",
-      "image": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png",
+      "id": "https://store.epicgames.com/p/holidaysale-mysterygame7-2026",
+      "title": "GRÁTIS: Dungeon Clawler",
+      "original_title": "Dungeon Clawler",
+      "image": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png",
       "source_count": 1,
       "reliability": "High",
       "category": "Free Games",
-      "date": "2026-12-21",
-      "summary": "Demonic Mahjong",
-      "sources": [
-        "Epic Games Store"
-      ],
-      "url": "https://store.epicgames.com/p/holidaysale-mysterygame6-2026"
-    },
-    {
-      "id": "https://store.epicgames.com/p/holidaysale-mysterygame7-2026",
-      "title": "EM BREVE: Mystery Game 7 - Holiday Sale 2026",
-      "original_title": "Mystery Game 7 - Holiday Sale 2026",
-      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Release Date",
-      "date": "2026-12-21",
-      "summary": "Disponível gratuitamente a partir de 22/12. Mystery Game 7 - Holiday Sale 2026",
+      "date": "2026-12-22",
+      "summary": "Dungeon Clawler",
       "sources": [
         "Epic Games Store"
       ],
       "url": "https://store.epicgames.com/p/holidaysale-mysterygame7-2026"
+    },
+    {
+      "id": "https://store.epicgames.com/p/holidaysale-mysterygame8-2026",
+      "title": "EM BREVE: Mystery Game 8 - Holiday Sale 2026",
+      "original_title": "Mystery Game 8 - Holiday Sale 2026",
+      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Release Date",
+      "date": "2026-12-22",
+      "summary": "Disponível gratuitamente a partir de 23/12. Mystery Game 8 - Holiday Sale 2026",
+      "sources": [
+        "Epic Games Store"
+      ],
+      "url": "https://store.epicgames.com/p/holidaysale-mysterygame8-2026"
+    },
+    {
+      "id": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill",
+      "title": "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill",
+      "original_title": "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill",
+      "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-22-143452.png?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-22",
+      "summary": " Good news Zelda fans! A proper trailer for The Legend of Zelda film has been shown during today's Nintendo Direct, alongside more cast reveals and a touching tribute for late actor Sam Neill, who stars in the film, by Nintendo legend Shigeru Miyamot...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill"
+    },
+    {
+      "id": "https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update",
+      "title": "\"We broke some bones to reset them\" - Marathon's Symbiosis update and move towards PvE resulted in \"highest in-game satisfaction ever\", Bungie says",
+      "original_title": "\"We broke some bones to reset them\" - Marathon's Symbiosis update and move towards PvE resulted in \"highest in-game satisfaction ever\", Bungie says",
+      "image": "https://assetsio.gnwcdn.com/marathon-shells-header.png?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-22",
+      "summary": " Marathon recently entered into a new era, and Bungie appears to have made the right call. The release of the game's massive Symbiosis update marked a new beginning for the struggling extraction shooter, turning it from an exclusively PvPvE experienc...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update"
+    },
+    {
+      "id": "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k",
+      "title": "BioShock creator Ken Levine briefly consulted on the new remake, but says, \"There's always the risk of 'is it going to work?'\"",
+      "original_title": "BioShock creator Ken Levine briefly consulted on the new remake, but says, \"There's always the risk of 'is it going to work?'\"",
+      "image": "https://assetsio.gnwcdn.com/bioshock-big-daddy.jpeg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-22",
+      "summary": " BioShock lead creator Ken Levine was apparently very briefly consulted about the BioShock Remake, he's revealed, despite no longer working on the franchise and making a spiritual successor to it, called Judas. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k"
+    },
+    {
+      "id": "https://www.eurogamer.net/world-of-warcraft-forever-review",
+      "title": "World of Warcraft: Forever review",
+      "original_title": "World of Warcraft: Forever review",
+      "image": "https://assetsio.gnwcdn.com/world-of-warcraft-skyborne-jpg.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-22",
+      "summary": " Not even two weeks after the launch of World of Warcraft: Forever, I hit level 60, clocking in just over eight days of play time all in all. Standing near the peak of Mount Hyjal, a sunset peaking over the western mountain, you realise it's really o...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/world-of-warcraft-forever-review"
+    },
+    {
+      "id": "https://www.eurogamer.net/playstation-germany-x-post-deleted-christmas-tree-disc-memories",
+      "title": "PlayStation dunked on after asking players which games they remember unwrapping at Christmas, apparently forgetting it's ending production of discs",
+      "original_title": "PlayStation dunked on after asking players which games they remember unwrapping at Christmas, apparently forgetting it's ending production of discs",
+      "image": "https://assetsio.gnwcdn.com/sony-ps5-discs.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-22",
+      "summary": " PlayStation Germany's X account has made a frustrating, but nonetheless amusing fumble. A seemingly harmless post asking players to share their Christmas memories with PlayStation has been deleted after people called it out for hypocrisy. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/playstation-germany-x-post-deleted-christmas-tree-disc-memories"
+    },
+    {
+      "id": "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training",
+      "title": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
+      "original_title": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
+      "image": "https://assetsio.gnwcdn.com/Fortnite-Chapter-7-Season-2-trailer.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Epic News",
+      "date": "2026-12-22",
+      "summary": " Epic Games might be all-in on supporting generative AI tools and language models, but it doesn't want them trained on games it publishes. The company has released new terms  of service agreements for games like Fortnite and Fall Guys, and others, pr...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training"
+    },
+    {
+      "id": "https://www.eurogamer.net/marathon-best-of-2026",
+      "title": "A stranger showing unexpected mercy in Marathon felt like a moment of brilliant rebellion in Bungie's otherwise brutal world",
+      "original_title": "A stranger showing unexpected mercy in Marathon felt like a moment of brilliant rebellion in Bungie's otherwise brutal world",
+      "image": "https://assetsio.gnwcdn.com/best-of-2026-header-marathon.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-22",
+      "summary": " As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, an unexpected alliance of sorts makes Connor reconsider Marathon's brutal wor...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/marathon-best-of-2026"
+    },
+    {
+      "id": "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies",
+      "title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
+      "original_title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
+      "image": "https://assetsio.gnwcdn.com/gta6-all-unique-weapons-locations-00.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-22",
+      "summary": " Grand Theft Auto 6 has been out for a little over a month, and seeing as it dominated playtime across PlayStation and Xbox, not to mention its record-breaking sales, we wanted to look at how many of those millions of players actually finished the ga...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies"
+    },
+    {
+      "id": "https://www.techpowerup.com/356043/minisforum-previews-amd-ryzen-500-mini-pcs-ahead-of-ces-launch",
+      "title": "Minisforum Previews AMD Ryzen 500 Mini-PCs Ahead of CES Launch",
+      "original_title": "Minisforum Previews AMD Ryzen 500 Mini-PCs Ahead of CES Launch",
+      "image": "https://tpucdn.com/img/SgL3FSnc8X6sdaFP_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-22",
+      "summary": "Minisforum recently updated its site to include references to its soon-to-launch products coming to CES 2027, and in the process revealed that the mini PC maker will be releasing three new PCs built on AMD's new Ryzen 500 Medusa-series processor. It'...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356043/minisforum-previews-amd-ryzen-500-mini-pcs-ahead-of-ces-launch"
+    },
+    {
+      "id": "https://www.techpowerup.com/356044/u-s-congress-passes-match-act-putting-asmls-sales-and-servicing-in-china-at-risk",
+      "title": "U.S. Congress Passes MATCH Act, Putting ASML's Sales and Servicing in China at Risk",
+      "original_title": "U.S. Congress Passes MATCH Act, Putting ASML's Sales and Servicing in China at Risk",
+      "image": "https://tpucdn.com/img/YvthgWbFg4ZamrWp_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-22",
+      "summary": "The United States Congress has unanimously voted to pass a new act that is just a presidential signature away from becoming law, putting ASML's position at risk. Called the MATCH Act, short for Multilateral Alignment of Technology Controls on Hardwar...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356044/u-s-congress-passes-match-act-putting-asmls-sales-and-servicing-in-china-at-risk"
+    },
+    {
+      "id": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97",
+      "title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
+      "original_title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
+      "image": "https://tpucdn.com/img/KMGT3dU7395tPhAW_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-22",
+      "summary": "A gaming PC isn't ready to play until it has an operating system, and that license comes after the budget has already gone to the GPU, CPU, and case. To get the build running for less, consider a Microsoft Windows 11 Pro lifetime license. One payment...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97"
+    },
+    {
+      "id": "https://www.techpowerup.com/356042/jsaux-gaming-to-showcase-voidjoy-modular-controller-and-steam-machine-chargeplate-at-ces-2027",
+      "title": "(PR) JSAUX GAMING to Showcase VOIDJOY Modular Controller and Steam Machine Chargeplate at CES 2027",
+      "original_title": "(PR) JSAUX GAMING to Showcase VOIDJOY Modular Controller and Steam Machine Chargeplate at CES 2027",
+      "image": "https://tpucdn.com/img/XqOXp8Ym4vskUCIA_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-22",
+      "summary": "JSAUX GAMING today announced its CES 2027 exhibition, where it will present gaming hardware and accessories across its portfolio, including products from the VOIDJOY controller line and its Steam Machine accessory range. Among the products on display...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356042/jsaux-gaming-to-showcase-voidjoy-modular-controller-and-steam-machine-chargeplate-at-ces-2027"
+    },
+    {
+      "id": "https://www.techpowerup.com/356038/samsung-unveils-new-soundbar-lineup-ahead-of-ces-2027-led-by-flagship-hw-q1000j",
+      "title": "(PR) Samsung Unveils New Soundbar Lineup Ahead of CES 2027, Led by Flagship HW-Q1000J",
+      "original_title": "(PR) Samsung Unveils New Soundbar Lineup Ahead of CES 2027, Led by Flagship HW-Q1000J",
+      "image": "https://tpucdn.com/img/Y65UrZj5e9mfAuHn_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-22",
+      "summary": "Samsung Electronics today unveiled its 2027 soundbar lineup, announcing new models ahead of CES 2027. The lineup is led by the HW-Q1000J, which introduces dedicated bottom audio channels that complement surround and overhead sound to create a three-l...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356038/samsung-unveils-new-soundbar-lineup-ahead-of-ces-2027-led-by-flagship-hw-q1000j"
+    },
+    {
+      "id": "https://www.techpowerup.com/356037/amd-epyc-9006-sp8-server-cpus-now-in-production-platforms-shipping-1h-2027",
+      "title": "(PR) AMD EPYC 9006 SP8 Server CPUs Now in Production, Platforms Shipping 1H 2027",
+      "original_title": "(PR) AMD EPYC 9006 SP8 Server CPUs Now in Production, Platforms Shipping 1H 2027",
+      "image": "https://tpucdn.com/img/nwqJhrBslx6R1idG_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-22",
+      "summary": "AMD EPYC 9006 SP8 Server CPUs are now in production. The lead 128-core SKU has reached production readiness, with partner platforms on track to begin shipping in the first half of 2027. These processors help customers get more performance per server ...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356037/amd-epyc-9006-sp8-server-cpus-now-in-production-platforms-shipping-1h-2027"
+    },
+    {
+      "id": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99",
+      "title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
+      "original_title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
+      "image": "https://tpucdn.com/img/dIcWH1cyn0ua8Rf6_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-22",
+      "summary": "AI models differ in what they do well, so committing to one monthly plan means giving up what the others are good at. An alternative is AskAnyModel AI Pro, a browser workspace with more than 50 AI models, including GPT, Claude, Gemini, and Grok. You ...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99"
+    },
+    {
+      "id": "https://www.techpowerup.com/356036/rog-announces-next-gen-oled-gaming-monitors-for-ces-2027",
+      "title": "(PR) ROG Announces Next-Gen OLED Gaming Monitors for CES 2027",
+      "original_title": "(PR) ROG Announces Next-Gen OLED Gaming Monitors for CES 2027",
+      "image": "https://tpucdn.com/img/1Ljc5zumlbZXpPGH_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-22",
+      "summary": "ASUS Republic of Gamers (ROG), the No. 1 OLED monitor brand with a 21.7% global OLED monitor market share in Q3 2026, today announced its newest OLED gaming monitors for CES 2027. Building on this leadership in OLED gaming displays, the new lineup of...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356036/rog-announces-next-gen-oled-gaming-monitors-for-ces-2027"
+    },
+    {
+      "id": "https://www.techpowerup.com/356035/chinese-hyperscalers-order-two-million-intel-crescent-island-gpus-worth-usd-20-billion",
+      "title": "Chinese Hyperscalers Order Two Million Intel \"Crescent Island\" GPUs Worth $20 Billion",
+      "original_title": "Chinese Hyperscalers Order Two Million Intel \"Crescent Island\" GPUs Worth $20 Billion",
+      "image": "https://tpucdn.com/img/9rMBVcwNsDGVEmho_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-22",
+      "summary": "Intel's latest \"Crescent Island\" GPUs are reportedly in high demand among Chinese hyperscalers, with ByteDance, Alibaba, and Tencent among the customers ordering $20 billion worth of these GPUs. According to Reuters, Intel's sales team has been condu...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356035/chinese-hyperscalers-order-two-million-intel-crescent-island-gpus-worth-usd-20-billion"
+    },
+    {
+      "id": "https://www.techpowerup.com/356033/prciz-gma-i-launches-as-newcomer-brands-first-gaming-mouse-43-g-paw-3955-and-8-khz-polling-for-usd-105",
+      "title": "Prciz GMA-I Launches as Newcomer Brand's First Gaming Mouse: 43 g, PAW 3955, and 8 kHz Polling for $105",
+      "original_title": "Prciz GMA-I Launches as Newcomer Brand's First Gaming Mouse: 43 g, PAW 3955, and 8 kHz Polling for $105",
+      "image": "https://tpucdn.com/img/aHFpYquGr0nRDL6C_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-22",
+      "summary": "Prciz has just launched as a new peripherals brand, simultaneously announcing its first gaming mouse, the GMA-I, which is a compact, lightweight gaming mouse designed for versatility and low-latency gaming. The GMA-I has all the trappings of a flagsh...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356033/prciz-gma-i-launches-as-newcomer-brands-first-gaming-mouse-43-g-paw-3955-and-8-khz-polling-for-usd-105"
     },
     {
       "id": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
@@ -89,276 +359,6 @@
         "Eurogamer"
       ],
       "url": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down"
-    },
-    {
-      "id": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
-      "title": "Mass Effect Universe gameplay continues to trickle out, two months after developer BioWare's demise",
-      "original_title": "Mass Effect Universe gameplay continues to trickle out, two months after developer BioWare's demise",
-      "image": "https://assetsio.gnwcdn.com/Untitled-2_81p0NEm.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-21",
-      "summary": " Mass Effect Universe may have been cancelled alongside the sudden shutdown of developer BioWare, but we're still being treated to brief, unfinished looks at what could've been. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak"
-    },
-    {
-      "id": "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk",
-      "title": "Capcom wants more Onimusha, and if it does do a sequel to Way of the Sword, hopes it won't take another six years to make",
-      "original_title": "Capcom wants more Onimusha, and if it does do a sequel to Way of the Sword, hopes it won't take another six years to make",
-      "image": "https://assetsio.gnwcdn.com/onimusha-preview-1.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-21",
-      "summary": " There were 20 years between the release of Onimusha: Way of the Sword and its most recent mainline predecessor, Onimusha: Dawn of Dreams. It's a gap so large the series was  considered dormant, until Capcom surprised everyone with Way of the Sword's...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk"
-    },
-    {
-      "id": "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien",
-      "title": "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died",
-      "original_title": "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died",
-      "image": "https://assetsio.gnwcdn.com/bishop-in-aliens.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-21",
-      "summary": " Lance Henriksen, the actor famed for playing Bishop in the Aliens film and Frank Black in Millennium, and who appeared in numerous video games, has died. He was 86 years old. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien"
-    },
-    {
-      "id": "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies",
-      "title": "New 007 First Light game won't be linked to the new Robert Pattinson Bond films, IOI says",
-      "original_title": "New 007 First Light game won't be linked to the new Robert Pattinson Bond films, IOI says",
-      "image": "https://assetsio.gnwcdn.com/007-first-light-bond-mountains.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-21",
-      "summary": " IO Interactive boss Hakan Abrak has emphasised that the James Bond films and games remain \"completely different things\", as Hollywood actor Robert Pattinson becomes the next cinematic Bond and slides the famous vodka Martini-drenched tuxedo on. Read...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies"
-    },
-    {
-      "id": "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox",
-      "title": "Two of PlayStation's most pre-ordered 2027 games come from Xbox",
-      "original_title": "Two of PlayStation's most pre-ordered 2027 games come from Xbox",
-      "image": "https://assetsio.gnwcdn.com/forza-horizon-6-steam-headline-4.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-21",
-      "summary": " Xbox is bringing two of its biggest releases to PlayStation 5 in 2027, and many owners of Sony's console are clearly eager to buy them. Xbox's Fable, and Forza Horizon 6, both ranked highly on a list of the most pre-ordered games for 2027 on PS5. Re...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox"
-    },
-    {
-      "id": "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game",
-      "title": "\"The Legend Will Never Die\" - Soul Calibur 30th anniversary message sends fans in a spin as hopes erupt for a series revival",
-      "original_title": "\"The Legend Will Never Die\" - Soul Calibur 30th anniversary message sends fans in a spin as hopes erupt for a series revival",
-      "image": "https://assetsio.gnwcdn.com/soul-calibur-6-mitsurigi.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-21",
-      "summary": " A celebratory social media post from the official Soul Calibur has reignited the beloved fighting game series' fanbase, leading to renewed calls for a new entry in the series. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game"
-    },
-    {
-      "id": "https://www.eurogamer.net/big-walk-best-of-2026",
-      "title": "Teamwork and joyful determination conquered a seemingly impossible challenge in Big Walk, and it's the most fun I've had all year",
-      "original_title": "Teamwork and joyful determination conquered a seemingly impossible challenge in Big Walk, and it's the most fun I've had all year",
-      "image": "https://assetsio.gnwcdn.com/best-of-2026-header-big-walk.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-21",
-      "summary": " As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Bertie recollects the joys of a Big Walk and a tough climb shared with friend...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/big-walk-best-of-2026"
-    },
-    {
-      "id": "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling",
-      "title": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
-      "original_title": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
-      "image": "https://assetsio.gnwcdn.com/ps5-pro_TxPAqxO.png?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-21",
-      "summary": " Sony has won in the lawsuit brought against it by consumers requesting it pass on tariff refunds it received from the US government. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling"
-    },
-    {
-      "id": "https://www.techpowerup.com/356012/intel-secures-usd-2-2-billion-order-for-crescent-island-gpus",
-      "title": "Intel Secures $2.2 Billion Order for \"Crescent Island\" GPUs",
-      "original_title": "Intel Secures $2.2 Billion Order for \"Crescent Island\" GPUs",
-      "image": "https://tpucdn.com/img/KRvHGoU1R0DVlKWb_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-21",
-      "summary": "Intel's GPU rollout strategy might finally be showing some upside, as CEO Lip-Bu Tan disclosed that the company has a single customer committing to nearly $2.2 billion worth of \"Crescent Island\" GPUs. While these types of commitments are old news for...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356012/intel-secures-usd-2-2-billion-order-for-crescent-island-gpus"
-    },
-    {
-      "id": "https://www.techpowerup.com/356011/longsys-launches-its-first-lpdimm-bringing-low-power-high-bandwidth-memory-to-edge-ai-devices",
-      "title": "(PR) Longsys Launches Its First LPDIMM, Bringing Low-Power, High-Bandwidth Memory to Edge AI Devices",
-      "original_title": "(PR) Longsys Launches Its First LPDIMM, Bringing Low-Power, High-Bandwidth Memory to Edge AI Devices",
-      "image": "https://tpucdn.com/img/Gdd2ADFU3v4rnXf1_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-21",
-      "summary": "Longsys today launched its first LPDIMM, a pluggable LPDDR5/5X memory module in a SODIMM-compatible form factor. Designed for next-generation laptops, high-performance Mini PCs and Edge AI inference devices, it combines LPDDR's low power consumption ...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356011/longsys-launches-its-first-lpdimm-bringing-low-power-high-bandwidth-memory-to-edge-ai-devices"
-    },
-    {
-      "id": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97",
-      "title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
-      "original_title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
-      "image": "https://tpucdn.com/img/KMGT3dU7395tPhAW_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-21",
-      "summary": "A gaming PC isn't ready to play until it has an operating system, and that license comes after the budget has already gone to the GPU, CPU, and case. To get the build running for less, consider a Microsoft Windows 11 Pro lifetime license. One payment...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97"
-    },
-    {
-      "id": "https://www.techpowerup.com/356010/amds-open-source-hdmi-2-1-support-lands-in-linux-7-4",
-      "title": "AMD's Open-Source HDMI 2.1 Support Lands in Linux 7.4",
-      "original_title": "AMD's Open-Source HDMI 2.1 Support Lands in Linux 7.4",
-      "image": "https://tpucdn.com/img/f5gMt9DyicsIWC4v_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-21",
-      "summary": "After several years of waiting, Linux kernel version 7.4 is bringing AMD's open-source HDMI 2.1 support to AMDGPU drivers. Besides the standard video output previously supported by HDMI 2.0 in the GPU driver, HDMI 2.1 introduced the Fixed Rate Link (...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356010/amds-open-source-hdmi-2-1-support-lands-in-linux-7-4"
-    },
-    {
-      "id": "https://www.techpowerup.com/356009/esgaming-introduces-torrent-pro-series-aio-liquid-coolers-with-vortex-lighting",
-      "title": "(PR) ESGAMING Introduces TORRENT PRO Series AIO Liquid Coolers with Vortex Lighting",
-      "original_title": "(PR) ESGAMING Introduces TORRENT PRO Series AIO Liquid Coolers with Vortex Lighting",
-      "image": "https://tpucdn.com/img/BT9pvKzqmqmFD0yr_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-21",
-      "summary": "ESGAMING, a PC gaming hardware brand, introduces the TORRENT PRO Series, a lineup of 360 mm and 240 mm all-in-one (AIO) liquid coolers featuring a distinctive vortex-inspired pump head with dynamic lighting effects.\n\nThe series combines visual design...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356009/esgaming-introduces-torrent-pro-series-aio-liquid-coolers-with-vortex-lighting"
-    },
-    {
-      "id": "https://www.techpowerup.com/356007/iqunix-unveils-ev63-pink-samurai-gaming-keyboard",
-      "title": "(PR) IQUNIX Unveils EV63 Pink Samurai Gaming Keyboard",
-      "original_title": "(PR) IQUNIX Unveils EV63 Pink Samurai Gaming Keyboard",
-      "image": "https://tpucdn.com/img/1nWn4EIXB2ZJIbN4_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-21",
-      "summary": "IQUNIX officially introduces the EV63 Pink Samurai, a new pink edition of its EV63 Hall Effect gaming keyboard, designed for gamers who want to stand out without compromising competitive performance.\n\nGoing beyond a simple color refresh, the EV63 Pin...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356007/iqunix-unveils-ev63-pink-samurai-gaming-keyboard"
-    },
-    {
-      "id": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99",
-      "title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
-      "original_title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
-      "image": "https://tpucdn.com/img/dIcWH1cyn0ua8Rf6_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-21",
-      "summary": "AI models differ in what they do well, so committing to one monthly plan means giving up what the others are good at. An alternative is AskAnyModel AI Pro, a browser workspace with more than 50 AI models, including GPT, Claude, Gemini, and Grok. You ...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99"
-    },
-    {
-      "id": "https://www.techpowerup.com/356006/palit-expands-its-mini-pc-lineup-with-amd-ryzen",
-      "title": "(PR) PALIT Expands Its Mini PC Lineup with AMD Ryzen",
-      "original_title": "(PR) PALIT Expands Its Mini PC Lineup with AMD Ryzen",
-      "image": "https://tpucdn.com/img/mPjhdQo0fTksoMFS_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-21",
-      "summary": "PALIT unveils three new AMD-powered mini PCs designed to address a wide range of computing needs, from demanding local AI workloads to everyday productivity. Powered by the AMD Ryzen AI Max+ 395 processor, the PALIT XTR Station 395 ELITE and XTR Stat...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356006/palit-expands-its-mini-pc-lineup-with-amd-ryzen"
-    },
-    {
-      "id": "https://www.techpowerup.com/356005/samsung-displays-qd-oled-earns-quantumchroma-verification",
-      "title": "(PR) Samsung Display's QD-OLED Earns QuantumChroma Verification",
-      "original_title": "(PR) Samsung Display's QD-OLED Earns QuantumChroma Verification",
-      "image": "https://tpucdn.com/img/8LwHNwgJjVK1nQID_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-21",
-      "summary": "Samsung Display's proprietary self-emissive display technology, QD-OLED, has passed QuantumChroma verification conducted by UL Solutions, a global safety science company, demonstrating its distinctive color performance.\n\nQuantumChroma is a verificati...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356005/samsung-displays-qd-oled-earns-quantumchroma-verification"
-    },
-    {
-      "id": "https://www.techpowerup.com/356004/qnap-introduces-60-8-bay-4u-high-density-nas-with-dual-intel-xeon-scalable-processors",
-      "title": "(PR) QNAP Introduces 60+8-Bay 4U High-Density NAS with Dual Intel Xeon Scalable Processors",
-      "original_title": "(PR) QNAP Introduces 60+8-Bay 4U High-Density NAS with Dual Intel Xeon Scalable Processors",
-      "image": "https://tpucdn.com/img/5WQWkf2G4S4rWLCR_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-21",
-      "summary": "QNAP Systems, Inc., a leading innovator in storage, networking, and data protection solutions, today launched the 4U high-density NAS TDS-h6889AXU-RP. Featuring 60 x 3.5-inch SAS/SATA drive bays and 8 x 2.5-inch rear drive bays (6x U.2 NVMe PCIe Gen ...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356004/qnap-introduces-60-8-bay-4u-high-density-nas-with-dual-intel-xeon-scalable-processors"
     }
   ]
 }
