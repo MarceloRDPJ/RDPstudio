@@ -1,64 +1,319 @@
 {
-  "last_updated": "2026-12-23T18:42:34",
-  "display_date": "23/12/2026 18:42",
+  "last_updated": "2026-12-24T18:21:10",
+  "display_date": "24/12/2026 18:21",
   "status": "Active",
   "epic_data": {
     "status": "Online",
-    "latency": "185ms",
+    "latency": "116ms",
     "current_games": [
       {
-        "title": "Fortune Seller",
-        "description": "Fortune Seller",
-        "image": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
-        "url": "https://store.epicgames.com/p/holidaysale-mysterygame8-2026",
-        "price": "0",
-        "start_date": "2026-12-23T16:00:00.000Z",
-        "end_date": "2026-12-24T16:00:00.000Z"
-      }
-    ],
-    "upcoming_games": [
-      {
-        "title": "Mystery Game 9 - Holiday Sale 2026",
-        "description": "Mystery Game 9 - Holiday Sale 2026",
-        "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+        "title": "Sea of Stars: Sunset Edition",
+        "description": "Sea of Stars: Sunset Edition",
+        "image": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
         "url": "https://store.epicgames.com/p/holidaysale-mysterygame9-2026",
         "price": "0",
         "start_date": "2026-12-24T16:00:00.000Z",
         "end_date": "2026-12-25T16:00:00.000Z"
       }
     ],
+    "upcoming_games": [
+      {
+        "title": "Mystery Game 10 - Holiday Sale 2026",
+        "description": "Mystery Game 10 - Holiday Sale 2026",
+        "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+        "url": "https://store.epicgames.com/p/holidaysale-mysterygame10-2026",
+        "price": "0",
+        "start_date": "2026-12-25T16:00:00.000Z",
+        "end_date": "2026-12-26T16:00:00.000Z"
+      }
+    ],
     "mystery_detected": true
   },
   "items": [
     {
-      "id": "https://store.epicgames.com/p/holidaysale-mysterygame8-2026",
-      "title": "GRÁTIS: Fortune Seller",
-      "original_title": "Fortune Seller",
-      "image": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
+      "id": "https://store.epicgames.com/p/holidaysale-mysterygame9-2026",
+      "title": "GRÁTIS: Sea of Stars: Sunset Edition",
+      "original_title": "Sea of Stars: Sunset Edition",
+      "image": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Free Games",
-      "date": "2026-12-23",
-      "summary": "Fortune Seller",
-      "sources": [
-        "Epic Games Store"
-      ],
-      "url": "https://store.epicgames.com/p/holidaysale-mysterygame8-2026"
-    },
-    {
-      "id": "https://store.epicgames.com/p/holidaysale-mysterygame9-2026",
-      "title": "EM BREVE: Mystery Game 9 - Holiday Sale 2026",
-      "original_title": "Mystery Game 9 - Holiday Sale 2026",
-      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Release Date",
-      "date": "2026-12-23",
-      "summary": "Disponível gratuitamente a partir de 24/12. Mystery Game 9 - Holiday Sale 2026",
+      "date": "2026-12-24",
+      "summary": "Sea of Stars: Sunset Edition",
       "sources": [
         "Epic Games Store"
       ],
       "url": "https://store.epicgames.com/p/holidaysale-mysterygame9-2026"
+    },
+    {
+      "id": "https://store.epicgames.com/p/holidaysale-mysterygame10-2026",
+      "title": "EM BREVE: Mystery Game 10 - Holiday Sale 2026",
+      "original_title": "Mystery Game 10 - Holiday Sale 2026",
+      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Release Date",
+      "date": "2026-12-24",
+      "summary": "Disponível gratuitamente a partir de 25/12. Mystery Game 10 - Holiday Sale 2026",
+      "sources": [
+        "Epic Games Store"
+      ],
+      "url": "https://store.epicgames.com/p/holidaysale-mysterygame10-2026"
+    },
+    {
+      "id": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
+      "title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
+      "original_title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
+      "image": "https://assetsio.gnwcdn.com/capcom-q1.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-24",
+      "summary": " Quality Assurance workers are often the unsung heroes of game development, but Capcom depends on them - and praises them - for helping release so many polished and well-received games. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success"
+    },
+    {
+      "id": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+      "title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
+      "original_title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
+      "image": "https://assetsio.gnwcdn.com/brotato1.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-24",
+      "summary": " As 2026 comes to a close, AI-powered malware attacks have taken  two more victims: the Steam Workshop page for indie top-down shooter Brotato, and beloved ROM website Vimm's Lair. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods"
+    },
+    {
+      "id": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+      "title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
+      "original_title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
+      "image": "https://assetsio.gnwcdn.com/crimson-desert-screen-crop-1.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-24",
+      "summary": " Pearl Abyss's CEO Heo Jin-young has announced its next project will be another MMO set in the Desert franchise. This comes after the smash success of single-player open-world RPG Crimson Desert, and after the long-running success of Black Desert Onl...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo"
+    },
+    {
+      "id": "https://www.eurogamer.net/fire-emblem-fortunes-weave-best-of-2026",
+      "title": "With a single line of dialogue, Fire Emblem Fortune's Weave has changed the way I play games for good",
+      "original_title": "With a single line of dialogue, Fire Emblem Fortune's Weave has changed the way I play games for good",
+      "image": "https://assetsio.gnwcdn.com/best-of-2026-header-fire-emblem.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-24",
+      "summary": " As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Fire Emblem: Fortune's Weave gets emotional, catching Dom by surprise. Read m...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-best-of-2026"
+    },
+    {
+      "id": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
+      "title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
+      "original_title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
+      "image": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Epic News",
+      "date": "2026-12-24",
+      "summary": " Some Fortnite players have started receiving refunds as a result of a legal settlement between Epic Games and  the US Federal Trade Commission (FTC) over a dispute about Fortnite's \"dark patterns\". Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns"
+    },
+    {
+      "id": "https://www.techpowerup.com/356102/windows-11-could-get-native-nvme-support-in-early-2027",
+      "title": "Windows 11 Could Get Native NVMe Support in Early 2027",
+      "original_title": "Windows 11 Could Get Native NVMe Support in Early 2027",
+      "image": "https://tpucdn.com/img/3321x53LH5CciY0V_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-24",
+      "summary": "About a year ago, in December 2025, Microsoft began an opt-in rollout of its native NVMe SSD support in Windows Server 2025. Many assumed the feature would soon be available in traditional Windows 11 builds, but it never arrived. Microsoft first had ...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356102/windows-11-could-get-native-nvme-support-in-early-2027"
+    },
+    {
+      "id": "https://www.techpowerup.com/356106/europes-largest-supercomputer-goes-down-again-bringing-2026-downtime-to-roughly-six-weeks",
+      "title": "Europe's Largest Supercomputer Goes Down Again, Bringing 2026 Downtime to Roughly Six Weeks",
+      "original_title": "Europe's Largest Supercomputer Goes Down Again, Bringing 2026 Downtime to Roughly Six Weeks",
+      "image": "https://tpucdn.com/img/oQiwqneMIiJBKU8n_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-24",
+      "summary": "The largest and most powerful supercomputer in the European Union, rated for exascale performance, JUPITER, is now down again, bringing its cumulative downtime to around six weeks in 2026. The Jülich Supercomputing Centre's (JSC) status page now show...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356106/europes-largest-supercomputer-goes-down-again-bringing-2026-downtime-to-roughly-six-weeks"
+    },
+    {
+      "id": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97",
+      "title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
+      "original_title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
+      "image": "https://tpucdn.com/img/KMGT3dU7395tPhAW_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-24",
+      "summary": "A gaming PC isn't ready to play until it has an operating system, and that license comes after the budget has already gone to the GPU, CPU, and case. To get the build running for less, consider a Microsoft Windows 11 Pro lifetime license. One payment...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97"
+    },
+    {
+      "id": "https://www.techpowerup.com/356105/china-imports-record-usd-31-5-billion-worth-of-chipmaking-tools",
+      "title": "China Imports Record $31.5 Billion Worth of Chipmaking Tools",
+      "original_title": "China Imports Record $31.5 Billion Worth of Chipmaking Tools",
+      "image": "https://tpucdn.com/img/GP7ft2WVQz6viAhy_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-24",
+      "summary": "Chinese semiconductor makers have propped up imports of chip-making tools to a new record, hitting a total of $31.5 billion in the first 11 months of this year. That means all of this data excludes December shipments, but it still marks a record. Acc...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356105/china-imports-record-usd-31-5-billion-worth-of-chipmaking-tools"
+    },
+    {
+      "id": "https://www.techpowerup.com/356103/amds-bulldozer-era-cpus-get-gcc-optimizations-delivering-up-to-6-5x-gains",
+      "title": "AMD's \"Bulldozer\"-Era CPUs Get GCC Optimizations Delivering up to 6.5x Gains",
+      "original_title": "AMD's \"Bulldozer\"-Era CPUs Get GCC Optimizations Delivering up to 6.5x Gains",
+      "image": "https://tpucdn.com/img/ctrT6nT5gPRJmBma_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-24",
+      "summary": "AMD's CPU lineup, which is more than a decade old and based on the original \"Bulldozer\" microarchitecture and its subsequent updates, has received an intriguing performance patch that can deliver up to a 6.5x boost in specific tasks, according to the...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356103/amds-bulldozer-era-cpus-get-gcc-optimizations-delivering-up-to-6-5x-gains"
+    },
+    {
+      "id": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99",
+      "title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
+      "original_title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
+      "image": "https://tpucdn.com/img/dIcWH1cyn0ua8Rf6_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-24",
+      "summary": "AI models differ in what they do well, so committing to one monthly plan means giving up what the others are good at. An alternative is AskAnyModel AI Pro, a browser workspace with more than 50 AI models, including GPT, Claude, Gemini, and Grok. You ...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99"
+    },
+    {
+      "id": "https://www.techpowerup.com/356098/mortal-shell-2-crosses-1-million-sales-in-4-months",
+      "title": "Mortal Shell 2 Crosses 1 Million Sales in 4 Months",
+      "original_title": "Mortal Shell 2 Crosses 1 Million Sales in 4 Months",
+      "image": "https://tpucdn.com/img/Y1BrSENQgQnPITsi_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-24",
+      "summary": "Even before Mortal Shell 2 launched, when the game was still in advanced access, it was already clear that it would be at least reasonably successful, commercially, and the Soulslike game appears to have delivered on that promise. The game's publishe...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356098/mortal-shell-2-crosses-1-million-sales-in-4-months"
+    },
+    {
+      "id": "https://www.techpowerup.com/356097/rapoo-reveals-vt2-rt-v2-gaming-mouse-with-hall-effect-switches-and-haptic-feedback",
+      "title": "Rapoo Reveals VT2 RT V2 Gaming Mouse With Hall Effect Switches and Haptic Feedback",
+      "original_title": "Rapoo Reveals VT2 RT V2 Gaming Mouse With Hall Effect Switches and Haptic Feedback",
+      "image": "https://tpucdn.com/img/h9vtwvS7vRxEJWi6_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-24",
+      "summary": "Rapoo recently announced its VTCS (Variable Trigger Control System) Hall effect trigger system, which combines Hall effect switch sensing with haptic motors and what appears to be an internal speaker for a customizable actuation distance and auditory...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356097/rapoo-reveals-vt2-rt-v2-gaming-mouse-with-hall-effect-switches-and-haptic-feedback"
+    },
+    {
+      "id": "https://www.techpowerup.com/356082/hollow-knight-silksong-gets-another-free-dlc-steelslayer-launches-in-2027",
+      "title": "Hollow Knight Silksong Gets Another Free DLC: Steelslayer Launches in 2027",
+      "original_title": "Hollow Knight Silksong Gets Another Free DLC: Steelslayer Launches in 2027",
+      "image": "https://tpucdn.com/img/EatSAyEDLm74Qq9s_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-24",
+      "summary": "Hollow Knight: Silksong released in 2025 and saw meteoric sales, with Team Cherry announcing the Sea of Sorrow DLC shortly afterward and releasing said DLC for free in December. Following that announcement, the indie developer has announced yet anoth...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356082/hollow-knight-silksong-gets-another-free-dlc-steelslayer-launches-in-2027"
+    },
+    {
+      "id": "https://www.techpowerup.com/356096/microsoft-says-the-new-windows-11-photos-gallery-was-mostly-coded-by-ai",
+      "title": "Microsoft Says the New Windows 11 Photos Gallery Was Mostly Coded by AI",
+      "original_title": "Microsoft Says the New Windows 11 Photos Gallery Was Mostly Coded by AI",
+      "image": "https://tpucdn.com/img/8WLS7ZQZgrkTRFdj_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-24",
+      "summary": "If you've opened Photos on Windows 11 since mid-November, the Gallery you've been scrolling through was mostly put together by AI. In a blog post, Microsoft says its front end was \"written primarily by AI agents,\" while the data platform underneath w...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356096/microsoft-says-the-new-windows-11-photos-gallery-was-mostly-coded-by-ai"
+    },
+    {
+      "id": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
+      "title": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
+      "original_title": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
+      "image": "https://assetsio.gnwcdn.com/chadley-ff7.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-23",
+      "summary": " To make amends for anyone who had to suffer through two long games worth of Chadley - the Final Fantasy 7 Remake trilogy's android intern, who absolutely sucks - Final Fantasy 7 Revelation is finally letting folks choose how often they're interrupte...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance"
+    },
+    {
+      "id": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
+      "title": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more",
+      "original_title": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more",
+      "image": "https://assetsio.gnwcdn.com/Hollow-Knight-Silksong-Steelslayer.png?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-23",
+      "summary": " Team Cherry has announced a second expansion coming to Hollow Knight: Silksong next year, just weeks after dropping the awesome and unsurprisingly beefy Sea of Sorrow DLC. It's called Steelslayer, and it'll also be totally free for all players. Read...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer"
     },
     {
       "id": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
@@ -104,261 +359,6 @@
         "Eurogamer"
       ],
       "url": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators"
-    },
-    {
-      "id": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
-      "title": "Mortal Shell 2, one of the most brutal Soulslikes, reaches an \"incredibly rewarding\" sales milestone",
-      "original_title": "Mortal Shell 2, one of the most brutal Soulslikes, reaches an \"incredibly rewarding\" sales milestone",
-      "image": "https://assetsio.gnwcdn.com/mortal-shell-2-headline_MfuFeXZ.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-23",
-      "summary": " Brutal action RPG Mortal Shell 2 has surpassed 1 million copies sold, publisher Playstack has announced. The game, released in August on PC, PS5 and Xbox Series X/S, achieved the sales milestone in four months. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027"
-    },
-    {
-      "id": "https://www.eurogamer.net/village-in-the-shade-best-of-2026",
-      "title": "A midnight knock at the door turned Village in the Shade's idyllic farming into an unexpectedly thrilling nighttime horror adventure",
-      "original_title": "A midnight knock at the door turned Village in the Shade's idyllic farming into an unexpectedly thrilling nighttime horror adventure",
-      "image": "https://assetsio.gnwcdn.com/best-of-2026-header-village-2.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-23",
-      "summary": " As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Lottie is rudely awakened in the dead of night but delighted by where it all ...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/village-in-the-shade-best-of-2026"
-    },
-    {
-      "id": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
-      "title": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
-      "original_title": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
-      "image": "https://assetsio.gnwcdn.com/platinum-games-reveals-futuristic-crime-fighting-action-game-astral-chain-1550100244695.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-23",
-      "summary": " Project G.G, the superhero game being developed by PlatinumGames, which was originally announced back in 2020 but has been missing in action ever since, has been placed into suspended development. While not cancelled outright, PlatinumGames has move...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development"
-    },
-    {
-      "id": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one",
-      "title": "Star Wars KOTOR Remake won't be a day one Game Pass game - Saber has \"no idea\" why the logo appeared on a leaked Xbox trailer",
-      "original_title": "Star Wars KOTOR Remake won't be a day one Game Pass game - Saber has \"no idea\" why the logo appeared on a leaked Xbox trailer",
-      "image": "https://assetsio.gnwcdn.com/kotor-remake-gameplay-screen-2.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Rumor",
-      "date": "2026-12-23",
-      "summary": " Prior to its official reveal at The Game Awards 2026, the Star Wars: Knights of the Old Republic Remake suffered a pretty major leak. The game's Microsoft Store page went up early, revealing the story details, the new real-time combat system, the fi...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one"
-    },
-    {
-      "id": "https://www.techpowerup.com/356075/microsoft-continues-drive-to-remove-third-party-software-from-windows-kernel",
-      "title": "Microsoft Continues Drive To Remove Third-Party Software From Windows Kernel",
-      "original_title": "Microsoft Continues Drive To Remove Third-Party Software From Windows Kernel",
-      "image": "https://tpucdn.com/img/3pGqTCtSyhybhld8_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-23",
-      "summary": "Since 2024, Microsoft has been talking about kicking security software out of the Windows kernel, citing stability and resiliency as motivations for finding an alternative. In a recent blog post, Microsoft reiterated the need for tools like the Windo...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356075/microsoft-continues-drive-to-remove-third-party-software-from-windows-kernel"
-    },
-    {
-      "id": "https://www.techpowerup.com/356077/panmnesia-collaborates-with-amd-to-advance-cxl-based-ai-data-centers",
-      "title": "(PR) Panmnesia Collaborates with AMD to Advance CXL-Based AI Data Centers",
-      "original_title": "(PR) Panmnesia Collaborates with AMD to Advance CXL-Based AI Data Centers",
-      "image": "https://tpucdn.com/img/GYPUEV6zCqIakoJF_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-23",
-      "summary": "Panmnesia (CEO Myoungsoo Jung), a developer of link solutions for AI infrastructure, today announced that it will collaborate with AMD on Compute Express Link (CXL)-based memory expansion for AI data centers. The two companies will continue to explor...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356077/panmnesia-collaborates-with-amd-to-advance-cxl-based-ai-data-centers"
-    },
-    {
-      "id": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97",
-      "title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
-      "original_title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
-      "image": "https://tpucdn.com/img/KMGT3dU7395tPhAW_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-23",
-      "summary": "A gaming PC isn't ready to play until it has an operating system, and that license comes after the budget has already gone to the GPU, CPU, and case. To get the build running for less, consider a Microsoft Windows 11 Pro lifetime license. One payment...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97"
-    },
-    {
-      "id": "https://www.techpowerup.com/356076/report-nand-oversupply-builds-and-dram-prices-ease-in-2027",
-      "title": "Report: NAND Oversupply Builds and DRAM Prices Ease in 2027",
-      "original_title": "Report: NAND Oversupply Builds and DRAM Prices Ease in 2027",
-      "image": "https://tpucdn.com/img/1W38x4UjqZc9JQVC_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-23",
-      "summary": "Memory makers have reportedly sold out their 2027 production capacity, but new regulations might be getting in the way of the largest hyperscaler deployments. According to research from TrendForce, memory makers could be walking into a less favorable...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356076/report-nand-oversupply-builds-and-dram-prices-ease-in-2027"
-    },
-    {
-      "id": "https://www.techpowerup.com/356074/dark-project-announces-the-eteron-wireless-gaming-headset",
-      "title": "(PR) Dark Project Announces the Eteron Wireless Gaming Headset",
-      "original_title": "(PR) Dark Project Announces the Eteron Wireless Gaming Headset",
-      "image": "https://tpucdn.com/img/FcmNmipRZ3vmXMQJ_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-23",
-      "summary": "Dark Project, a premium gaming hardware brand based in Europe and dedicated to improving gamer's digital lives, announced today the Eteron Wireless Gaming Headset, a premium quality headset offering continuous power at an unprecedented price.\n\nExpect...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356074/dark-project-announces-the-eteron-wireless-gaming-headset"
-    },
-    {
-      "id": "https://www.techpowerup.com/356072/heavys-launches-h-pro-next-generation-premium-wireless-headphones-featuring-patented-eight-speaker-technology-lossless-audio-and-ultra-low-latency",
-      "title": "(PR) HEAVYS Launches H PRO, Next-Generation Premium Wireless Headphones Featuring Patented Eight-Speaker Technology, Lossless Audio and Ultra-Low-Latency",
-      "original_title": "(PR) HEAVYS Launches H PRO, Next-Generation Premium Wireless Headphones Featuring Patented Eight-Speaker Technology, Lossless Audio and Ultra-Low-Latency",
-      "image": "https://tpucdn.com/img/WrF3cqyqj0cBJ8KZ_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-23",
-      "summary": "HEAVYS, the global audio technology company serving more than 200,000 customers worldwide, today announced the launch of H PRO, its next-generation premium wireless headphones engineered to deliver a more immersive, powerful and personalized audio ex...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356072/heavys-launches-h-pro-next-generation-premium-wireless-headphones-featuring-patented-eight-speaker-technology-lossless-audio-and-ultra-low-latency"
-    },
-    {
-      "id": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99",
-      "title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
-      "original_title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
-      "image": "https://tpucdn.com/img/dIcWH1cyn0ua8Rf6_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-23",
-      "summary": "AI models differ in what they do well, so committing to one monthly plan means giving up what the others are good at. An alternative is AskAnyModel AI Pro, a browser workspace with more than 50 AI models, including GPT, Claude, Gemini, and Grok. You ...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99"
-    },
-    {
-      "id": "https://www.techpowerup.com/356071/asustor-brings-out-the-big-guns-at-ces-2027-with-the-flagship-nases-in-the-west",
-      "title": "(PR) ASUSTOR Brings Out the Big Guns at CES 2027 with the Flagship NASes in the West",
-      "original_title": "(PR) ASUSTOR Brings Out the Big Guns at CES 2027 with the Flagship NASes in the West",
-      "image": "https://tpucdn.com/img/ATSmx34rGhgp5oQ3_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-23",
-      "summary": "ASUSTOR is pleased to announce its participation in CES 2027 in Las Vegas, where the company will showcase a range of NAS solutions for personal, professional, and enterprise use.\n\nFrom high-speed and creative collaboration to large-scale enterprise ...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356071/asustor-brings-out-the-big-guns-at-ces-2027-with-the-flagship-nases-in-the-west"
-    },
-    {
-      "id": "https://www.techpowerup.com/356070/intels-nova-lake-p-xe3p-graphics-gain-fp8-support-in-mesa-drivers",
-      "title": "Intel's \"Nova Lake-P\" Xe3P Graphics Gain FP8 Support in Mesa Drivers",
-      "original_title": "Intel's \"Nova Lake-P\" Xe3P Graphics Gain FP8 Support in Mesa Drivers",
-      "image": "https://tpucdn.com/img/5mVjEJrhGIsEPXO9_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-23",
-      "summary": "Intel's upcoming \"Nova Lake-P\" variant has quietly completed all the necessary enablement in the Linux kernel modules and graphics stack, particularly for its integrated graphics. Featuring Xe3P graphics, the same as those found in the company's \"Cre...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356070/intels-nova-lake-p-xe3p-graphics-gain-fp8-support-in-mesa-drivers"
-    },
-    {
-      "id": "https://www.techpowerup.com/356069/samsung-and-sk-hynix-extend-maximum-memory-contract-terms-to-seven-years",
-      "title": "Samsung and SK hynix Extend Maximum Memory Contract Terms to Seven Years",
-      "original_title": "Samsung and SK hynix Extend Maximum Memory Contract Terms to Seven Years",
-      "image": "https://tpucdn.com/img/CuDDRyCS6Ad4WjZ6_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-23",
-      "summary": "Some of the world's largest memory manufacturers, Samsung and SK hynix, have extended the maximum duration of their long-term agreement (LTA) contracts with customers to up to seven years, an increase from the previous five-year maximum. This change ...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356069/samsung-and-sk-hynix-extend-maximum-memory-contract-terms-to-seven-years"
-    },
-    {
-      "id": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill",
-      "title": "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill",
-      "original_title": "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill",
-      "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-22-143452.png?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-22",
-      "summary": " Good news Zelda fans! A proper trailer for The Legend of Zelda film has been shown during today's Nintendo Direct, alongside more cast reveals and a touching tribute for late actor Sam Neill, who stars in the film, by Nintendo legend Shigeru Miyamot...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill"
-    },
-    {
-      "id": "https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update",
-      "title": "\"We broke some bones to reset them\" - Marathon's Symbiosis update and move towards PvE resulted in \"highest in-game satisfaction ever\", Bungie says",
-      "original_title": "\"We broke some bones to reset them\" - Marathon's Symbiosis update and move towards PvE resulted in \"highest in-game satisfaction ever\", Bungie says",
-      "image": "https://assetsio.gnwcdn.com/marathon-shells-header.png?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-22",
-      "summary": " Marathon recently entered into a new era, and Bungie appears to have made the right call. The release of the game's massive Symbiosis update marked a new beginning for the struggling extraction shooter, turning it from an exclusively PvPvE experienc...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update"
-    },
-    {
-      "id": "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k",
-      "title": "BioShock creator Ken Levine briefly consulted on the new remake, but says, \"There's always the risk of 'is it going to work?'\"",
-      "original_title": "BioShock creator Ken Levine briefly consulted on the new remake, but says, \"There's always the risk of 'is it going to work?'\"",
-      "image": "https://assetsio.gnwcdn.com/bioshock-big-daddy.jpeg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-22",
-      "summary": " BioShock lead creator Ken Levine was apparently very briefly consulted about the BioShock Remake, he's revealed, despite no longer working on the franchise and making a spiritual successor to it, called Judas. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k"
     }
   ]
 }
