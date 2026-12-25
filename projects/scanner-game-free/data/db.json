@@ -1,64 +1,94 @@
 {
-  "last_updated": "2026-12-24T18:21:10",
-  "display_date": "24/12/2026 18:21",
+  "last_updated": "2026-12-25T18:22:22",
+  "display_date": "25/12/2026 18:22",
   "status": "Active",
   "epic_data": {
     "status": "Online",
-    "latency": "116ms",
+    "latency": "201ms",
     "current_games": [
       {
-        "title": "Sea of Stars: Sunset Edition",
-        "description": "Sea of Stars: Sunset Edition",
-        "image": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
-        "url": "https://store.epicgames.com/p/holidaysale-mysterygame9-2026",
-        "price": "0",
-        "start_date": "2026-12-24T16:00:00.000Z",
-        "end_date": "2026-12-25T16:00:00.000Z"
-      }
-    ],
-    "upcoming_games": [
-      {
-        "title": "Mystery Game 10 - Holiday Sale 2026",
-        "description": "Mystery Game 10 - Holiday Sale 2026",
-        "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+        "title": "DEATHLOOP",
+        "description": "DEATHLOOP",
+        "image": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
         "url": "https://store.epicgames.com/p/holidaysale-mysterygame10-2026",
         "price": "0",
         "start_date": "2026-12-25T16:00:00.000Z",
         "end_date": "2026-12-26T16:00:00.000Z"
       }
     ],
+    "upcoming_games": [
+      {
+        "title": "Mystery Game 11 - Holiday Sale 2026",
+        "description": "Mystery Game 11 - Holiday Sale 2026",
+        "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+        "url": "https://store.epicgames.com/p/holidaysale-mysterygame11-2026",
+        "price": "0",
+        "start_date": "2026-12-26T16:00:00.000Z",
+        "end_date": "2026-12-27T16:00:00.000Z"
+      }
+    ],
     "mystery_detected": true
   },
   "items": [
     {
-      "id": "https://store.epicgames.com/p/holidaysale-mysterygame9-2026",
-      "title": "GRÁTIS: Sea of Stars: Sunset Edition",
-      "original_title": "Sea of Stars: Sunset Edition",
-      "image": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
+      "id": "https://store.epicgames.com/p/holidaysale-mysterygame10-2026",
+      "title": "GRÁTIS: DEATHLOOP",
+      "original_title": "DEATHLOOP",
+      "image": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
       "source_count": 1,
       "reliability": "High",
       "category": "Free Games",
-      "date": "2026-12-24",
-      "summary": "Sea of Stars: Sunset Edition",
-      "sources": [
-        "Epic Games Store"
-      ],
-      "url": "https://store.epicgames.com/p/holidaysale-mysterygame9-2026"
-    },
-    {
-      "id": "https://store.epicgames.com/p/holidaysale-mysterygame10-2026",
-      "title": "EM BREVE: Mystery Game 10 - Holiday Sale 2026",
-      "original_title": "Mystery Game 10 - Holiday Sale 2026",
-      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Release Date",
-      "date": "2026-12-24",
-      "summary": "Disponível gratuitamente a partir de 25/12. Mystery Game 10 - Holiday Sale 2026",
+      "date": "2026-12-25",
+      "summary": "DEATHLOOP",
       "sources": [
         "Epic Games Store"
       ],
       "url": "https://store.epicgames.com/p/holidaysale-mysterygame10-2026"
+    },
+    {
+      "id": "https://store.epicgames.com/p/holidaysale-mysterygame11-2026",
+      "title": "EM BREVE: Mystery Game 11 - Holiday Sale 2026",
+      "original_title": "Mystery Game 11 - Holiday Sale 2026",
+      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Release Date",
+      "date": "2026-12-25",
+      "summary": "Disponível gratuitamente a partir de 26/12. Mystery Game 11 - Holiday Sale 2026",
+      "sources": [
+        "Epic Games Store"
+      ],
+      "url": "https://store.epicgames.com/p/holidaysale-mysterygame11-2026"
+    },
+    {
+      "id": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
+      "title": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
+      "original_title": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
+      "image": "https://assetsio.gnwcdn.com/ocarina-of-time-remake-5.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-25",
+      "summary": " Hello and Merry Christmas, and welcome to a special edition of our regular feature where we say a bit about the games we've been playing! This time, though, we're marking the holidays with something a bit different. With a bit of time off to relax a...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026"
+    },
+    {
+      "id": "https://www.techpowerup.com/356113/modder-gets-6x-fsr-frame-generation-running-on-radeon-rx-6000-and-newer-gpus",
+      "title": "Modder Gets 6x FSR Frame Generation Running on Radeon RX 6000 and Newer GPUs",
+      "original_title": "Modder Gets 6x FSR Frame Generation Running on Radeon RX 6000 and Newer GPUs",
+      "image": "https://tpucdn.com/img/6cLJoyfz635VlBrh_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-25",
+      "summary": "Modders have been doing some great work lately by expanding the compatibility of features such as DLSS 5 and MFG. Now, the mods have gotten so advanced that even a six-year-old Radeon RX 6800 can run 6x frame generation. The mod is called NoExcuse-FG...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356113/modder-gets-6x-fsr-frame-generation-running-on-radeon-rx-6000-and-newer-gpus"
     },
     {
       "id": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
@@ -136,6 +166,96 @@
       "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns"
     },
     {
+      "id": "https://www.techpowerup.com/356112/gigabyte-shows-off-the-z990-stealth-duo-x-ice-ahead-of-ces-2027",
+      "title": "GIGABYTE Shows Off the Z990 Stealth Duo X Ice Ahead of CES 2027",
+      "original_title": "GIGABYTE Shows Off the Z990 Stealth Duo X Ice Ahead of CES 2027",
+      "image": "https://tpucdn.com/img/wqWv1Q8WC5ZQCd9q_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-24",
+      "summary": "Minimalism is the name of the game for today's PCs, and GIGABYTE's next cable-hiding motherboard fits that trend perfectly. The company just posted a short teaser on X of a white Z990 motherboard with its connectors on the back, and its full name is ...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356112/gigabyte-shows-off-the-z990-stealth-duo-x-ice-ahead-of-ces-2027"
+    },
+    {
+      "id": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97",
+      "title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
+      "original_title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
+      "image": "https://tpucdn.com/img/KMGT3dU7395tPhAW_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-24",
+      "summary": "A gaming PC isn't ready to play until it has an operating system, and that license comes after the budget has already gone to the GPU, CPU, and case. To get the build running for less, consider a Microsoft Windows 11 Pro lifetime license. One payment...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97"
+    },
+    {
+      "id": "https://www.techpowerup.com/356111/google-could-be-working-on-its-first-desktop-googlebook",
+      "title": "Google Could Be Working on Its First Desktop Googlebook",
+      "original_title": "Google Could Be Working on Its First Desktop Googlebook",
+      "image": "https://tpucdn.com/img/ky70n0smFYRKmRiT_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-24",
+      "summary": "Google's polarizing \"Googlebook\" lineup is currently limited to laptops, but it looks like Google may be working to change that. Chrome Unboxed has spotted a device codenamed \"Lime\" in the Chromium code, where developers call it a \"desktop/Mini PC va...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356111/google-could-be-working-on-its-first-desktop-googlebook"
+    },
+    {
+      "id": "https://www.techpowerup.com/356110/asus-next-vivobook-s14-could-ditch-the-cooling-fan",
+      "title": "ASUS' Next Vivobook S14 Could Ditch the Cooling Fan",
+      "original_title": "ASUS' Next Vivobook S14 Could Ditch the Cooling Fan",
+      "image": "https://tpucdn.com/img/QIQvSf6nOkHJvttx_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-24",
+      "summary": "ASUS has posted a new 18-second teaser for CES 2027, and it looks like the fan in the next Vivobook S14 might be on its way out. In the teaser, a cooling fan crumbles into small pieces, and a thin, gold-colored plate shows up and takes its place. Tha...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356110/asus-next-vivobook-s14-could-ditch-the-cooling-fan"
+    },
+    {
+      "id": "https://www.techpowerup.com/356109/intels-arc-a380-resurfaces-as-a-single-slot-card-for-compact-pcs",
+      "title": "Intel's Arc A380 Resurfaces as a Single-Slot Card for Compact PCs",
+      "original_title": "Intel's Arc A380 Resurfaces as a Single-Slot Card for Compact PCs",
+      "image": "https://tpucdn.com/img/eBdqXotL53bularB_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-24",
+      "summary": "If your compact PC build has just one slot to spare, there's now an Intel card for you to consider. Crowxis has announced an Arc A380 6 GB model that is just 18 mm thick, 146 mm long, and weighs 192 g. The most important feature of this card is that ...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356109/intels-arc-a380-resurfaces-as-a-single-slot-card-for-compact-pcs"
+    },
+    {
+      "id": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99",
+      "title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
+      "original_title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
+      "image": "https://tpucdn.com/img/dIcWH1cyn0ua8Rf6_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-24",
+      "summary": "AI models differ in what they do well, so committing to one monthly plan means giving up what the others are good at. An alternative is AskAnyModel AI Pro, a browser workspace with more than 50 AI models, including GPT, Claude, Gemini, and Grok. You ...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99"
+    },
+    {
       "id": "https://www.techpowerup.com/356102/windows-11-could-get-native-nvme-support-in-early-2027",
       "title": "Windows 11 Could Get Native NVMe Support in Early 2027",
       "original_title": "Windows 11 Could Get Native NVMe Support in Early 2027",
@@ -166,21 +286,6 @@
       "url": "https://www.techpowerup.com/356106/europes-largest-supercomputer-goes-down-again-bringing-2026-downtime-to-roughly-six-weeks"
     },
     {
-      "id": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97",
-      "title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
-      "original_title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
-      "image": "https://tpucdn.com/img/KMGT3dU7395tPhAW_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-24",
-      "summary": "A gaming PC isn't ready to play until it has an operating system, and that license comes after the budget has already gone to the GPU, CPU, and case. To get the build running for less, consider a Microsoft Windows 11 Pro lifetime license. One payment...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97"
-    },
-    {
       "id": "https://www.techpowerup.com/356105/china-imports-record-usd-31-5-billion-worth-of-chipmaking-tools",
       "title": "China Imports Record $31.5 Billion Worth of Chipmaking Tools",
       "original_title": "China Imports Record $31.5 Billion Worth of Chipmaking Tools",
@@ -194,96 +299,6 @@
         "TechPowerUp"
       ],
       "url": "https://www.techpowerup.com/356105/china-imports-record-usd-31-5-billion-worth-of-chipmaking-tools"
-    },
-    {
-      "id": "https://www.techpowerup.com/356103/amds-bulldozer-era-cpus-get-gcc-optimizations-delivering-up-to-6-5x-gains",
-      "title": "AMD's \"Bulldozer\"-Era CPUs Get GCC Optimizations Delivering up to 6.5x Gains",
-      "original_title": "AMD's \"Bulldozer\"-Era CPUs Get GCC Optimizations Delivering up to 6.5x Gains",
-      "image": "https://tpucdn.com/img/ctrT6nT5gPRJmBma_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-24",
-      "summary": "AMD's CPU lineup, which is more than a decade old and based on the original \"Bulldozer\" microarchitecture and its subsequent updates, has received an intriguing performance patch that can deliver up to a 6.5x boost in specific tasks, according to the...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356103/amds-bulldozer-era-cpus-get-gcc-optimizations-delivering-up-to-6-5x-gains"
-    },
-    {
-      "id": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99",
-      "title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
-      "original_title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
-      "image": "https://tpucdn.com/img/dIcWH1cyn0ua8Rf6_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-24",
-      "summary": "AI models differ in what they do well, so committing to one monthly plan means giving up what the others are good at. An alternative is AskAnyModel AI Pro, a browser workspace with more than 50 AI models, including GPT, Claude, Gemini, and Grok. You ...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99"
-    },
-    {
-      "id": "https://www.techpowerup.com/356098/mortal-shell-2-crosses-1-million-sales-in-4-months",
-      "title": "Mortal Shell 2 Crosses 1 Million Sales in 4 Months",
-      "original_title": "Mortal Shell 2 Crosses 1 Million Sales in 4 Months",
-      "image": "https://tpucdn.com/img/Y1BrSENQgQnPITsi_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-24",
-      "summary": "Even before Mortal Shell 2 launched, when the game was still in advanced access, it was already clear that it would be at least reasonably successful, commercially, and the Soulslike game appears to have delivered on that promise. The game's publishe...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356098/mortal-shell-2-crosses-1-million-sales-in-4-months"
-    },
-    {
-      "id": "https://www.techpowerup.com/356097/rapoo-reveals-vt2-rt-v2-gaming-mouse-with-hall-effect-switches-and-haptic-feedback",
-      "title": "Rapoo Reveals VT2 RT V2 Gaming Mouse With Hall Effect Switches and Haptic Feedback",
-      "original_title": "Rapoo Reveals VT2 RT V2 Gaming Mouse With Hall Effect Switches and Haptic Feedback",
-      "image": "https://tpucdn.com/img/h9vtwvS7vRxEJWi6_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-24",
-      "summary": "Rapoo recently announced its VTCS (Variable Trigger Control System) Hall effect trigger system, which combines Hall effect switch sensing with haptic motors and what appears to be an internal speaker for a customizable actuation distance and auditory...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356097/rapoo-reveals-vt2-rt-v2-gaming-mouse-with-hall-effect-switches-and-haptic-feedback"
-    },
-    {
-      "id": "https://www.techpowerup.com/356082/hollow-knight-silksong-gets-another-free-dlc-steelslayer-launches-in-2027",
-      "title": "Hollow Knight Silksong Gets Another Free DLC: Steelslayer Launches in 2027",
-      "original_title": "Hollow Knight Silksong Gets Another Free DLC: Steelslayer Launches in 2027",
-      "image": "https://tpucdn.com/img/EatSAyEDLm74Qq9s_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-24",
-      "summary": "Hollow Knight: Silksong released in 2025 and saw meteoric sales, with Team Cherry announcing the Sea of Sorrow DLC shortly afterward and releasing said DLC for free in December. Following that announcement, the indie developer has announced yet anoth...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356082/hollow-knight-silksong-gets-another-free-dlc-steelslayer-launches-in-2027"
-    },
-    {
-      "id": "https://www.techpowerup.com/356096/microsoft-says-the-new-windows-11-photos-gallery-was-mostly-coded-by-ai",
-      "title": "Microsoft Says the New Windows 11 Photos Gallery Was Mostly Coded by AI",
-      "original_title": "Microsoft Says the New Windows 11 Photos Gallery Was Mostly Coded by AI",
-      "image": "https://tpucdn.com/img/8WLS7ZQZgrkTRFdj_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-24",
-      "summary": "If you've opened Photos on Windows 11 since mid-November, the Gallery you've been scrolling through was mostly put together by AI. In a blog post, Microsoft says its front end was \"written primarily by AI agents,\" while the data platform underneath w...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356096/microsoft-says-the-new-windows-11-photos-gallery-was-mostly-coded-by-ai"
     },
     {
       "id": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
@@ -344,21 +359,6 @@
         "Eurogamer"
       ],
       "url": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky"
-    },
-    {
-      "id": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
-      "title": "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation",
-      "original_title": "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation",
-      "image": "https://assetsio.gnwcdn.com/roblox-characters_LHW6U2o.png?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-23",
-      "summary": " The US Federal Trade Commission (FTC), alongside the American states of Utah and Pennsylvania, are suing the Roblox Corporation for putting children at risk of online sexual predation, as well as deceiving users of safety and control features, and v...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators"
     }
   ]
 }
