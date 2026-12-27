@@ -1,70 +1,145 @@
 {
-  "last_updated": "2026-12-26T17:22:53",
-  "display_date": "26/12/2026 17:22",
+  "last_updated": "2026-12-27T17:48:51",
+  "display_date": "27/12/2026 17:48",
   "status": "Active",
   "epic_data": {
     "status": "Online",
-    "latency": "252ms",
+    "latency": "92ms",
     "current_games": [
       {
-        "title": "UNBEATABLE",
-        "description": "UNBEATABLE",
-        "image": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
-        "url": "https://store.epicgames.com/p/holidaysale-mysterygame11-2026",
-        "price": "0",
-        "start_date": "2026-12-26T16:00:00.000Z",
-        "end_date": "2026-12-27T16:00:00.000Z"
-      }
-    ],
-    "upcoming_games": [
-      {
-        "title": "Mystery Game 12 - Holiday Sale 2026",
-        "description": "Mystery Game 12 - Holiday Sale 2026",
-        "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+        "title": "Monument Valley 3",
+        "description": "Monument Valley 3",
+        "image": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png",
         "url": "https://store.epicgames.com/p/holidaysale-mysterygame12-2026",
         "price": "0",
         "start_date": "2026-12-27T16:00:00.000Z",
         "end_date": "2026-12-28T16:00:00.000Z"
       }
     ],
+    "upcoming_games": [
+      {
+        "title": "Mystery Game 13 - Holiday Sale 2026",
+        "description": "Mystery Game 13 - Holiday Sale 2026",
+        "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+        "url": "https://store.epicgames.com/p/holidaysale-mysterygame13-2026",
+        "price": "0",
+        "start_date": "2026-12-28T16:00:00.000Z",
+        "end_date": "2026-12-29T16:00:00.000Z"
+      }
+    ],
     "mystery_detected": true
   },
   "items": [
     {
-      "id": "https://store.epicgames.com/p/holidaysale-mysterygame11-2026",
-      "title": "GRÁTIS: UNBEATABLE",
-      "original_title": "UNBEATABLE",
-      "image": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
+      "id": "https://store.epicgames.com/p/holidaysale-mysterygame12-2026",
+      "title": "GRÁTIS: Monument Valley 3",
+      "original_title": "Monument Valley 3",
+      "image": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png",
       "source_count": 1,
       "reliability": "High",
       "category": "Free Games",
-      "date": "2026-12-26",
-      "summary": "UNBEATABLE",
-      "sources": [
-        "Epic Games Store"
-      ],
-      "url": "https://store.epicgames.com/p/holidaysale-mysterygame11-2026"
-    },
-    {
-      "id": "https://store.epicgames.com/p/holidaysale-mysterygame12-2026",
-      "title": "EM BREVE: Mystery Game 12 - Holiday Sale 2026",
-      "original_title": "Mystery Game 12 - Holiday Sale 2026",
-      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Release Date",
-      "date": "2026-12-26",
-      "summary": "Disponível gratuitamente a partir de 27/12. Mystery Game 12 - Holiday Sale 2026",
+      "date": "2026-12-27",
+      "summary": "Monument Valley 3",
       "sources": [
         "Epic Games Store"
       ],
       "url": "https://store.epicgames.com/p/holidaysale-mysterygame12-2026"
     },
     {
+      "id": "https://store.epicgames.com/p/holidaysale-mysterygame13-2026",
+      "title": "EM BREVE: Mystery Game 13 - Holiday Sale 2026",
+      "original_title": "Mystery Game 13 - Holiday Sale 2026",
+      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Release Date",
+      "date": "2026-12-27",
+      "summary": "Disponível gratuitamente a partir de 28/12. Mystery Game 13 - Holiday Sale 2026",
+      "sources": [
+        "Epic Games Store"
+      ],
+      "url": "https://store.epicgames.com/p/holidaysale-mysterygame13-2026"
+    },
+    {
+      "id": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
+      "title": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever",
+      "original_title": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever",
+      "image": "https://assetsio.gnwcdn.com/best-of-2026-header-onimusha.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-27",
+      "summary": " As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Sherif has perhaps the fight of his life in Onimusha: Way of the Sword. Read ...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026"
+    },
+    {
+      "id": "https://www.techpowerup.com/356155/samsung-display-to-unveil-the-first-1-100hz-qd-oled-for-monitors-at-ces-2027",
+      "title": "(PR) Samsung Display to Unveil the First 1,100Hz QD-OLED for Monitors at CES 2027",
+      "original_title": "(PR) Samsung Display to Unveil the First 1,100Hz QD-OLED for Monitors at CES 2027",
+      "image": "https://tpucdn.com/img/HT7U4k16N4YatRnr_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-27",
+      "summary": "Samsung Display announced today that it will unveil a wide range of new QD-OLED products at CES 2027, held in Las Vegas in January. The lineup spans from a 27-inch model that refreshes the screen 1,100 times per second (1,100 Hz), the highest refresh...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356155/samsung-display-to-unveil-the-first-1-100hz-qd-oled-for-monitors-at-ces-2027"
+    },
+    {
+      "id": "https://www.techpowerup.com/356154/this-week-in-gaming-week-53",
+      "title": "This Week in Gaming (Week 53)",
+      "original_title": "This Week in Gaming (Week 53)",
+      "image": "https://tpucdn.com/img/vi20zgWVkplioE8b_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-27",
+      "summary": "Welcome to the last few days of 2026 and the first few days of 2027 and this week there won't be a major release, as there is none. We've managed to dig out a handful of games that might have some kind of appeal, but this is the slowest week of the y...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356154/this-week-in-gaming-week-53"
+    },
+    {
+      "id": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97",
+      "title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
+      "original_title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
+      "image": "https://tpucdn.com/img/KMGT3dU7395tPhAW_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-27",
+      "summary": "A gaming PC isn't ready to play until it has an operating system, and that license comes after the budget has already gone to the GPU, CPU, and case. To get the build running for less, consider a Microsoft Windows 11 Pro lifetime license. One payment...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97"
+    },
+    {
+      "id": "https://www.techpowerup.com/356145/microsofts-onedrive-and-sharepoint-team-now-codes-with-ai-agents",
+      "title": "Microsoft's OneDrive and SharePoint Team Now Codes With AI Agents",
+      "original_title": "Microsoft's OneDrive and SharePoint Team Now Codes With AI Agents",
+      "image": "https://tpucdn.com/img/R1cmTsSrEDVThHze_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-27",
+      "summary": "Microsoft recently revealed that its new Windows 11 Photos app was mostly built using AI, but it now looks like AI agents at Microsoft have been doing a lot more than that. Jeff Teper, the executive in charge of OneDrive and SharePoint, says on X tha...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356145/microsofts-onedrive-and-sharepoint-team-now-codes-with-ai-agents"
+    },
+    {
       "id": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
-      "title": "The 50 best games of 2026, ranked: 50-41",
-      "original_title": "The 50 best games of 2026, ranked: 50-41",
-      "image": "https://assetsio.gnwcdn.com/EG26_EOY_Header_50-41.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "title": "The 50 best games of 2026, ranked: 40-31",
+      "original_title": "The 50 best games of 2026, ranked: 40-31",
+      "image": "https://assetsio.gnwcdn.com/EG26_EOY_Header_40-31.jpg?width=690&quality=85&format=jpg&auto=webp",
       "source_count": 1,
       "reliability": "High",
       "category": "News",
@@ -91,64 +166,94 @@
       "url": "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026"
     },
     {
-      "id": "https://www.techpowerup.com/356128/modder-gets-steam-running-on-sonys-playstation-portal",
-      "title": "Modder Gets Steam Running on Sony's PlayStation Portal",
-      "original_title": "Modder Gets Steam Running on Sony's PlayStation Portal",
-      "image": "https://tpucdn.com/img/SWyhxVKYmJ9O06ak_thm.jpg",
+      "id": "https://www.techpowerup.com/356144/anbernic-and-mangmi-handhelds-reportedly-ship-with-heavily-worn-storage-chips",
+      "title": "Anbernic and Mangmi Handhelds Reportedly Ship With Heavily Worn Storage Chips",
+      "original_title": "Anbernic and Mangmi Handhelds Reportedly Ship With Heavily Worn Storage Chips",
+      "image": "https://tpucdn.com/img/1lQiNAHS5PTB9oRG_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
       "date": "2026-12-26",
-      "summary": "Sony built the PlayStation Portal to stream PlayStation games, but curiously, one modder is using theirs for Steam. A developer called scanf shared a photo of Steam being streamed to the $250 handheld on December 23. Two days later, they claimed root...",
+      "summary": "Some Anbernic and Mangmi owners on Reddit say their brand-new handhelds came with storage chips that have already used up a good chunk of their rated life. That's quite odd for a handheld that's supposed to be brand new. It started with an Anbernic R...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/356128/modder-gets-steam-running-on-sonys-playstation-portal"
+      "url": "https://www.techpowerup.com/356144/anbernic-and-mangmi-handhelds-reportedly-ship-with-heavily-worn-storage-chips"
     },
     {
-      "id": "https://www.techpowerup.com/356127/adata-showcases-ai-innovations-at-ces-2027",
-      "title": "(PR) ADATA Showcases AI Innovations at CES 2027",
-      "original_title": "(PR) ADATA Showcases AI Innovations at CES 2027",
-      "image": "https://tpucdn.com/img/OUKkvH6qnGjCoYSz_thm.jpg",
+      "id": "https://www.techpowerup.com/356143/mechrevos-ces-teaser-hints-at-a-new-water-cooled-gaming-laptop",
+      "title": "Mechrevo's CES Teaser Hints at a New Water-Cooled Gaming Laptop",
+      "original_title": "Mechrevo's CES Teaser Hints at a New Water-Cooled Gaming Laptop",
+      "image": "https://tpucdn.com/img/xb1PyF8jbDg7YuA7_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
       "date": "2026-12-26",
-      "summary": "ADATA Technology, the global leader in memory modules and flash storage, will present its latest innovations under the theme \"Powering AI Possibilities\" at CES 2027, taking place from January 6 to 9 in Las Vegas, USA. Together with its enterprise bra...",
+      "summary": "Chinese brand Machrevo posted a CES 2027 teaser showing the back of a gaming laptop with pink and cyan lighting along its rear edge. There are no name or specs in the teaser, but Weibo tech blogger Gucheng Hardware thinks it's the water-cooled 2027 Y...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/356127/adata-showcases-ai-innovations-at-ces-2027"
+      "url": "https://www.techpowerup.com/356143/mechrevos-ces-teaser-hints-at-a-new-water-cooled-gaming-laptop"
     },
     {
-      "id": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97",
-      "title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
-      "original_title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
-      "image": "https://tpucdn.com/img/KMGT3dU7395tPhAW_thm.jpg",
+      "id": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99",
+      "title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
+      "original_title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
+      "image": "https://tpucdn.com/img/dIcWH1cyn0ua8Rf6_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
       "date": "2026-12-26",
-      "summary": "A gaming PC isn't ready to play until it has an operating system, and that license comes after the budget has already gone to the GPU, CPU, and case. To get the build running for less, consider a Microsoft Windows 11 Pro lifetime license. One payment...",
+      "summary": "AI models differ in what they do well, so committing to one monthly plan means giving up what the others are good at. An alternative is AskAnyModel AI Pro, a browser workspace with more than 50 AI models, including GPT, Claude, Gemini, and Grok. You ...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97"
+      "url": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99"
     },
     {
-      "id": "https://www.techpowerup.com/356125/oscoo-announces-the-md800-portable-ssd-series",
-      "title": "OSCOO Announces the MD800 Portable SSD Series",
-      "original_title": "OSCOO Announces the MD800 Portable SSD Series",
-      "image": "https://tpucdn.com/img/0ubfO2H27m0rJqBZ_thm.jpg",
+      "id": "https://www.techpowerup.com/356142/take-two-applies-for-sixm-trademark-covering-multiplayer-mods-and-servers",
+      "title": "Take-Two Applies for \"SixM\" Trademark Covering Multiplayer Mods and Servers",
+      "original_title": "Take-Two Applies for \"SixM\" Trademark Covering Multiplayer Mods and Servers",
+      "image": "https://tpucdn.com/img/EOBr7EACeFuzi37a_thm.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Hardware",
       "date": "2026-12-26",
-      "summary": "Chinese storage brand OSCOO has announced the MD800, a compact portable SSD series. Founded in 2006, the company has designed the drive for high-speed external storage, including ProRes video recording on compatible iPhone Pro and Pro Max models. The...",
+      "summary": "As we have extensively covered before, the modding scene around GTA 6 has been pretty impressive to observe, even though GTA 6 has not even been officially confirmed for PC yet. Among those fan-made mods, many of them offer some kind of multiplayer e...",
       "sources": [
         "TechPowerUp"
       ],
-      "url": "https://www.techpowerup.com/356125/oscoo-announces-the-md800-portable-ssd-series"
+      "url": "https://www.techpowerup.com/356142/take-two-applies-for-sixm-trademark-covering-multiplayer-mods-and-servers"
+    },
+    {
+      "id": "https://www.techpowerup.com/356139/steam-deck-sales-down-an-estimated-76-in-2026",
+      "title": "Steam Deck Sales Down an Estimated 76% in 2026",
+      "original_title": "Steam Deck Sales Down an Estimated 76% in 2026",
+      "image": "https://tpucdn.com/img/aovYdVbSzS9gLoB5_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-26",
+      "summary": "It looks like 2026 was a rough year for Steam Deck sales. Linux gaming site Boiling Steam estimates that Valve has moved roughly 270,000 units in 2026, compared with about 1.13 million in 2025. That works out to an estimated drop of around 76%, which...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356139/steam-deck-sales-down-an-estimated-76-in-2026"
+    },
+    {
+      "id": "https://www.techpowerup.com/356135/moore-threads-teases-new-gaming-gpu-with-50x-ray-tracing-performance-and-64-gb-vram",
+      "title": "Moore Threads Teases New Gaming GPU with 50x Ray Tracing Performance and 64 GB VRAM",
+      "original_title": "Moore Threads Teases New Gaming GPU with 50x Ray Tracing Performance and 64 GB VRAM",
+      "image": "https://tpucdn.com/img/5BF6hOz1AZnxCm1B_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-26",
+      "summary": "Chinese GPU maker Moore Threads is set to unveil a new gaming graphics card at the MUSA Developer Conference (MDC 2026) in Beijing, scheduled for December 29-30. The new GPU is promised to deliver significant performance improvements in ray tracing, ...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356135/moore-threads-teases-new-gaming-gpu-with-50x-ray-tracing-performance-and-64-gb-vram"
     },
     {
       "id": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
@@ -164,201 +269,6 @@
         "Eurogamer"
       ],
       "url": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026"
-    },
-    {
-      "id": "https://www.techpowerup.com/356126/activision-credits-modern-warfare-4-for-meaningful-call-of-duty-growth",
-      "title": "Activision Credits Modern Warfare 4 for \"Meaningful\" Call of Duty Growth",
-      "original_title": "Activision Credits Modern Warfare 4 for \"Meaningful\" Call of Duty Growth",
-      "image": "https://tpucdn.com/img/stUm391ir091BEqB_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-25",
-      "summary": "Call of Duty is growing again, at least if you take Activision's word seriously. In a statement to IGN, the publisher said Modern Warfare 4 \"has delivered meaningful year-over-year growth for the Call of Duty franchise.\" It also called MW4 the series...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356126/activision-credits-modern-warfare-4-for-meaningful-call-of-duty-growth"
-    },
-    {
-      "id": "https://www.techpowerup.com/356124/thermalright-put-a-screen-on-a-gpu-anti-sag-bracket-because-why-not",
-      "title": "Thermalright Put a Screen on a GPU Anti-Sag Bracket, Because Why Not",
-      "original_title": "Thermalright Put a Screen on a GPU Anti-Sag Bracket, Because Why Not",
-      "image": "https://tpucdn.com/img/pHkA1qn9264v3ctX_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-25",
-      "summary": "The trend of putting screens on everything seems to be getting more egregious by the day. Thermalright's new GPU bracket (the stick that holds up your graphics card) now has its own screen. Named the GPU Bracket LCD 4.58, it is an anti-sag bracket wi...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356124/thermalright-put-a-screen-on-a-gpu-anti-sag-bracket-because-why-not"
-    },
-    {
-      "id": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99",
-      "title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
-      "original_title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
-      "image": "https://tpucdn.com/img/dIcWH1cyn0ua8Rf6_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-25",
-      "summary": "AI models differ in what they do well, so committing to one monthly plan means giving up what the others are good at. An alternative is AskAnyModel AI Pro, a browser workspace with more than 50 AI models, including GPT, Claude, Gemini, and Grok. You ...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99"
-    },
-    {
-      "id": "https://www.techpowerup.com/356123/intel-and-meta-engineers-speed-up-older-amd-cpus-on-linux",
-      "title": "Intel and Meta Engineers Speed Up Older AMD CPUs on Linux",
-      "original_title": "Intel and Meta Engineers Speed Up Older AMD CPUs on Linux",
-      "image": "https://tpucdn.com/img/5Teie3fISQ1TT98V_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-25",
-      "summary": "Something interesting just happened over in Linux town, as engineers at Meta and Intel teamed up to give AMD CPUs a small speedup on Linux. Meta's Kiryl Shutsemau wrote the Linux patch, while Intel's Dave Hansen was the one who suggested it. The patc...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356123/intel-and-meta-engineers-speed-up-older-amd-cpus-on-linux"
-    },
-    {
-      "id": "https://www.techpowerup.com/356122/tcl-to-show-its-first-sqd-mini-led-monitor-in-january",
-      "title": "TCL to Show Its First SQD-Mini LED Monitor in January",
-      "original_title": "TCL to Show Its First SQD-Mini LED Monitor in January",
-      "image": "https://tpucdn.com/img/7UJXZI0SdqrL8cPT_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-25",
-      "summary": "TCL's CES 2027 lineup includes what it calls the world's first SQD-Mini LED monitor, though the announcement is scarce on details. We don't know the model name, size, resolution, refresh rate, or price yet, but the wait shouldn't be long since CES is...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356122/tcl-to-show-its-first-sqd-mini-led-monitor-in-january"
-    },
-    {
-      "id": "https://www.techpowerup.com/356113/modder-gets-6x-fsr-frame-generation-running-on-radeon-rx-6000-and-newer-gpus",
-      "title": "Modder Gets 6x FSR Frame Generation Running on Radeon RX 6000 and Newer GPUs",
-      "original_title": "Modder Gets 6x FSR Frame Generation Running on Radeon RX 6000 and Newer GPUs",
-      "image": "https://tpucdn.com/img/6cLJoyfz635VlBrh_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-25",
-      "summary": "Modders have been doing some great work lately by expanding the compatibility of features such as DLSS 5 and MFG. Now, the mods have gotten so advanced that even a six-year-old Radeon RX 6800 can run 6x frame generation. The mod is called NoExcuse-FG...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356113/modder-gets-6x-fsr-frame-generation-running-on-radeon-rx-6000-and-newer-gpus"
-    },
-    {
-      "id": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
-      "title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
-      "original_title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
-      "image": "https://assetsio.gnwcdn.com/capcom-q1.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-24",
-      "summary": " Quality Assurance workers are often the unsung heroes of game development, but Capcom depends on them - and praises them - for helping release so many polished and well-received games. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success"
-    },
-    {
-      "id": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
-      "title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
-      "original_title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
-      "image": "https://assetsio.gnwcdn.com/brotato1.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-24",
-      "summary": " As 2026 comes to a close, AI-powered malware attacks have taken  two more victims: the Steam Workshop page for indie top-down shooter Brotato, and beloved ROM website Vimm's Lair. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods"
-    },
-    {
-      "id": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
-      "title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
-      "original_title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
-      "image": "https://assetsio.gnwcdn.com/crimson-desert-screen-crop-1.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-24",
-      "summary": " Pearl Abyss's CEO Heo Jin-young has announced its next project will be another MMO set in the Desert franchise. This comes after the smash success of single-player open-world RPG Crimson Desert, and after the long-running success of Black Desert Onl...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo"
-    },
-    {
-      "id": "https://www.eurogamer.net/fire-emblem-fortunes-weave-best-of-2026",
-      "title": "With a single line of dialogue, Fire Emblem Fortune's Weave has changed the way I play games for good",
-      "original_title": "With a single line of dialogue, Fire Emblem Fortune's Weave has changed the way I play games for good",
-      "image": "https://assetsio.gnwcdn.com/best-of-2026-header-fire-emblem.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-24",
-      "summary": " As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Fire Emblem: Fortune's Weave gets emotional, catching Dom by surprise. Read m...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-best-of-2026"
-    },
-    {
-      "id": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
-      "title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
-      "original_title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
-      "image": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Epic News",
-      "date": "2026-12-24",
-      "summary": " Some Fortnite players have started receiving refunds as a result of a legal settlement between Epic Games and  the US Federal Trade Commission (FTC) over a dispute about Fortnite's \"dark patterns\". Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns"
-    },
-    {
-      "id": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
-      "title": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
-      "original_title": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
-      "image": "https://assetsio.gnwcdn.com/chadley-ff7.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-23",
-      "summary": " To make amends for anyone who had to suffer through two long games worth of Chadley - the Final Fantasy 7 Remake trilogy's android intern, who absolutely sucks - Final Fantasy 7 Revelation is finally letting folks choose how often they're interrupte...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance"
-    },
-    {
-      "id": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
-      "title": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more",
-      "original_title": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more",
-      "image": "https://assetsio.gnwcdn.com/Hollow-Knight-Silksong-Steelslayer.png?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-23",
-      "summary": " Team Cherry has announced a second expansion coming to Hollow Knight: Silksong next year, just weeks after dropping the awesome and unsurprisingly beefy Sea of Sorrow DLC. It's called Steelslayer, and it'll also be totally free for all players. Read...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer"
     }
   ]
 }
