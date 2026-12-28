@@ -1,64 +1,274 @@
 {
-  "last_updated": "2026-12-27T17:48:51",
-  "display_date": "27/12/2026 17:48",
+  "last_updated": "2026-12-28T22:00:19",
+  "display_date": "28/12/2026 22:00",
   "status": "Active",
   "epic_data": {
     "status": "Online",
-    "latency": "92ms",
+    "latency": "162ms",
     "current_games": [
       {
-        "title": "Monument Valley 3",
-        "description": "Monument Valley 3",
-        "image": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png",
-        "url": "https://store.epicgames.com/p/holidaysale-mysterygame12-2026",
-        "price": "0",
-        "start_date": "2026-12-27T16:00:00.000Z",
-        "end_date": "2026-12-28T16:00:00.000Z"
-      }
-    ],
-    "upcoming_games": [
-      {
-        "title": "Mystery Game 13 - Holiday Sale 2026",
-        "description": "Mystery Game 13 - Holiday Sale 2026",
-        "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+        "title": "Alien: Isolation",
+        "description": "Alien: Isolation",
+        "image": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg",
         "url": "https://store.epicgames.com/p/holidaysale-mysterygame13-2026",
         "price": "0",
         "start_date": "2026-12-28T16:00:00.000Z",
         "end_date": "2026-12-29T16:00:00.000Z"
       }
     ],
+    "upcoming_games": [
+      {
+        "title": "Mystery Game 14 - Holiday Sale 2026",
+        "description": "Mystery Game 14 - Holiday Sale 2026",
+        "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+        "url": "https://store.epicgames.com/p/holidaysale-mysterygame14-2026",
+        "price": "0",
+        "start_date": "2026-12-29T16:00:00.000Z",
+        "end_date": "2026-12-30T16:00:00.000Z"
+      }
+    ],
     "mystery_detected": true
   },
   "items": [
     {
-      "id": "https://store.epicgames.com/p/holidaysale-mysterygame12-2026",
-      "title": "GRÁTIS: Monument Valley 3",
-      "original_title": "Monument Valley 3",
-      "image": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png",
+      "id": "https://store.epicgames.com/p/holidaysale-mysterygame13-2026",
+      "title": "GRÁTIS: Alien: Isolation",
+      "original_title": "Alien: Isolation",
+      "image": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Free Games",
-      "date": "2026-12-27",
-      "summary": "Monument Valley 3",
-      "sources": [
-        "Epic Games Store"
-      ],
-      "url": "https://store.epicgames.com/p/holidaysale-mysterygame12-2026"
-    },
-    {
-      "id": "https://store.epicgames.com/p/holidaysale-mysterygame13-2026",
-      "title": "EM BREVE: Mystery Game 13 - Holiday Sale 2026",
-      "original_title": "Mystery Game 13 - Holiday Sale 2026",
-      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Release Date",
-      "date": "2026-12-27",
-      "summary": "Disponível gratuitamente a partir de 28/12. Mystery Game 13 - Holiday Sale 2026",
+      "date": "2026-12-28",
+      "summary": "Alien: Isolation",
       "sources": [
         "Epic Games Store"
       ],
       "url": "https://store.epicgames.com/p/holidaysale-mysterygame13-2026"
+    },
+    {
+      "id": "https://store.epicgames.com/p/holidaysale-mysterygame14-2026",
+      "title": "EM BREVE: Mystery Game 14 - Holiday Sale 2026",
+      "original_title": "Mystery Game 14 - Holiday Sale 2026",
+      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Release Date",
+      "date": "2026-12-28",
+      "summary": "Disponível gratuitamente a partir de 29/12. Mystery Game 14 - Holiday Sale 2026",
+      "sources": [
+        "Epic Games Store"
+      ],
+      "url": "https://store.epicgames.com/p/holidaysale-mysterygame14-2026"
+    },
+    {
+      "id": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
+      "title": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
+      "original_title": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
+      "image": "https://assetsio.gnwcdn.com/sony-ps5-discs.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-28",
+      "summary": " PlayStation UK has found itself corrected by its own returns policy after telling fans it's okay to throw away their PS5 boxes. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy"
+    },
+    {
+      "id": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
+      "title": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
+      "original_title": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
+      "image": "https://assetsio.gnwcdn.com/pokemon-winds-waves-starters.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Rumor",
+      "date": "2026-12-28",
+      "summary": " Game Freak has revealed development on Pokémon Winds and Waves is \"still going strong\" but did not firm up either game's existing 2027 window. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak"
+    },
+    {
+      "id": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
+      "title": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
+      "original_title": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
+      "image": "https://assetsio.gnwcdn.com/Screenshot-2026-08-15-at-12.15.57.png?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-28",
+      "summary": " It's happening: Kingdom Hearts 4 co-director Tai Yasue has confirmed that 2027 will be the year the hugely anticipated game will finally launch. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue"
+    },
+    {
+      "id": "https://www.eurogamer.net/zero-parades-for-dead-spies-best-of-2026",
+      "title": "My best gaming moment in 2026 was bullying a sweet old man in his home, via Zero Parades: For Dead Spies",
+      "original_title": "My best gaming moment in 2026 was bullying a sweet old man in his home, via Zero Parades: For Dead Spies",
+      "image": "https://assetsio.gnwcdn.com/zero-parades-face-wallpaper-cropped.png?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-28",
+      "summary": " As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Zero Parades: For Dead Spies takes a deliciously cruel turn, for Alexis Ong. ...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/zero-parades-for-dead-spies-best-of-2026"
+    },
+    {
+      "id": "https://www.techpowerup.com/356200/intel-to-remain-the-biggest-buyer-of-high-na-euv-systems-through-2029",
+      "title": "Intel to Remain the Biggest Buyer of High-NA EUV Systems Through 2029",
+      "original_title": "Intel to Remain the Biggest Buyer of High-NA EUV Systems Through 2029",
+      "image": "https://tpucdn.com/img/BzaIA0AeC9gghSu7_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-28",
+      "summary": "Intel is projected to remain the largest customer for ASML's High-NA EUV lithography systems through 2029, based on revenue recognition projections from the semiconductor research firm ProcessWindow. The schedule includes eight High-NA EUV systems fo...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356200/intel-to-remain-the-biggest-buyer-of-high-na-euv-systems-through-2029"
+    },
+    {
+      "id": "https://www.techpowerup.com/356191/asus-teases-new-wireless-rog-he-gaming-keyboard-for-ces-launch",
+      "title": "ASUS Teases New Wireless ROG HE Gaming Keyboard for CES Launch",
+      "original_title": "ASUS Teases New Wireless ROG HE Gaming Keyboard for CES Launch",
+      "image": "https://tpucdn.com/img/e9o9ZKgl7PNiHuKv_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-28",
+      "summary": "After proving that it could make a reasonably popular Hall effect gaming keyboard with the launch of the ROG Falchion Ace HFX gaming keyboard in 2025, the brand is apparently planning to release an update to the Hall effect keyboard at CES 2027. By t...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356191/asus-teases-new-wireless-rog-he-gaming-keyboard-for-ces-launch"
+    },
+    {
+      "id": "https://www.techpowerup.com/356199/epomaker-announces-the-th108-v2-pro-max",
+      "title": "(PR) Epomaker Announces the TH108 V2 Pro Max",
+      "original_title": "(PR) Epomaker Announces the TH108 V2 Pro Max",
+      "image": "https://tpucdn.com/img/RT6Zk25HruPssw11_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-28",
+      "summary": "Bringing a fresh perspective to the full-size mechanical keyboard, the TH108 V2 Pro Max combines an expansive smart display, distinctive aesthetics, and carefully tuned acoustics. It balances everyday functionality with personal expression, making th...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356199/epomaker-announces-the-th108-v2-pro-max"
+    },
+    {
+      "id": "https://www.techpowerup.com/356198/hyperaccel-to-showcase-samsung-4-nm-lpu-bertha-500-at-ces-2027",
+      "title": "(PR) HyperAccel to Showcase Samsung 4 nm LPU 'Bertha 500' at CES 2027",
+      "original_title": "(PR) HyperAccel to Showcase Samsung 4 nm LPU 'Bertha 500' at CES 2027",
+      "image": "https://tpucdn.com/img/ejxwTT2kbqHt19JQ_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-28",
+      "summary": "HyperAccel, an AI semiconductor startup specializing in Large Language Model (LLM) inference, today announced it will exhibit at CES 2027 in Las Vegas from January 6 to 9, joining KAIST at Eureka Park to showcase its flagship AI inference accelerator...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356198/hyperaccel-to-showcase-samsung-4-nm-lpu-bertha-500-at-ces-2027"
+    },
+    {
+      "id": "https://www.techpowerup.com/356197/pxn-teases-its-most-comprehensive-racing-and-flight-simulation-ecosystem-ahead-of-ces-2027",
+      "title": "(PR) PXN Teases Its Most Comprehensive Racing and Flight Simulation Ecosystem Ahead of CES 2027",
+      "original_title": "(PR) PXN Teases Its Most Comprehensive Racing and Flight Simulation Ecosystem Ahead of CES 2027",
+      "image": "https://tpucdn.com/img/zzu9KRVCGEWVDgYS_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-28",
+      "summary": "PXN, a brand specializing in integrated hardware and software for immersive simulation, today announces its participation at CES 2027, taking place January 6-9 at the Las Vegas Convention Center, Central Hall, Booth #20445. At CES 2027, PXN will show...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356197/pxn-teases-its-most-comprehensive-racing-and-flight-simulation-ecosystem-ahead-of-ces-2027"
+    },
+    {
+      "id": "https://www.techpowerup.com/356196/vzmore-debuts-ax9-max-gen-2-at-ces-2027-bringing-lpcamm2-memory-to-mini-pcs",
+      "title": "(PR) VZMORE Debuts AX9 Max Gen 2 at CES 2027, Bringing LPCAMM2 Memory to Mini PCs",
+      "original_title": "(PR) VZMORE Debuts AX9 Max Gen 2 at CES 2027, Bringing LPCAMM2 Memory to Mini PCs",
+      "image": "https://tpucdn.com/img/F5FMnyb7Z55CleSu_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-28",
+      "summary": "VZMORE will unveil the AX9 Max (Gen 2) at ShowStoppers @ CES 2027, a compact mini PC built around replaceable LPCAMM2 memory rather than traditional SO-DIMMs or soldered RAM. As one of the first mini PC brands to adopt the format, VZMORE is testing w...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356196/vzmore-debuts-ax9-max-gen-2-at-ces-2027-bringing-lpcamm2-memory-to-mini-pcs"
+    },
+    {
+      "id": "https://www.techpowerup.com/356194/ada-lovelace-unlocked-modders-enable-disabled-cuda-cores-on-nvidia-geforce-rtx-40-series",
+      "title": "\"Ada Lovelace\" Unlocked: Modders Enable Disabled CUDA Cores on NVIDIA GeForce RTX 40-Series",
+      "original_title": "\"Ada Lovelace\" Unlocked: Modders Enable Disabled CUDA Cores on NVIDIA GeForce RTX 40-Series",
+      "image": "https://tpucdn.com/img/fIK7K2MDRKKi1duv_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-28",
+      "summary": "A community project initially focused on removing AI compute restrictions from consumer-oriented \"Ada Lovelace\" GeForce RTX 40 series has evolved into a tool that unlocks disabled CUDA cores. Recent reports indicate that consumers are receiving a \"fr...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356194/ada-lovelace-unlocked-modders-enable-disabled-cuda-cores-on-nvidia-geforce-rtx-40-series"
+    },
+    {
+      "id": "https://www.techpowerup.com/356192/u-s-government-removes-cxmt-from-restricted-chinese-companies-list",
+      "title": "U.S. Government Removes CXMT from Restricted Chinese Companies List",
+      "original_title": "U.S. Government Removes CXMT from Restricted Chinese Companies List",
+      "image": "https://tpucdn.com/img/I7fOrWRcCkz4avuO_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-28",
+      "summary": "ChangXin Memory Technologies (CXMT) is officially being removed from the U.S. Government's list of Chinese Military Companies. According to documentation scheduled for official publication in the Federal Register tomorrow, CXMT is set to be removed f...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356192/u-s-government-removes-cxmt-from-restricted-chinese-companies-list"
+    },
+    {
+      "id": "https://www.techpowerup.com/356188/sk-hynix-explores-3d-dram-stacked-directly-on-compute-dies-as-hbm-successor",
+      "title": "SK hynix Explores 3D DRAM Stacked Directly on Compute Dies as HBM Successor",
+      "original_title": "SK hynix Explores 3D DRAM Stacked Directly on Compute Dies as HBM Successor",
+      "image": "https://tpucdn.com/img/Wzf3jlzDinoHv3fB_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-28",
+      "summary": "SK hynix has reportedly developed a successor to its high-bandwidth memory (HBM) technology. This new technology, called sHBM, involves a vertically stacked 3D DRAM placed directly on top of traditional compute dies, such as GPUs. The memory is inter...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356188/sk-hynix-explores-3d-dram-stacked-directly-on-compute-dies-as-hbm-successor"
+    },
+    {
+      "id": "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027",
+      "title": "(PR) ASRock Defines Tomorrow with Next-Generation Motherboards and Innovative PC Solutions at CES 2027",
+      "original_title": "(PR) ASRock Defines Tomorrow with Next-Generation Motherboards and Innovative PC Solutions at CES 2027",
+      "image": "https://tpucdn.com/img/wr9FvLkzDCK7oPyL_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-28",
+      "summary": "ASRock, the global leading manufacturer of motherboards, graphics cards, mini PCs, gaming monitors, power supply units, and AIO liquid coolers, will present its latest innovations at CES 2027. This year, ASRock will highlight its new generation of mo...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
     },
     {
       "id": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
@@ -76,70 +286,10 @@
       "url": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026"
     },
     {
-      "id": "https://www.techpowerup.com/356155/samsung-display-to-unveil-the-first-1-100hz-qd-oled-for-monitors-at-ces-2027",
-      "title": "(PR) Samsung Display to Unveil the First 1,100Hz QD-OLED for Monitors at CES 2027",
-      "original_title": "(PR) Samsung Display to Unveil the First 1,100Hz QD-OLED for Monitors at CES 2027",
-      "image": "https://tpucdn.com/img/HT7U4k16N4YatRnr_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-27",
-      "summary": "Samsung Display announced today that it will unveil a wide range of new QD-OLED products at CES 2027, held in Las Vegas in January. The lineup spans from a 27-inch model that refreshes the screen 1,100 times per second (1,100 Hz), the highest refresh...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356155/samsung-display-to-unveil-the-first-1-100hz-qd-oled-for-monitors-at-ces-2027"
-    },
-    {
-      "id": "https://www.techpowerup.com/356154/this-week-in-gaming-week-53",
-      "title": "This Week in Gaming (Week 53)",
-      "original_title": "This Week in Gaming (Week 53)",
-      "image": "https://tpucdn.com/img/vi20zgWVkplioE8b_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-27",
-      "summary": "Welcome to the last few days of 2026 and the first few days of 2027 and this week there won't be a major release, as there is none. We've managed to dig out a handful of games that might have some kind of appeal, but this is the slowest week of the y...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356154/this-week-in-gaming-week-53"
-    },
-    {
-      "id": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97",
-      "title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
-      "original_title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
-      "image": "https://tpucdn.com/img/KMGT3dU7395tPhAW_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-27",
-      "summary": "A gaming PC isn't ready to play until it has an operating system, and that license comes after the budget has already gone to the GPU, CPU, and case. To get the build running for less, consider a Microsoft Windows 11 Pro lifetime license. One payment...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97"
-    },
-    {
-      "id": "https://www.techpowerup.com/356145/microsofts-onedrive-and-sharepoint-team-now-codes-with-ai-agents",
-      "title": "Microsoft's OneDrive and SharePoint Team Now Codes With AI Agents",
-      "original_title": "Microsoft's OneDrive and SharePoint Team Now Codes With AI Agents",
-      "image": "https://tpucdn.com/img/R1cmTsSrEDVThHze_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-27",
-      "summary": "Microsoft recently revealed that its new Windows 11 Photos app was mostly built using AI, but it now looks like AI agents at Microsoft have been doing a lot more than that. Jeff Teper, the executive in charge of OneDrive and SharePoint, says on X tha...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356145/microsofts-onedrive-and-sharepoint-team-now-codes-with-ai-agents"
-    },
-    {
       "id": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
-      "title": "The 50 best games of 2026, ranked: 40-31",
-      "original_title": "The 50 best games of 2026, ranked: 40-31",
-      "image": "https://assetsio.gnwcdn.com/EG26_EOY_Header_40-31.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "title": "The 50 best games of 2026, ranked: 30-21",
+      "original_title": "The 50 best games of 2026, ranked: 30-21",
+      "image": "https://assetsio.gnwcdn.com/EG26_EOY_Header_30-21.jpg?width=690&quality=85&format=jpg&auto=webp",
       "source_count": 1,
       "reliability": "High",
       "category": "News",
@@ -164,111 +314,6 @@
         "Eurogamer"
       ],
       "url": "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026"
-    },
-    {
-      "id": "https://www.techpowerup.com/356144/anbernic-and-mangmi-handhelds-reportedly-ship-with-heavily-worn-storage-chips",
-      "title": "Anbernic and Mangmi Handhelds Reportedly Ship With Heavily Worn Storage Chips",
-      "original_title": "Anbernic and Mangmi Handhelds Reportedly Ship With Heavily Worn Storage Chips",
-      "image": "https://tpucdn.com/img/1lQiNAHS5PTB9oRG_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-26",
-      "summary": "Some Anbernic and Mangmi owners on Reddit say their brand-new handhelds came with storage chips that have already used up a good chunk of their rated life. That's quite odd for a handheld that's supposed to be brand new. It started with an Anbernic R...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356144/anbernic-and-mangmi-handhelds-reportedly-ship-with-heavily-worn-storage-chips"
-    },
-    {
-      "id": "https://www.techpowerup.com/356143/mechrevos-ces-teaser-hints-at-a-new-water-cooled-gaming-laptop",
-      "title": "Mechrevo's CES Teaser Hints at a New Water-Cooled Gaming Laptop",
-      "original_title": "Mechrevo's CES Teaser Hints at a New Water-Cooled Gaming Laptop",
-      "image": "https://tpucdn.com/img/xb1PyF8jbDg7YuA7_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-26",
-      "summary": "Chinese brand Machrevo posted a CES 2027 teaser showing the back of a gaming laptop with pink and cyan lighting along its rear edge. There are no name or specs in the teaser, but Weibo tech blogger Gucheng Hardware thinks it's the water-cooled 2027 Y...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356143/mechrevos-ces-teaser-hints-at-a-new-water-cooled-gaming-laptop"
-    },
-    {
-      "id": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99",
-      "title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
-      "original_title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
-      "image": "https://tpucdn.com/img/dIcWH1cyn0ua8Rf6_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-26",
-      "summary": "AI models differ in what they do well, so committing to one monthly plan means giving up what the others are good at. An alternative is AskAnyModel AI Pro, a browser workspace with more than 50 AI models, including GPT, Claude, Gemini, and Grok. You ...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99"
-    },
-    {
-      "id": "https://www.techpowerup.com/356142/take-two-applies-for-sixm-trademark-covering-multiplayer-mods-and-servers",
-      "title": "Take-Two Applies for \"SixM\" Trademark Covering Multiplayer Mods and Servers",
-      "original_title": "Take-Two Applies for \"SixM\" Trademark Covering Multiplayer Mods and Servers",
-      "image": "https://tpucdn.com/img/EOBr7EACeFuzi37a_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-26",
-      "summary": "As we have extensively covered before, the modding scene around GTA 6 has been pretty impressive to observe, even though GTA 6 has not even been officially confirmed for PC yet. Among those fan-made mods, many of them offer some kind of multiplayer e...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356142/take-two-applies-for-sixm-trademark-covering-multiplayer-mods-and-servers"
-    },
-    {
-      "id": "https://www.techpowerup.com/356139/steam-deck-sales-down-an-estimated-76-in-2026",
-      "title": "Steam Deck Sales Down an Estimated 76% in 2026",
-      "original_title": "Steam Deck Sales Down an Estimated 76% in 2026",
-      "image": "https://tpucdn.com/img/aovYdVbSzS9gLoB5_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-26",
-      "summary": "It looks like 2026 was a rough year for Steam Deck sales. Linux gaming site Boiling Steam estimates that Valve has moved roughly 270,000 units in 2026, compared with about 1.13 million in 2025. That works out to an estimated drop of around 76%, which...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356139/steam-deck-sales-down-an-estimated-76-in-2026"
-    },
-    {
-      "id": "https://www.techpowerup.com/356135/moore-threads-teases-new-gaming-gpu-with-50x-ray-tracing-performance-and-64-gb-vram",
-      "title": "Moore Threads Teases New Gaming GPU with 50x Ray Tracing Performance and 64 GB VRAM",
-      "original_title": "Moore Threads Teases New Gaming GPU with 50x Ray Tracing Performance and 64 GB VRAM",
-      "image": "https://tpucdn.com/img/5BF6hOz1AZnxCm1B_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-26",
-      "summary": "Chinese GPU maker Moore Threads is set to unveil a new gaming graphics card at the MUSA Developer Conference (MDC 2026) in Beijing, scheduled for December 29-30. The new GPU is promised to deliver significant performance improvements in ray tracing, ...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356135/moore-threads-teases-new-gaming-gpu-with-50x-ray-tracing-performance-and-64-gb-vram"
-    },
-    {
-      "id": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
-      "title": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
-      "original_title": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
-      "image": "https://assetsio.gnwcdn.com/ocarina-of-time-remake-5.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-25",
-      "summary": " Hello and Merry Christmas, and welcome to a special edition of our regular feature where we say a bit about the games we've been playing! This time, though, we're marking the holidays with something a bit different. With a bit of time off to relax a...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026"
     }
   ]
 }
