@@ -1,64 +1,274 @@
 {
-  "last_updated": "2026-12-29T19:39:29",
-  "display_date": "29/12/2026 19:39",
+  "last_updated": "2026-12-30T23:38:22",
+  "display_date": "30/12/2026 23:38",
   "status": "Active",
   "epic_data": {
     "status": "Online",
-    "latency": "395ms",
+    "latency": "414ms",
     "current_games": [
       {
-        "title": "The Survivalists",
-        "description": "The Survivalists",
-        "image": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png",
-        "url": "https://store.epicgames.com/p/holidaysale-mysterygame14-2026",
-        "price": "0",
-        "start_date": "2026-12-29T16:00:00.000Z",
-        "end_date": "2026-12-30T16:00:00.000Z"
-      }
-    ],
-    "upcoming_games": [
-      {
-        "title": "Mystery Game 15 - Holiday Sale 2026",
-        "description": "Mystery Game 15 - Holiday Sale 2026",
-        "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+        "title": "Another Crab's Treasure",
+        "description": "Another Crab's Treasure",
+        "image": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
         "url": "https://store.epicgames.com/p/holidaysale-mysterygame15-2026",
         "price": "0",
         "start_date": "2026-12-30T16:00:00.000Z",
         "end_date": "2026-12-31T16:00:00.000Z"
       }
     ],
+    "upcoming_games": [
+      {
+        "title": "Mystery Game 16 - Holiday Sale 2026",
+        "description": "Mystery Game 16 - Holiday Sale 2026",
+        "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+        "url": "https://store.epicgames.com/p/holidaysale-mysterygame16-2026",
+        "price": "0",
+        "start_date": "2026-12-31T16:00:00.000Z",
+        "end_date": "2027-01-07T16:00:00.000Z"
+      }
+    ],
     "mystery_detected": true
   },
   "items": [
     {
-      "id": "https://store.epicgames.com/p/holidaysale-mysterygame14-2026",
-      "title": "GRÁTIS: The Survivalists",
-      "original_title": "The Survivalists",
-      "image": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png",
+      "id": "https://store.epicgames.com/p/holidaysale-mysterygame15-2026",
+      "title": "GRÁTIS: Another Crab's Treasure",
+      "original_title": "Another Crab's Treasure",
+      "image": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Free Games",
-      "date": "2026-12-29",
-      "summary": "The Survivalists",
-      "sources": [
-        "Epic Games Store"
-      ],
-      "url": "https://store.epicgames.com/p/holidaysale-mysterygame14-2026"
-    },
-    {
-      "id": "https://store.epicgames.com/p/holidaysale-mysterygame15-2026",
-      "title": "EM BREVE: Mystery Game 15 - Holiday Sale 2026",
-      "original_title": "Mystery Game 15 - Holiday Sale 2026",
-      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Release Date",
-      "date": "2026-12-29",
-      "summary": "Disponível gratuitamente a partir de 30/12. Mystery Game 15 - Holiday Sale 2026",
+      "date": "2026-12-30",
+      "summary": "Another Crab's Treasure",
       "sources": [
         "Epic Games Store"
       ],
       "url": "https://store.epicgames.com/p/holidaysale-mysterygame15-2026"
+    },
+    {
+      "id": "https://store.epicgames.com/p/holidaysale-mysterygame16-2026",
+      "title": "EM BREVE: Mystery Game 16 - Holiday Sale 2026",
+      "original_title": "Mystery Game 16 - Holiday Sale 2026",
+      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Release Date",
+      "date": "2026-12-30",
+      "summary": "Disponível gratuitamente a partir de 31/12. Mystery Game 16 - Holiday Sale 2026",
+      "sources": [
+        "Epic Games Store"
+      ],
+      "url": "https://store.epicgames.com/p/holidaysale-mysterygame16-2026"
+    },
+    {
+      "id": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+      "title": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
+      "original_title": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
+      "image": "https://assetsio.gnwcdn.com/warhammer-40k-dark-heresy_rowA3Iz.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-30",
+      "summary": " Owlcat Games has delayed Warhammer 40,000: Dark Heresy by four weeks. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027"
+    },
+    {
+      "id": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
+      "title": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
+      "original_title": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
+      "image": "https://assetsio.gnwcdn.com/PS5_on-blue-background.png?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-30",
+      "summary": " If you have a PlayStation account, Sony can now use your personal information to help develop and train AI, and there's no dedicated way to opt out. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data"
+    },
+    {
+      "id": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
+      "title": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
+      "original_title": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
+      "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-30-at-14.44.12.png?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-30",
+      "summary": " Valve's Best of 2026 list shows that Steam players spent much of 2026 going back to older games. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers"
+    },
+    {
+      "id": "https://www.eurogamer.net/queens-domain-best-of-2026",
+      "title": "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
+      "original_title": "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
+      "image": "https://assetsio.gnwcdn.com/queens-domain-header-best-2026-no-logo.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-30",
+      "summary": " As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Matt explores an island and finds a hole that flips everything on its head in...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/queens-domain-best-of-2026"
+    },
+    {
+      "id": "https://www.techpowerup.com/356274/warhammer-40-000-dark-heresy-delayed-for-further-polish-and-potential-multi-platform-launch",
+      "title": "Warhammer 40,000: Dark Heresy Delayed for Further Polish and Potential Multi-Platform Launch",
+      "original_title": "Warhammer 40,000: Dark Heresy Delayed for Further Polish and Potential Multi-Platform Launch",
+      "image": "https://tpucdn.com/img/ZQUu7gvivXo2Mvcn_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-30",
+      "summary": "Warhammer 40,000: Dark Heresy is an upcoming CRPG from Owlcat Games, the same studio behind the upcoming The Expanse: Osiris Reborn. Dark Heresy was originally meant to launch on January 28, 2027, but that launch has been moved up to 25 February. Owl...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356274/warhammer-40-000-dark-heresy-delayed-for-further-polish-and-potential-multi-platform-launch"
+    },
+    {
+      "id": "https://www.techpowerup.com/356276/nvidia-gtx-1650-gets-its-disabled-rt-and-tensor-cores-back-through-a-free-tool",
+      "title": "NVIDIA GTX 1650 Gets Its Disabled RT and Tensor Cores Back Through a Free Tool",
+      "original_title": "NVIDIA GTX 1650 Gets Its Disabled RT and Tensor Cores Back Through a Free Tool",
+      "image": "https://tpucdn.com/img/26Ak1T0JUmbmz9BY_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-30",
+      "summary": "The humble GTX 1650 was never meant for ray tracing or DLSS, at least not officially. It could still run them, but not at any useable frame rate because it lacks dedicated RT and Tensor cores. However, one owner's card now runs both far better than i...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356276/nvidia-gtx-1650-gets-its-disabled-rt-and-tensor-cores-back-through-a-free-tool"
+    },
+    {
+      "id": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97",
+      "title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
+      "original_title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
+      "image": "https://tpucdn.com/img/KMGT3dU7395tPhAW_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-30",
+      "summary": "A gaming PC isn't ready to play until it has an operating system, and that license comes after the budget has already gone to the GPU, CPU, and case. To get the build running for less, consider a Microsoft Windows 11 Pro lifetime license. One payment...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97"
+    },
+    {
+      "id": "https://www.techpowerup.com/356272/open-source-nvidia-nouveu-drivers-on-linux-reach-60-performance-parity-with-proprietary-counterparts",
+      "title": "Open-Source NVIDIA Nouveu Drivers on Linux Reach 60% Performance Parity with Proprietary Counterparts",
+      "original_title": "Open-Source NVIDIA Nouveu Drivers on Linux Reach 60% Performance Parity with Proprietary Counterparts",
+      "image": "https://tpucdn.com/img/Y1jBVCmbe3BvtAkb_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-30",
+      "summary": "One of the pain-points for NVIDIA users on Linux is the lack of open-source drivers, which prevents drivers from being packaged directly in the Linux kernel like AMD and Intel's Mesa drivers are. This situation has prompted the creation of NVIDIA Nou...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356272/open-source-nvidia-nouveu-drivers-on-linux-reach-60-performance-parity-with-proprietary-counterparts"
+    },
+    {
+      "id": "https://www.techpowerup.com/356270/sony-ps6-apus-spotted-in-recent-rdna-5-drivers-suggest-hardware-testing-well-underway",
+      "title": "Sony PS6 APUs Spotted in Recent RDNA 5 Drivers Suggest Hardware Testing Well Underway",
+      "original_title": "Sony PS6 APUs Spotted in Recent RDNA 5 Drivers Suggest Hardware Testing Well Underway",
+      "image": "https://tpucdn.com/img/rGwr25HCZXDGEJoO_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-30",
+      "summary": "While recent reports out of Sony suggest that the console maker is in no rush to release the PS6, it appears as though hardware testing for the upcoming gaming console generation is proceeding at an expected rate anyway. According to users on the Ana...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356270/sony-ps6-apus-spotted-in-recent-rdna-5-drivers-suggest-hardware-testing-well-underway"
+    },
+    {
+      "id": "https://www.techpowerup.com/354975/chosfox-teases-geonix-plus-50-wireless-mechanical-keyboard-with-unorthodox-ortholinear-and-row-staggered-layouts",
+      "title": "Chosfox Teases Geonix Plus: 50% Wireless Mechanical Keyboard With Unorthodox Ortholinear and Row-Staggered Layouts",
+      "original_title": "Chosfox Teases Geonix Plus: 50% Wireless Mechanical Keyboard With Unorthodox Ortholinear and Row-Staggered Layouts",
+      "image": "https://tpucdn.com/img/Pn9sHhj6bJwBQvK5_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-30",
+      "summary": "Chosfox, the maker of the Geonix keyboard, which was arguably one of the keyboards that helped kickstart interest in modern 40% and ortholinear keyboards, has just confirmed that it will launch the Geonix Plus, a new, larger version of the original G...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/354975/chosfox-teases-geonix-plus-50-wireless-mechanical-keyboard-with-unorthodox-ortholinear-and-row-staggered-layouts"
+    },
+    {
+      "id": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99",
+      "title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
+      "original_title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
+      "image": "https://tpucdn.com/img/dIcWH1cyn0ua8Rf6_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-30",
+      "summary": "AI models differ in what they do well, so committing to one monthly plan means giving up what the others are good at. An alternative is AskAnyModel AI Pro, a browser workspace with more than 50 AI models, including GPT, Claude, Gemini, and Grok. You ...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99"
+    },
+    {
+      "id": "https://www.techpowerup.com/356268/indies-and-old-games-continued-to-be-the-steam-decks-most-popular-games-in-2026",
+      "title": "Indies and Old Games Continued To Be the Steam Deck's Most Popular Games in 2026",
+      "original_title": "Indies and Old Games Continued To Be the Steam Deck's Most Popular Games in 2026",
+      "image": "https://tpucdn.com/img/ROAR2EBKaDk5eExQ_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-30",
+      "summary": "The Steam Deck has always had a bit of a reputation for being a backlog killer and an indie and retro game console, and this year's official Steam Deck Top Played games list reinforces that notion, with eight of the top-10 most played games on the St...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356268/indies-and-old-games-continued-to-be-the-steam-decks-most-popular-games-in-2026"
+    },
+    {
+      "id": "https://www.techpowerup.com/356269/intel-nova-lake-s-and-amd-zen-6-desktop-cpus-could-get-npu-overclocking",
+      "title": "Intel \"Nova Lake-S\" and AMD \"Zen 6\" Desktop CPUs Could Get NPU Overclocking",
+      "original_title": "Intel \"Nova Lake-S\" and AMD \"Zen 6\" Desktop CPUs Could Get NPU Overclocking",
+      "image": "https://tpucdn.com/img/GAH2EuY38O0DdDFy_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-30",
+      "summary": "Intel's upcoming \"Nova Lake-S\" desktop processors are ready for launch, but the expected CES 2027 show is still a few days away. Popular leaker Jaykihn is sharing more information about the configuration Intel will offer. Reportedly, the Neural Proce...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356269/intel-nova-lake-s-and-amd-zen-6-desktop-cpus-could-get-npu-overclocking"
+    },
+    {
+      "id": "https://www.techpowerup.com/356265/crimson-desert-was-steams-top-grossing-new-game-for-2026",
+      "title": "Crimson Desert Was Steam's Top-Grossing New Game for 2026",
+      "original_title": "Crimson Desert Was Steam's Top-Grossing New Game for 2026",
+      "image": "https://tpucdn.com/img/aTLUyTUcQArmaAOu_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-30",
+      "summary": "2026 has been a busy year for game releases, with hits like Pragmata, Forza Horizon 6, 007 First Light, and Subnautica 2, to name but a few. However, it seems as though Crimson Desert has come out on top, according to data from GameSensor. It is esti...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356265/crimson-desert-was-steams-top-grossing-new-game-for-2026"
     },
     {
       "id": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
@@ -121,156 +331,6 @@
       "url": "https://www.eurogamer.net/gta-6-best-of-2026"
     },
     {
-      "id": "https://www.techpowerup.com/356230/roblox-games-exposed-players-to-alleged-rce-vulnerability",
-      "title": "Roblox Games Exposed Players to Alleged RCE Vulnerability",
-      "original_title": "Roblox Games Exposed Players to Alleged RCE Vulnerability",
-      "image": "https://tpucdn.com/img/vmQoHVJFrJDHU37g_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-29",
-      "summary": "Not even two weeks ago, Roblox was accused in a lawsuit by the FTC of failing to protect its underage users from predators and potentially harmful material, and now, it appears as though the gaming platform may have been exposing its users to a remot...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356230/roblox-games-exposed-players-to-alleged-rce-vulnerability"
-    },
-    {
-      "id": "https://www.techpowerup.com/356233/xbox-introduces-the-lunar-new-year-special-edition-controller",
-      "title": "(PR) Xbox Introduces the Lunar New Year Special Edition Controller",
-      "original_title": "(PR) Xbox Introduces the Lunar New Year Special Edition Controller",
-      "image": "https://tpucdn.com/img/J1xESWQKQFGweO4d_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-29",
-      "summary": "The Breaker Series started with three. Now it's time to meet the fourth and final member of the lineup: the XBOX Wireless Controller - Lunar New Year Special Edition. To celebrate Lunar New Year in red and gold, this controller pairs vibrant reds wit...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356233/xbox-introduces-the-lunar-new-year-special-edition-controller"
-    },
-    {
-      "id": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97",
-      "title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
-      "original_title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
-      "image": "https://tpucdn.com/img/KMGT3dU7395tPhAW_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-29",
-      "summary": "A gaming PC isn't ready to play until it has an operating system, and that license comes after the budget has already gone to the GPU, CPU, and case. To get the build running for less, consider a Microsoft Windows 11 Pro lifetime license. One payment...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97"
-    },
-    {
-      "id": "https://www.techpowerup.com/356229/intel-explorer-island-data-center-gpu-reportedly-jumps-to-xe5-could-arrive-in-2028",
-      "title": "Intel \"Explorer Island\" Data Center GPU Reportedly Jumps to Xe5, Could Arrive in 2028",
-      "original_title": "Intel \"Explorer Island\" Data Center GPU Reportedly Jumps to Xe5, Could Arrive in 2028",
-      "image": "https://tpucdn.com/img/sauiLrrAdA6h3jea_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-29",
-      "summary": "According to information from leaker Jaykihn, Intel's GPU IP roadmap suggests that the company's data center GPUs might skip from Xe3P directly to Xe5. Reportedly, the company is working on \"Explorer Island,\" an accelerator using the new architecture...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356229/intel-explorer-island-data-center-gpu-reportedly-jumps-to-xe5-could-arrive-in-2028"
-    },
-    {
-      "id": "https://www.techpowerup.com/356221/wooting-announces-100he-full-size-gaming-keyboard-coming-in-2027",
-      "title": "Wooting Announces 100HE Full Size Gaming Keyboard Coming in 2027",
-      "original_title": "Wooting Announces 100HE Full Size Gaming Keyboard Coming in 2027",
-      "image": "https://tpucdn.com/img/UJpxq62zV5OBSWTz_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-29",
-      "summary": "Wooting's release of the 80HE in 2024 marked its return to larger form factors after a long stint on the 60HE, and it seems as though, after returning to update the 60HE with a V2, the brand is going back to its roots, announcing the 100HE in a recen...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356221/wooting-announces-100he-full-size-gaming-keyboard-coming-in-2027"
-    },
-    {
-      "id": "https://www.techpowerup.com/356225/yunzii-launches-b104-full-size-wireless-mechanical-keyboard",
-      "title": "Yunzii Launches B104 Full-Size Wireless Mechanical Keyboard",
-      "original_title": "Yunzii Launches B104 Full-Size Wireless Mechanical Keyboard",
-      "image": "https://tpucdn.com/img/XyZf6wWtqp3oPafe_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-29",
-      "summary": "Yunzii has introduced the B104, a full-size wireless mechanical keyboard with QMK and VIA support, hot-swappable switches, and tri-mode connectivity. Full-size mechanical keyboards have become less common in recent years as many users have shifted to...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356225/yunzii-launches-b104-full-size-wireless-mechanical-keyboard"
-    },
-    {
-      "id": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99",
-      "title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
-      "original_title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
-      "image": "https://tpucdn.com/img/dIcWH1cyn0ua8Rf6_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-29",
-      "summary": "AI models differ in what they do well, so committing to one monthly plan means giving up what the others are good at. An alternative is AskAnyModel AI Pro, a browser workspace with more than 50 AI models, including GPT, Claude, Gemini, and Grok. You ...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99"
-    },
-    {
-      "id": "https://www.techpowerup.com/356227/pulsar-gaming-gears-announces-ces-2027-participation",
-      "title": "(PR) Pulsar Gaming Gears Announces CES 2027 Participation",
-      "original_title": "(PR) Pulsar Gaming Gears Announces CES 2027 Participation",
-      "image": "https://tpucdn.com/img/aBpG1K7VKsxi2tFa_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-29",
-      "summary": "Pulsar Gaming Gears (AplusX Inc.), a developer of high-performance esports gear, today announced that it will take part in CES 2027, held in Las Vegas from January 6 to 9, 2027. The brand will host a private showroom at the Venetian Tower, Suite 29-3...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356227/pulsar-gaming-gears-announces-ces-2027-participation"
-    },
-    {
-      "id": "https://www.techpowerup.com/356222/d-link-expands-5g-and-4g-mobile-hotspot-range-as-ai-fuels-cybersecurity-concerns",
-      "title": "(PR) D-Link Expands 5G and 4G Mobile Hotspot Range as AI Fuels Cybersecurity Concerns",
-      "original_title": "(PR) D-Link Expands 5G and 4G Mobile Hotspot Range as AI Fuels Cybersecurity Concerns",
-      "image": "https://tpucdn.com/img/admzZkcY0IVe5E9D_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-29",
-      "summary": "D-Link Corporation (TWSE: 2332) today announced the expansion of its 5G and 4G mobile hotspot range with the F509 and DWR-933W for people working and traveling over the festive season. They join the models D-Link introduced in 2025, including the F53...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356222/d-link-expands-5g-and-4g-mobile-hotspot-range-as-ai-fuels-cybersecurity-concerns"
-    },
-    {
-      "id": "https://www.techpowerup.com/356219/other-world-computing-owc-to-showcase-range-of-storage-data-management-connectivity-performance-and-expansion-solutions-at-ces",
-      "title": "(PR) Other World Computing (OWC) to Showcase Range of Storage, Data Management, Connectivity, Performance, and Expansion Solutions at CES",
-      "original_title": "(PR) Other World Computing (OWC) to Showcase Range of Storage, Data Management, Connectivity, Performance, and Expansion Solutions at CES",
-      "image": "https://tpucdn.com/img/YRHS8SJixkFRkVcA_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-29",
-      "summary": "Other World Computing (OWC), a trusted leader in high-performance storage, memory, connectivity, software, and accessories that empower creative and business professionals to maximize performance, enhance reliability, and streamline workflows, today ...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356219/other-world-computing-owc-to-showcase-range-of-storage-data-management-connectivity-performance-and-expansion-solutions-at-ces"
-    },
-    {
       "id": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
       "title": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
       "original_title": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
@@ -299,51 +359,6 @@
         "Eurogamer"
       ],
       "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak"
-    },
-    {
-      "id": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
-      "title": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
-      "original_title": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
-      "image": "https://assetsio.gnwcdn.com/Screenshot-2026-08-15-at-12.15.57.png?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-28",
-      "summary": " It's happening: Kingdom Hearts 4 co-director Tai Yasue has confirmed that 2027 will be the year the hugely anticipated game will finally launch. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue"
-    },
-    {
-      "id": "https://www.eurogamer.net/zero-parades-for-dead-spies-best-of-2026",
-      "title": "My best gaming moment in 2026 was bullying a sweet old man in his home, via Zero Parades: For Dead Spies",
-      "original_title": "My best gaming moment in 2026 was bullying a sweet old man in his home, via Zero Parades: For Dead Spies",
-      "image": "https://assetsio.gnwcdn.com/zero-parades-face-wallpaper-cropped.png?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-28",
-      "summary": " As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Zero Parades: For Dead Spies takes a deliciously cruel turn, for Alexis Ong. ...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/zero-parades-for-dead-spies-best-of-2026"
-    },
-    {
-      "id": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
-      "title": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever",
-      "original_title": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever",
-      "image": "https://assetsio.gnwcdn.com/best-of-2026-header-onimusha.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-27",
-      "summary": " As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Sherif has perhaps the fight of his life in Onimusha: Way of the Sword. Read ...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026"
     }
   ]
 }
