@@ -1,64 +1,294 @@
 {
-  "last_updated": "2026-12-30T23:38:22",
-  "display_date": "30/12/2026 23:38",
+  "last_updated": "2026-12-31T19:32:46",
+  "display_date": "31/12/2026 19:32",
   "status": "Active",
   "epic_data": {
     "status": "Online",
-    "latency": "414ms",
+    "latency": "117ms",
     "current_games": [
       {
-        "title": "Another Crab's Treasure",
-        "description": "Another Crab's Treasure",
-        "image": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
-        "url": "https://store.epicgames.com/p/holidaysale-mysterygame15-2026",
-        "price": "0",
-        "start_date": "2026-12-30T16:00:00.000Z",
-        "end_date": "2026-12-31T16:00:00.000Z"
-      }
-    ],
-    "upcoming_games": [
-      {
-        "title": "Mystery Game 16 - Holiday Sale 2026",
-        "description": "Mystery Game 16 - Holiday Sale 2026",
-        "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+        "title": "PAYDAY 3",
+        "description": "PAYDAY 3",
+        "image": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg",
         "url": "https://store.epicgames.com/p/holidaysale-mysterygame16-2026",
         "price": "0",
         "start_date": "2026-12-31T16:00:00.000Z",
         "end_date": "2027-01-07T16:00:00.000Z"
       }
     ],
-    "mystery_detected": true
+    "upcoming_games": [],
+    "mystery_detected": false
   },
   "items": [
     {
-      "id": "https://store.epicgames.com/p/holidaysale-mysterygame15-2026",
-      "title": "GRÁTIS: Another Crab's Treasure",
-      "original_title": "Another Crab's Treasure",
-      "image": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
+      "id": "https://store.epicgames.com/p/holidaysale-mysterygame16-2026",
+      "title": "GRÁTIS: PAYDAY 3",
+      "original_title": "PAYDAY 3",
+      "image": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg",
       "source_count": 1,
       "reliability": "High",
       "category": "Free Games",
-      "date": "2026-12-30",
-      "summary": "Another Crab's Treasure",
-      "sources": [
-        "Epic Games Store"
-      ],
-      "url": "https://store.epicgames.com/p/holidaysale-mysterygame15-2026"
-    },
-    {
-      "id": "https://store.epicgames.com/p/holidaysale-mysterygame16-2026",
-      "title": "EM BREVE: Mystery Game 16 - Holiday Sale 2026",
-      "original_title": "Mystery Game 16 - Holiday Sale 2026",
-      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Release Date",
-      "date": "2026-12-30",
-      "summary": "Disponível gratuitamente a partir de 31/12. Mystery Game 16 - Holiday Sale 2026",
+      "date": "2026-12-31",
+      "summary": "PAYDAY 3",
       "sources": [
         "Epic Games Store"
       ],
       "url": "https://store.epicgames.com/p/holidaysale-mysterygame16-2026"
+    },
+    {
+      "id": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
+      "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
+      "original_title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
+      "image": "https://assetsio.gnwcdn.com/gta-6-jason-and-lucia-clubbing.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-31",
+      "summary": " GTA 6 has reportedly sold more than 65 million copies since launch. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea"
+    },
+    {
+      "id": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
+      "title": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release",
+      "original_title": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release",
+      "image": "https://assetsio.gnwcdn.com/metro-2039_qZB5f9I.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-31",
+      "summary": " Russia has declared Metro 2039 developer 4A Games an \"undesirable\" organisation. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation"
+    },
+    {
+      "id": "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith",
+      "title": "Stalker 2's next chapter teased in cryptic New Year video pointing to 2027",
+      "original_title": "Stalker 2's next chapter teased in cryptic New Year video pointing to 2027",
+      "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-31-at-15.01.50.png?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-31",
+      "summary": " GSC Game World has released a cryptic New Year teaser for Stalker 2: Heart of Chornobyl, offering a glimpse of the game's next chapter. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith"
+    },
+    {
+      "id": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
+      "title": "Warren Spector's Thick as Thieves goes open source now that development has ended",
+      "original_title": "Warren Spector's Thick as Thieves goes open source now that development has ended",
+      "image": "https://assetsio.gnwcdn.com/thick-as-thieves-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-31",
+      "summary": " Warren Spector's stealth heist game Thick as Thieves has gone open source now developer OtherSide Entertainment has ended active development. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside"
+    },
+    {
+      "id": "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
+      "title": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI",
+      "original_title": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI",
+      "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-31-at-14.07.44.png?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-31",
+      "summary": " Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG prototype on his own using AI and Unreal Engine. Read more...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg"
+    },
+    {
+      "id": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
+      "title": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special",
+      "original_title": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special",
+      "image": "https://assetsio.gnwcdn.com/eurogamer-best-of-2026-gta6-dev-car-no-logo.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-31",
+      "summary": " So there you have it! GTA 6 is Eurogamer's game of the year. It's a stellar achievement: a video game as impossibly vast and deep as it is brilliant. Or as we wrote when it took the top spot on our 2026 list, \"GTA 6 is astounding because it's so man...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special"
+    },
+    {
+      "id": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
+      "title": "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
+      "original_title": "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
+      "image": "https://assetsio.gnwcdn.com/gta-6-jason-and-lucia-clubbing.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "News",
+      "date": "2026-12-31",
+      "summary": " Here's a Grand Theft Auto 6 anecdote that never made it into the review: at some point, deep into the game's fourth chapter, I successfully robbed a bank vault – although this was a very temporary kind of success. After tailing the armoured van to t...",
+      "sources": [
+        "Eurogamer"
+      ],
+      "url": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind"
+    },
+    {
+      "id": "https://www.techpowerup.com/356297/warframe-design-director-hints-at-weird-and-challenging-plans-in-2027",
+      "title": "Warframe Design Director Hints at \"Weird and Challenging Plans\" in 2027",
+      "original_title": "Warframe Design Director Hints at \"Weird and Challenging Plans\" in 2027",
+      "image": "https://tpucdn.com/img/c4EXFUAi6iAZPHNv_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-31",
+      "summary": "Warframe has been around for over a decade, and, as you'd expect from a game that's been around that long, it has been through a number of different eras. The latest iteration of Warframe has seen damage numbers skyrocket, with new warframes being ad...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356297/warframe-design-director-hints-at-weird-and-challenging-plans-in-2027"
+    },
+    {
+      "id": "https://www.techpowerup.com/356296/atk-gear-teases-aimlabs-collaboration-following-corsair-purevector-launch-in-2026",
+      "title": "ATK Gear Teases Aimlabs Collaboration Following Corsair PureVector Launch in 2026",
+      "original_title": "ATK Gear Teases Aimlabs Collaboration Following Corsair PureVector Launch in 2026",
+      "image": "https://tpucdn.com/img/neKJJU4BQKp7fFz6_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-31",
+      "summary": "In October 2026, Aimlabs partnered with Corsair to release the Sabre V3 PureVector mouse series, which claimed to personalize players' gaming mouse DPI according to their Aimlabs scores and data—although this feature's actual usability and value was ...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356296/atk-gear-teases-aimlabs-collaboration-following-corsair-purevector-launch-in-2026"
+    },
+    {
+      "id": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97",
+      "title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
+      "original_title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
+      "image": "https://tpucdn.com/img/KMGT3dU7395tPhAW_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-31",
+      "summary": "A gaming PC isn't ready to play until it has an operating system, and that license comes after the budget has already gone to the GPU, CPU, and case. To get the build running for less, consider a Microsoft Windows 11 Pro lifetime license. One payment...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97"
+    },
+    {
+      "id": "https://www.techpowerup.com/356295/intel-arc-b580-linux-driver-improvements-boosted-performance-by-55-in-2026",
+      "title": "Intel Arc B580 Linux Driver Improvements Boosted Performance By 55% in 2026",
+      "original_title": "Intel Arc B580 Linux Driver Improvements Boosted Performance By 55% in 2026",
+      "image": "https://tpucdn.com/img/1CqMW9AnDrdZfaKA_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-31",
+      "summary": "We've previously reported on Intel's Arc B580 Linux drivers gradually improving performance since the GPU's initial launch, and it seems as though that trend has continued in the ensuing months. Most recently, Phoronix conducted end-of-year testing t...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356295/intel-arc-b580-linux-driver-improvements-boosted-performance-by-55-in-2026"
+    },
+    {
+      "id": "https://www.techpowerup.com/356294/co-op-stealth-game-thick-as-thieves-goes-open-source-just-7-months-after-launch",
+      "title": "Co-Op Stealth Game \"Thick As Thieves\" Goes Open-Source Just 7 Months After Launch",
+      "original_title": "Co-Op Stealth Game \"Thick As Thieves\" Goes Open-Source Just 7 Months After Launch",
+      "image": "https://tpucdn.com/img/GHUXQwV3SR7K0xH3_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-31",
+      "summary": "Thick As Thieves, a stealth heist game from OtherSide Entertainment—lead by Warren Spector, of Deus Ex fame—that launched in May 2026, just launched as an open-source project, after the studio behind the game announced in August that it would be tran...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356294/co-op-stealth-game-thick-as-thieves-goes-open-source-just-7-months-after-launch"
+    },
+    {
+      "id": "https://www.techpowerup.com/356293/next-gen-halo-game-details-revealed-in-activision-job-listings",
+      "title": "Next-Gen Halo Game Details Revealed in Activision Job Listings",
+      "original_title": "Next-Gen Halo Game Details Revealed in Activision Job Listings",
+      "image": "https://tpucdn.com/img/9zlnQiHssWFUcjRU_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-31",
+      "summary": "Following the announcement that Activision would be taking over the Halo game franchise from Halo Studios, it was announced that the Call of Duty studio was spinning up an entirely new game studio, Methodical Games, to handle the Halo franchise. It w...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356293/next-gen-halo-game-details-revealed-in-activision-job-listings"
+    },
+    {
+      "id": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99",
+      "title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
+      "original_title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
+      "image": "https://tpucdn.com/img/dIcWH1cyn0ua8Rf6_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-31",
+      "summary": "AI models differ in what they do well, so committing to one monthly plan means giving up what the others are good at. An alternative is AskAnyModel AI Pro, a browser workspace with more than 50 AI models, including GPT, Claude, Gemini, and Grok. You ...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99"
+    },
+    {
+      "id": "https://www.techpowerup.com/356292/amd-rdna-5-could-pack-up-to-192-cus-in-flagship-gpu",
+      "title": "AMD RDNA 5 Could Pack Up To 192 CUs in Flagship GPU",
+      "original_title": "AMD RDNA 5 Could Pack Up To 192 CUs in Flagship GPU",
+      "image": "https://tpucdn.com/img/TrYT5uQLMdDts6Db_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-31",
+      "summary": "We recently reported on mentions of a potential PS6 APU in an AMD driver, leading to the conclusion that AMD and Sony may already be deep in hardware testing for the upcoming game console. Now, another driver inclusion, this time in Adrenalin version...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356292/amd-rdna-5-could-pack-up-to-192-cus-in-flagship-gpu"
+    },
+    {
+      "id": "https://www.techpowerup.com/356284/used-ddr4-memory-prices-plummet-in-china-some-modules-down-over-70",
+      "title": "Used DDR4 Memory Prices Plummet in China, Some Modules Down Over 70%",
+      "original_title": "Used DDR4 Memory Prices Plummet in China, Some Modules Down Over 70%",
+      "image": "https://tpucdn.com/img/z4ivANCRd4pjvow9_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-31",
+      "summary": "Memory prices on China's largest electronics street have plummeted to new lows compared to this year's peak. In December, Huaqiangbei street in Shenzhen's Futian District, known as China's biggest electronics street, has seen a sharp decline in memor...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356284/used-ddr4-memory-prices-plummet-in-china-some-modules-down-over-70"
+    },
+    {
+      "id": "https://www.techpowerup.com/356279/former-playstation-boss-confirms-console-wars-were-a-lot-of-theater",
+      "title": "Former PlayStation Boss Confirms Console Wars Were \"a Lot of Theater\"",
+      "original_title": "Former PlayStation Boss Confirms Console Wars Were \"a Lot of Theater\"",
+      "image": "https://tpucdn.com/img/ryR7YyT8yZh8hiY8_thm.jpg",
+      "source_count": 1,
+      "reliability": "High",
+      "category": "Hardware",
+      "date": "2026-12-31",
+      "summary": "If you've been online in gaming spaces for any length of time, you've seen the back and forth arguments about PlayStation, Xbox, and even Nintendo, but, as many have been saying for a while now, it turns out that the console wars, as they have come t...",
+      "sources": [
+        "TechPowerUp"
+      ],
+      "url": "https://www.techpowerup.com/356279/former-playstation-boss-confirms-console-wars-were-a-lot-of-theater"
     },
     {
       "id": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
@@ -104,261 +334,6 @@
         "Eurogamer"
       ],
       "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers"
-    },
-    {
-      "id": "https://www.eurogamer.net/queens-domain-best-of-2026",
-      "title": "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
-      "original_title": "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
-      "image": "https://assetsio.gnwcdn.com/queens-domain-header-best-2026-no-logo.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-30",
-      "summary": " As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Matt explores an island and finds a hole that flips everything on its head in...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/queens-domain-best-of-2026"
-    },
-    {
-      "id": "https://www.techpowerup.com/356274/warhammer-40-000-dark-heresy-delayed-for-further-polish-and-potential-multi-platform-launch",
-      "title": "Warhammer 40,000: Dark Heresy Delayed for Further Polish and Potential Multi-Platform Launch",
-      "original_title": "Warhammer 40,000: Dark Heresy Delayed for Further Polish and Potential Multi-Platform Launch",
-      "image": "https://tpucdn.com/img/ZQUu7gvivXo2Mvcn_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-30",
-      "summary": "Warhammer 40,000: Dark Heresy is an upcoming CRPG from Owlcat Games, the same studio behind the upcoming The Expanse: Osiris Reborn. Dark Heresy was originally meant to launch on January 28, 2027, but that launch has been moved up to 25 February. Owl...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356274/warhammer-40-000-dark-heresy-delayed-for-further-polish-and-potential-multi-platform-launch"
-    },
-    {
-      "id": "https://www.techpowerup.com/356276/nvidia-gtx-1650-gets-its-disabled-rt-and-tensor-cores-back-through-a-free-tool",
-      "title": "NVIDIA GTX 1650 Gets Its Disabled RT and Tensor Cores Back Through a Free Tool",
-      "original_title": "NVIDIA GTX 1650 Gets Its Disabled RT and Tensor Cores Back Through a Free Tool",
-      "image": "https://tpucdn.com/img/26Ak1T0JUmbmz9BY_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-30",
-      "summary": "The humble GTX 1650 was never meant for ray tracing or DLSS, at least not officially. It could still run them, but not at any useable frame rate because it lacks dedicated RT and Tensor cores. However, one owner's card now runs both far better than i...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356276/nvidia-gtx-1650-gets-its-disabled-rt-and-tensor-cores-back-through-a-free-tool"
-    },
-    {
-      "id": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97",
-      "title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
-      "original_title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
-      "image": "https://tpucdn.com/img/KMGT3dU7395tPhAW_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-30",
-      "summary": "A gaming PC isn't ready to play until it has an operating system, and that license comes after the budget has already gone to the GPU, CPU, and case. To get the build running for less, consider a Microsoft Windows 11 Pro lifetime license. One payment...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97"
-    },
-    {
-      "id": "https://www.techpowerup.com/356272/open-source-nvidia-nouveu-drivers-on-linux-reach-60-performance-parity-with-proprietary-counterparts",
-      "title": "Open-Source NVIDIA Nouveu Drivers on Linux Reach 60% Performance Parity with Proprietary Counterparts",
-      "original_title": "Open-Source NVIDIA Nouveu Drivers on Linux Reach 60% Performance Parity with Proprietary Counterparts",
-      "image": "https://tpucdn.com/img/Y1jBVCmbe3BvtAkb_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-30",
-      "summary": "One of the pain-points for NVIDIA users on Linux is the lack of open-source drivers, which prevents drivers from being packaged directly in the Linux kernel like AMD and Intel's Mesa drivers are. This situation has prompted the creation of NVIDIA Nou...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356272/open-source-nvidia-nouveu-drivers-on-linux-reach-60-performance-parity-with-proprietary-counterparts"
-    },
-    {
-      "id": "https://www.techpowerup.com/356270/sony-ps6-apus-spotted-in-recent-rdna-5-drivers-suggest-hardware-testing-well-underway",
-      "title": "Sony PS6 APUs Spotted in Recent RDNA 5 Drivers Suggest Hardware Testing Well Underway",
-      "original_title": "Sony PS6 APUs Spotted in Recent RDNA 5 Drivers Suggest Hardware Testing Well Underway",
-      "image": "https://tpucdn.com/img/rGwr25HCZXDGEJoO_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-30",
-      "summary": "While recent reports out of Sony suggest that the console maker is in no rush to release the PS6, it appears as though hardware testing for the upcoming gaming console generation is proceeding at an expected rate anyway. According to users on the Ana...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356270/sony-ps6-apus-spotted-in-recent-rdna-5-drivers-suggest-hardware-testing-well-underway"
-    },
-    {
-      "id": "https://www.techpowerup.com/354975/chosfox-teases-geonix-plus-50-wireless-mechanical-keyboard-with-unorthodox-ortholinear-and-row-staggered-layouts",
-      "title": "Chosfox Teases Geonix Plus: 50% Wireless Mechanical Keyboard With Unorthodox Ortholinear and Row-Staggered Layouts",
-      "original_title": "Chosfox Teases Geonix Plus: 50% Wireless Mechanical Keyboard With Unorthodox Ortholinear and Row-Staggered Layouts",
-      "image": "https://tpucdn.com/img/Pn9sHhj6bJwBQvK5_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-30",
-      "summary": "Chosfox, the maker of the Geonix keyboard, which was arguably one of the keyboards that helped kickstart interest in modern 40% and ortholinear keyboards, has just confirmed that it will launch the Geonix Plus, a new, larger version of the original G...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/354975/chosfox-teases-geonix-plus-50-wireless-mechanical-keyboard-with-unorthodox-ortholinear-and-row-staggered-layouts"
-    },
-    {
-      "id": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99",
-      "title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
-      "original_title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
-      "image": "https://tpucdn.com/img/dIcWH1cyn0ua8Rf6_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-30",
-      "summary": "AI models differ in what they do well, so committing to one monthly plan means giving up what the others are good at. An alternative is AskAnyModel AI Pro, a browser workspace with more than 50 AI models, including GPT, Claude, Gemini, and Grok. You ...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99"
-    },
-    {
-      "id": "https://www.techpowerup.com/356268/indies-and-old-games-continued-to-be-the-steam-decks-most-popular-games-in-2026",
-      "title": "Indies and Old Games Continued To Be the Steam Deck's Most Popular Games in 2026",
-      "original_title": "Indies and Old Games Continued To Be the Steam Deck's Most Popular Games in 2026",
-      "image": "https://tpucdn.com/img/ROAR2EBKaDk5eExQ_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-30",
-      "summary": "The Steam Deck has always had a bit of a reputation for being a backlog killer and an indie and retro game console, and this year's official Steam Deck Top Played games list reinforces that notion, with eight of the top-10 most played games on the St...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356268/indies-and-old-games-continued-to-be-the-steam-decks-most-popular-games-in-2026"
-    },
-    {
-      "id": "https://www.techpowerup.com/356269/intel-nova-lake-s-and-amd-zen-6-desktop-cpus-could-get-npu-overclocking",
-      "title": "Intel \"Nova Lake-S\" and AMD \"Zen 6\" Desktop CPUs Could Get NPU Overclocking",
-      "original_title": "Intel \"Nova Lake-S\" and AMD \"Zen 6\" Desktop CPUs Could Get NPU Overclocking",
-      "image": "https://tpucdn.com/img/GAH2EuY38O0DdDFy_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-30",
-      "summary": "Intel's upcoming \"Nova Lake-S\" desktop processors are ready for launch, but the expected CES 2027 show is still a few days away. Popular leaker Jaykihn is sharing more information about the configuration Intel will offer. Reportedly, the Neural Proce...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356269/intel-nova-lake-s-and-amd-zen-6-desktop-cpus-could-get-npu-overclocking"
-    },
-    {
-      "id": "https://www.techpowerup.com/356265/crimson-desert-was-steams-top-grossing-new-game-for-2026",
-      "title": "Crimson Desert Was Steam's Top-Grossing New Game for 2026",
-      "original_title": "Crimson Desert Was Steam's Top-Grossing New Game for 2026",
-      "image": "https://tpucdn.com/img/aTLUyTUcQArmaAOu_thm.jpg",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Hardware",
-      "date": "2026-12-30",
-      "summary": "2026 has been a busy year for game releases, with hits like Pragmata, Forza Horizon 6, 007 First Light, and Subnautica 2, to name but a few. However, it seems as though Crimson Desert has come out on top, according to data from GameSensor. It is esti...",
-      "sources": [
-        "TechPowerUp"
-      ],
-      "url": "https://www.techpowerup.com/356265/crimson-desert-was-steams-top-grossing-new-game-for-2026"
-    },
-    {
-      "id": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
-      "title": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
-      "original_title": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
-      "image": "https://assetsio.gnwcdn.com/Marbles-on-Stream.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-29",
-      "summary": " The CEO of Marbles on Stream developer Pixel by Pixel Studios has insisted the studio won't stop using AI tools despite a backlash from players and streamers over the game's use of generative AI. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds"
-    },
-    {
-      "id": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
-      "title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
-      "original_title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
-      "image": "https://assetsio.gnwcdn.com/GTA-6-Bricked-Up---Header.png?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-29",
-      "summary": " An actor who worked on GTA 6 is suing Rockstar Games, claiming the studio used his likeness for the character Boobie Ike, who is credited to a different actor. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness"
-    },
-    {
-      "id": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
-      "title": "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
-      "original_title": "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
-      "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-29-at-14.24.59.png?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-29",
-      "summary": " Konami has confirmed it hopes to extend its Silent Hill revival with \"second and third waves\" of games. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto"
-    },
-    {
-      "id": "https://www.eurogamer.net/gta-6-best-of-2026",
-      "title": "My favourite moment of the year was the worst part of GTA 6",
-      "original_title": "My favourite moment of the year was the worst part of GTA 6",
-      "image": "https://assetsio.gnwcdn.com/gta-6-best-of-2026-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-29",
-      "summary": " As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Chris defends an aftergame that made him wonderfully miserable. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/gta-6-best-of-2026"
-    },
-    {
-      "id": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
-      "title": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
-      "original_title": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
-      "image": "https://assetsio.gnwcdn.com/sony-ps5-discs.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "News",
-      "date": "2026-12-28",
-      "summary": " PlayStation UK has found itself corrected by its own returns policy after telling fans it's okay to throw away their PS5 boxes. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy"
-    },
-    {
-      "id": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
-      "title": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
-      "original_title": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
-      "image": "https://assetsio.gnwcdn.com/pokemon-winds-waves-starters.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source_count": 1,
-      "reliability": "High",
-      "category": "Rumor",
-      "date": "2026-12-28",
-      "summary": " Game Freak has revealed development on Pokémon Winds and Waves is \"still going strong\" but did not firm up either game's existing 2027 window. Read more...",
-      "sources": [
-        "Eurogamer"
-      ],
-      "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak"
     }
   ]
 }
